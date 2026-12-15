@@ -1,0 +1,749 @@
+[
+  {
+    "id": "01",
+    "title": "xindi: 春天过敏 / Spring-a-choo!",
+    "group": "Exhibition",
+    "year": "2026",
+    "medium": "上海个展 · una",
+    "terms": "春天过敏，磁带，残语，过敏，心上秋，靡靡之音",
+    "summary": "Project Lai 的展览文字把 una 当成可重放的磁带，列出四个主题。展题与 14 的影片中文同名。展览单元“靡靡之音”可与 04《靡靡之心》对读。场内 09 是双通道安装，别把配置套到每次演出。",
+    "question": "人走进房间，谁替这盘带子按下倒带？换个楼层，哪两首声音会串在一起？",
+    "related": [
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "14",
+      "22"
+    ],
+    "url": "https://xindizhou.com/xindi-Spring-a-choo",
+    "path": "references/projects/01.md",
+    "players": [],
+    "links": [],
+    "image_count": 28
+  },
+  {
+    "id": "02",
+    "title": "xindi: Hermit Crab, Cracks, Home",
+    "group": "Exhibition",
+    "year": "2021",
+    "medium": "重庆个展 · Organhaus",
+    "terms": "寄居蟹，裂缝，家，鼓苞，海绵蘑菇，蜷曲物，蟹蟹，地纹，爬行痕迹",
+    "summary": "八个部分。中文第一人称从无壳寄居蟹引起的恶心写到家生成栖居者。中英文出现蚂蝗与 locust 的错位，引用注明版本。引述 Tsing 或 Gaard 另核原书。",
+    "question": "借来的壳如果已经参与塑造我的肉，搬走的时候，壳能不能还清？",
+    "related": [
+      "03",
+      "17",
+      "19",
+      "27",
+      "28",
+      "29"
+    ],
+    "url": "https://xindizhou.com/xindi-Hermit-Crab-Cracks-Home",
+    "path": "references/projects/02.md",
+    "players": [],
+    "links": [],
+    "image_count": 19
+  },
+  {
+    "id": "03",
+    "title": "We still need to talk, my caterpillover",
+    "group": "Work",
+    "year": "2026",
+    "medium": "装置与表演 · 30 分钟",
+    "terms": "毛毛虫，玩具，模仿，寄生，IKEA，HKW，caterpillover",
+    "summary": "移居者和宜家毛毛虫玩具的虚构旋律对话。打孔纸、图像、诗歌和田野录音在表演中被启动。与 13 的题名相接，场景及结构有别。",
+    "question": "一件可以买到的伴侣怎样回话？玩具要迁往下一个住址时，谁给它留位置？",
+    "related": [
+      "02",
+      "06",
+      "13",
+      "14"
+    ],
+    "url": "https://xindizhou.com/We-still-need-to-talk-my-caterpillover",
+    "path": "references/projects/03.md",
+    "players": [],
+    "links": [],
+    "image_count": 11
+  },
+  {
+    "id": "04",
+    "title": "靡靡之心 a mimi heart",
+    "group": "Work",
+    "year": "2026",
+    "medium": "声音系列 · 两张异形彩胶",
+    "terms": "靡靡之心，春天离开母树，超相信，去往……的船，Believe，yuhua",
+    "summary": "一组将电子音乐和口述编在一起的唱片。第一张列 yuhua 的声音贡献，第二张列 11 的九位文字与声音贡献者。",
+    "question": "当我把一句安慰反复放给自己听，到了第几遍才像是别人跟我说的？",
+    "related": [
+      "01",
+      "10",
+      "11",
+      "22"
+    ],
+    "url": "https://xindizhou.com/a-mimi-heart",
+    "path": "references/projects/04.md",
+    "players": [
+      "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2298989657&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+    ],
+    "links": [
+      {
+        "label": "xindi",
+        "url": "https://soundcloud.com/lowercasedxindi"
+      },
+      {
+        "label": "超相信 / Believe",
+        "url": "https://soundcloud.com/lowercasedxindi/believe"
+      }
+    ],
+    "image_count": 8
+  },
+  {
+    "id": "05",
+    "title": "潮湿的，心上秋 Autumn on a Wet Heart",
+    "group": "Work",
+    "year": "2026",
+    "medium": "单频录像 · 07:57",
+    "terms": "潮湿的，心上秋，鹦鹉，音音，Yinyin，潮湿的心，愁",
+    "summary": "从家中唱过的流行歌出发，把鹦鹉鸣声录音重新排成旋律，家庭影像由已离世的音音的想象视角组织。中文题名拆开“愁”。",
+    "question": "如果把歌从叫声里抽走，我还认得它在叫谁吗？",
+    "related": [
+      "01",
+      "06",
+      "09",
+      "14"
+    ],
+    "url": "https://xindizhou.com/Autumn-on-a-Wet-Heart",
+    "path": "references/projects/05.md",
+    "players": [],
+    "links": [],
+    "image_count": 4
+  },
+  {
+    "id": "06",
+    "title": "“音音” \"Yin Yin\"",
+    "group": "Work",
+    "year": "2026",
+    "medium": "打孔纸上书写与绘画、金属音乐盒部件 · 11 × 3 × 110 cm",
+    "terms": "音音，Yin Yin，鹦鹉，乐谱，手摇，打孔",
+    "summary": "图 03–05 可见摇柄、字与纸背鸟脸，陈元的《Artforum》展评把穿过脸颊的孔读作腮红。",
+    "question": "把纸翻到背面，一枚孔会从一个音符变成身体的哪一部分？",
+    "related": [
+      "03",
+      "05",
+      "07",
+      "17"
+    ],
+    "url": "https://xindizhou.com/Yin-Yin",
+    "path": "references/projects/06.md",
+    "players": [],
+    "links": [],
+    "image_count": 6
+  },
+  {
+    "id": "07",
+    "title": "Shanghai Balcony",
+    "group": "Work",
+    "year": "2022–2026",
+    "medium": "激光切纸 · 六件，尺寸可变",
+    "terms": "上海阳台，窗，纸刻，文字，阳台",
+    "summary": "图 01–06 见半透纸面依窗悬置，窗格和室外亮度参与阅读。官网列年代、材料、数量与尺寸可变，未附创作说明，中文题名及文字读法另见展评。",
+    "question": "同一个笔画漏光的时候，屋内和街上的人分别读得出多少？",
+    "related": [
+      "01",
+      "06",
+      "12",
+      "17"
+    ],
+    "url": "https://xindizhou.com/Shanghai-Balcony",
+    "path": "references/projects/07.md",
+    "players": [],
+    "links": [],
+    "image_count": 20
+  },
+  {
+    "id": "08",
+    "title": "Liquid left Everywhere It Chewed",
+    "group": "Work",
+    "year": "2024–2026",
+    "medium": "陶瓷、3D 打印树脂 · 十一件",
+    "terms": "咀嚼过的每一个地方都留下了液体，咀嚼，陶瓷，树脂，chewed",
+    "summary": "图 01–06 中成排的长条、碎粒与弯曲的线放在浅色轮廓上。中文题名和烧制偏移的解读见展评。图像数不等于件数。",
+    "question": "如果字已经被咬碎，能靠齿距、颜色还是相邻的碎屑读它？",
+    "related": [
+      "12",
+      "16",
+      "19",
+      "23",
+      "28"
+    ],
+    "url": "https://xindizhou.com/Liquid-left-Everywhere-It-Chewed",
+    "path": "references/projects/08.md",
+    "players": [],
+    "links": [],
+    "image_count": 36
+  },
+  {
+    "id": "09",
+    "title": "Fill my heart with song, not blue, and let me sing forevermore",
+    "group": "Work",
+    "year": "2025",
+    "medium": "录像装置与表演 · 07:31 循环",
+    "terms": "让歌声而非忧愁，充盈我心，卡拉OK，政治抑郁，哀悼，唱歌，karaoke",
+    "summary": "重写熟悉的旋律。xindi 间歇开唱，观众可以进房间自行选歌。作品页明说政治抑郁和表达受限，未提供疗效证据。",
+    "question": "如果轮到我唱，我能不能只点歌，等别人来唱副歌？",
+    "related": [
+      "01",
+      "04",
+      "05",
+      "13"
+    ],
+    "url": "https://xindizhou.com/Fill-my-heart-with-song-not-blue-and-let-me-sing-forevermore",
+    "path": "references/projects/09.md",
+    "players": [],
+    "links": [],
+    "image_count": 11
+  },
+  {
+    "id": "10",
+    "title": "Her tropical diary, leaves leaves",
+    "group": "Work",
+    "year": "2024–2025",
+    "medium": "刺绣、雕塑与声音装置",
+    "terms": "热带日记，花盆，母亲，泰语，树叶，Spring, leave the mother tree，The tree I swallowed and grew",
+    "summary": "从母亲在泰国写的 Facebook 日记中反复出现的 beautiful、free 到悬浮树叶。另有花盆内循环的 05:21 学习录音与旅途采音、金色织物和第二幅刺绣。单项请按原页细分。",
+    "question": "她在另一座城市学着说话，我用什么针脚翻译她的自由？谁决定哪里停针？",
+    "related": [
+      "04",
+      "12",
+      "14",
+      "27"
+    ],
+    "url": "https://xindizhou.com/Her-tropical-diary-leaves-leaves",
+    "path": "references/projects/10.md",
+    "players": [],
+    "links": [],
+    "image_count": 16
+  },
+  {
+    "id": "11",
+    "title": "On a Slow Boat to...",
+    "group": "Work",
+    "year": "2025",
+    "medium": "声音诗 · 07:04",
+    "terms": "去往……的船，迁移，离开，朋友，Slow Boat，九人",
+    "summary": "第一人称说明。九位朋友用声音和文字补足一个没有目的地的句子，xindi 将回答重编成旋律。关于人口流动规模的描述需另查统计。",
+    "question": "把目的地暂时留空，谁能接上来？我剪辑别人的停顿时有没有替他们做决定？",
+    "related": [
+      "04",
+      "13",
+      "22"
+    ],
+    "url": "https://xindizhou.com/On-a-Slow-Boat-to",
+    "path": "references/projects/11.md",
+    "players": [
+      "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2043412616&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+    ],
+    "links": [
+      {
+        "label": "xindi",
+        "url": "https://soundcloud.com/xindi-zhou"
+      },
+      {
+        "label": "On a slow boat to...",
+        "url": "https://soundcloud.com/xindi-zhou/on-a-slow-boat-to"
+      }
+    ],
+    "image_count": 4
+  },
+  {
+    "id": "12",
+    "title": "The Writer's Dream, in Chewing",
+    "group": "Work",
+    "year": "2024",
+    "medium": "陶瓷、金属、板上书写",
+    "terms": "删除，咀嚼，作家，虫，龟背竹，芋叶，南宁，deleted text",
+    "summary": "回到南宁，龟背竹的天然孔洞、芋叶被吃的缺口、棕榈叶的褶皱同场出现。作者想象文字可以栖居之处。尚未出口与已经被删是不同情形。",
+    "question": "先找出哪一个洞原本就有。凭什么把缺口判作有人拿走过一个词？",
+    "related": [
+      "07",
+      "08",
+      "15",
+      "17",
+      "27"
+    ],
+    "url": "https://xindizhou.com/The-Writer-s-Dream-in-Chewing",
+    "path": "references/projects/12.md",
+    "players": [],
+    "links": [],
+    "image_count": 15
+  },
+  {
+    "id": "13",
+    "title": "We Still Need to Talk",
+    "group": "Work",
+    "year": "2024",
+    "medium": "声音表演 · 约 14 分钟",
+    "terms": "仇恨，对视，歌唱，Refuge Worldwide，Listening into hope",
+    "summary": "诗、歌和叙事随场地变化。页面共列四次活动，其中 7 月 9 日为集体广播。录音版本时长另计。",
+    "question": "台下的人能躲开我的目光。换到收音机里，我怎么知道谁先把脸转开？",
+    "related": [
+      "03",
+      "09",
+      "11",
+      "22"
+    ],
+    "url": "https://xindizhou.com/We-Still-Need-to-Talk",
+    "path": "references/projects/13.md",
+    "players": [
+      "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1904939264&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+    ],
+    "links": [
+      {
+        "label": "xindi",
+        "url": "https://soundcloud.com/xindi-zhou"
+      },
+      {
+        "label": "We Still Need To Talk (Refuge Worldwide Version)",
+        "url": "https://soundcloud.com/xindi-zhou/we-still-need-to-talk-refuge-worldwide-version"
+      }
+    ],
+    "image_count": 7
+  },
+  {
+    "id": "14",
+    "title": "Spring Allergy",
+    "group": "Work",
+    "year": "2023",
+    "medium": "单频高清录像 · 07:57",
+    "terms": "春天过敏，失声，花粉，飞絮，母亲，上海，柏林，泰国，德语",
+    "summary": "离开上海后学德语，与母亲在泰国练习英语、泰语的片段交织，想象并行的亲密。春天引起不适也催动生长。与 2026 上海展和同长的 05 分列。",
+    "question": "我们能否各自把不同语言里的第一个词念错，却在呼吸上同时开始？",
+    "related": [
+      "01",
+      "03",
+      "05",
+      "10"
+    ],
+    "url": "https://xindizhou.com/Spring-Allergy",
+    "path": "references/projects/14.md",
+    "players": [
+      "https://player.vimeo.com/video/831138199?badge=0&autopause=0&player_id=0&app_id=58479"
+    ],
+    "links": [],
+    "image_count": 4
+  },
+  {
+    "id": "15",
+    "title": "Stories of Sowing：U, X, I, Y, G, H, V, B, J, O, D, S",
+    "group": "Work",
+    "year": "2022",
+    "medium": "录像装置 · 十二块屏幕及地贴",
+    "terms": "播种，字母，分类，生物，凹凸，蜷曲，种植，taxonomy",
+    "summary": "第一人称中英文。按动态形状取字母，再把分类术语、培养环境的声音、个人语言放回去。关于原始社会的设想属于作品叙述，不能直接当作人类学论据。",
+    "question": "假如昨天归入 U 的东西今天长成了 Y，还能给昨天写的诗改名字吗？",
+    "related": [
+      "12",
+      "16",
+      "17",
+      "26"
+    ],
+    "url": "https://xindizhou.com/Stories-of-Sowing-U-X-I-Y-G-H-V-B-J-O-D-S",
+    "path": "references/projects/15.md",
+    "players": [
+      "https://player.vimeo.com/video/774659215?badge=0&autopause=0&player_id=0&app_id=58479"
+    ],
+    "links": [],
+    "image_count": 9
+  },
+  {
+    "id": "16",
+    "title": "Bones",
+    "group": "Work",
+    "year": "2021",
+    "medium": "数字绘图、数码印刷、亚克力 UV 打印、3D 打印树脂",
+    "terms": "Bones，骨头，轮廓，透明，骨骼",
+    "summary": "年份据官网项目日期。图 01–04 中弯曲的蓝色连续轮廓从平面到透明支撑与立体结构。没有自述把它指定为小说插图。",
+    "question": "同一条轮廓什么时候开始需要支撑自己的重量？",
+    "related": [
+      "08",
+      "15",
+      "20",
+      "28"
+    ],
+    "url": "https://xindizhou.com/Bones",
+    "path": "references/projects/16.md",
+    "players": [],
+    "links": [],
+    "image_count": 4
+  },
+  {
+    "id": "17",
+    "title": "The gap that contains words",
+    "group": "Work",
+    "year": "2021",
+    "medium": "数字图像、海绵",
+    "terms": "容纳文字的缝隙，菌褶与妈妈形象，学唱歌，绿色情结，ASCII，蘑菇",
+    "summary": "双语第一人称。蘑菇图像转成 ASCII 字符，重现菌褶的裂缝，字符之间再次长出能容纳书写的空隙。页列四个分题。",
+    "question": "假如第一次转写制造了更多空白，下一次书写该借谁的边角落脚？",
+    "related": [
+      "02",
+      "06",
+      "12",
+      "15",
+      "26"
+    ],
+    "url": "https://xindizhou.com/The-gap-that-contains-words",
+    "path": "references/projects/17.md",
+    "players": [],
+    "links": [],
+    "image_count": 6
+  },
+  {
+    "id": "18",
+    "title": "Snake in a Pig",
+    "group": "Work",
+    "year": "2020",
+    "medium": "钢、水泥、丙烯 · 600 × 150 × 300 cm",
+    "terms": "猪吞蛇，猪头蛇，巨口乡，延平，儿童，滑梯，村民，游乐器材",
+    "summary": "村里猎人的说法、空猪圈和当地游乐器材制造史进入滑梯。猎人的说法保留口述身份。原·美术馆问答另载 2021《猪头蛇》，两件分列。",
+    "question": "从前村里制造游乐设施，谁能在当地玩？让人从猪嘴里滑出去，故事还需要我讲完吗？",
+    "related": [
+      "02",
+      "23",
+      "25"
+    ],
+    "url": "https://xindizhou.com/Snake-in-a-Pig",
+    "path": "references/projects/18.md",
+    "players": [],
+    "links": [],
+    "image_count": 6
+  },
+  {
+    "id": "19",
+    "title": "Liquid Left Everywhere It Crawled",
+    "group": "Work",
+    "year": "2018",
+    "medium": "多媒体装置",
+    "terms": "爬过的每一个地方都留下了液体，触手，辫子，刺，prickle，欲望",
+    "summary": "第一人称从一位寻找安全空间的女性的故事出发，把刺感分布到触手、发辫和植物上，保留排斥和欲望并行。",
+    "question": "要靠近到什么距离，保护我的一根刺才开始扎到我？",
+    "related": [
+      "02",
+      "08",
+      "21",
+      "27",
+      "28"
+    ],
+    "url": "https://xindizhou.com/Liquid-Left-Everywhere-It-Crawled",
+    "path": "references/projects/19.md",
+    "players": [
+      "https://player.vimeo.com/video/284620917"
+    ],
+    "links": [],
+    "image_count": 13
+  },
+  {
+    "id": "20",
+    "title": "Planet AB",
+    "group": "Work",
+    "year": "2017",
+    "medium": "投影灯",
+    "terms": "星球AB，投影，星球，Planet AB",
+    "summary": "图 01–04 含 GIF。带有突起的近球形轮廓发着光，图 03 中投在地面上。没有给出物种、星球故事或作品说明。",
+    "question": "光落在房间拐角，身体的边缘应该按墙面还是按亮度来画？",
+    "related": [
+      "16",
+      "21"
+    ],
+    "url": "https://xindizhou.com/Planet-AB",
+    "path": "references/projects/20.md",
+    "players": [],
+    "links": [],
+    "image_count": 4
+  },
+  {
+    "id": "21",
+    "title": "Mirror and Corpse (2)",
+    "group": "Work",
+    "year": "2017",
+    "medium": "Silk Print · 300 × 150 cm，可调，录像 06:49",
+    "terms": "镜子与尸体 (2)，丝绸，皮肤，放大，Mirror and Corpse",
+    "summary": "两张图可见粉紫色纹理和有投影、织物的空间。展览名及不带编号的项目另核，避免把同展别人的录像归给 xindi。",
+    "question": "同一块纹理大过我自己时，我还能认出哪一边是皮肤的外面吗？",
+    "related": [
+      "16",
+      "19",
+      "20"
+    ],
+    "url": "https://xindizhou.com/Mirror-and-Corpse-2",
+    "path": "references/projects/21.md",
+    "players": [
+      "https://player.vimeo.com/video/242781471"
+    ],
+    "links": [],
+    "image_count": 2
+  },
+  {
+    "id": "22",
+    "title": "no Call, no Vitamin D!",
+    "group": "Collaboration",
+    "year": "2025",
+    "medium": "即兴声音 · 15:20",
+    "terms": "冬天，维生素，柏林，电话，楊誠，刘皓南，Yang Cheng，Liu Haonan",
+    "summary": "与楊誠、刘皓南的即兴，xindi 负责 spoken words。音乐署名所在的英文行写 Hainan，上行写 Haonan，引用保留差异。柏林冬天和恋爱见 01。",
+    "question": "没人来电和没晒到太阳为什么能在一个节拍里抱怨？",
+    "related": [
+      "01",
+      "04",
+      "11",
+      "13"
+    ],
+    "url": "https://xindizhou.com/no-Call-no-Vitamin-D",
+    "path": "references/projects/22.md",
+    "players": [
+      "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2284767689&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+    ],
+    "links": [
+      {
+        "label": "xindi",
+        "url": "https://soundcloud.com/lowercasedxindi"
+      },
+      {
+        "label": "No call, No vitamin D",
+        "url": "https://soundcloud.com/lowercasedxindi/no-call-no-vitamin-d"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "id": "23",
+    "title": "Liquid Left (Game)",
+    "group": "Collaboration",
+    "year": "2025",
+    "medium": "合作游戏 · didi v2.0",
+    "terms": "剩余液体，游戏，aaajiao，滴滴，didi，连接，Game",
+    "summary": "xindi 原作与剧本，aaajiao 视觉制作。预告片剪辑与声音另署 xindi。小说、2021 在制超文本项目和本游戏分别建档。见游戏核查。",
+    "question": "如果我不想救那片叶子，游戏还准我走下去吗？问的是规则，先核实玩法。对读小说中 dry 的拒绝。",
+    "related": [
+      "08",
+      "18",
+      "19",
+      "28"
+    ],
+    "url": "https://xindizhou.com/Liquid-Left-Game",
+    "path": "references/projects/23.md",
+    "players": [
+      "https://www.youtube.com/embed/lIq29pHpg5M?si=4oQN1MH5DklG1VRU"
+    ],
+    "links": [
+      {
+        "label": "click to play",
+        "url": "https://didi.click/"
+      },
+      {
+        "label": "more about it",
+        "url": "https://aaajiao.itch.io/liquid-left"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "id": "24",
+    "title": "White Gold, Rubber Fever",
+    "group": "Collaboration",
+    "year": "2025",
+    "medium": "展览与表演装置 · Hošek Contemporary",
+    "terms": "橡胶，乳胶，饿鬼，割胶，胃，殖民，rubber，Marque-Lin，Elif Soğuksu",
+    "summary": "三人共同构思与表演，Marque-Lin 田野与戏剧构作，xindi 视觉，Elif Soğuksu 声音。另读联署笔记内 xindi 写窄喉、巨胃、头灯和双手的一节。",
+    "question": "一盏头灯漂在胃液里，光照到商品还是照到不得不反复抬起的手？",
+    "related": [
+      "08",
+      "18",
+      "25",
+      "28"
+    ],
+    "url": "https://xindizhou.com/White-Gold-Rubber-Fever",
+    "path": "references/projects/24.md",
+    "players": [],
+    "links": [
+      {
+        "label": "Artist notes",
+        "url": "https://files.cargocollective.com/712547/artist-notes-White-gold-rubber-fever.docx"
+      }
+    ],
+    "image_count": 33
+  },
+  {
+    "id": "25",
+    "title": "Floodplain of the Body",
+    "group": "Collaboration",
+    "year": "2025",
+    "medium": "集体表演 · Stomach Strategy",
+    "terms": "饥饿，洪泛平原，食物，木薯，诗，劳动，巴西，São Paulo",
+    "summary": "木薯淀粉制成的容器、不调味的主食、不同的进食姿势。集体构思，xindi 署诗文、共同声音和表演，研究与装置设计另有署名。",
+    "question": "端着食物蹲下的时候，谁还腾得出手翻页？谁端来容器，谁分到食物？",
+    "related": [
+      "18",
+      "24",
+      "29"
+    ],
+    "url": "https://xindizhou.com/Floodplain-of-the-Body",
+    "path": "references/projects/25.md",
+    "players": [],
+    "links": [],
+    "image_count": 13
+  },
+  {
+    "id": "26",
+    "title": "The Way We Talk, The Way We Melt",
+    "group": "Writing",
+    "year": "2025",
+    "medium": "自出版文集 · 六张书影",
+    "terms": "口水，The Way We Talk, The Way We Melt，Chosen Mother Tongue，I Speak in Broken Lines，诗，小说",
+    "summary": "图 01–03 可见英文题名与“口水”字样，图 04 目录三组共十八项，含《绿舌头》《剩余液体》。未取得全书，无法确认与展出本逐页相同。",
+    "question": "读者从哪面翻开这本书？翻到同一种语言的另一面时，口水是读出来的还是咽下去的？",
+    "related": [
+      "05",
+      "14",
+      "15",
+      "17",
+      "27",
+      "28"
+    ],
+    "url": "https://xindizhou.com/The-Way-We-Talk-The-Way-We-Melt-1",
+    "path": "references/projects/26.md",
+    "players": [],
+    "links": [],
+    "image_count": 6
+  },
+  {
+    "id": "27",
+    "title": "Green Tongue",
+    "group": "Writing",
+    "year": "2021",
+    "medium": "写作 · 中英两版",
+    "terms": "绿舌头，霸王蕨，母亲，搬家，弄毛，The Green Tongue",
+    "summary": "半虚构小说。第一场从一盆寄来的蕨、一个裂盆和陷入地板的土开始。末页叙述者猜想蕨的叶脉纹在自己身上，又想起搬家。ghost cascade 英译。",
+    "question": "一句方言本来拿来形容谁，怎么长到叶子上去了？拥挤到哪一天，照料就成了搬家的理由？",
+    "related": [
+      "02",
+      "10",
+      "12",
+      "19",
+      "29"
+    ],
+    "url": "https://xindizhou.com/Green-Tongue",
+    "path": "references/projects/27.md",
+    "players": [],
+    "links": [
+      {
+        "label": "click to read",
+        "url": "https://files.cargocollective.com/712547/The-Green-Tongue-.pdf"
+      },
+      {
+        "label": "在线阅读",
+        "url": "https://files.cargocollective.com/712547/--final.pdf"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "id": "28",
+    "title": "Liquid Left",
+    "group": "Writing",
+    "year": "2021",
+    "medium": "自出版短篇 · 中文 23 页，英译 24 页",
+    "terms": "剩余液体，滴滴，妈妈物，啊啊，眼泪骨头，湿，黏液，dry，mothing，tear bone",
+    "summary": "小说。交流增加液体，dry 拒绝补水，想风干后看看自己有没有骨头，两滴同名的滴滴相连且独立。ghost cascade 英译。中英文页码和游戏结尾分别核对。",
+    "question": "我想给你水，你却想看看自己有没有骨头。现在应该由谁改变方向？",
+    "related": [
+      "02",
+      "08",
+      "16",
+      "19",
+      "23",
+      "26"
+    ],
+    "url": "https://xindizhou.com/Liquid-Left",
+    "path": "references/projects/28.md",
+    "players": [],
+    "links": [
+      {
+        "label": "Click to read",
+        "url": "https://files.cargocollective.com/712547/Liquid-Left.pdf"
+      },
+      {
+        "label": "在线阅读",
+        "url": "https://files.cargocollective.com/712547/-.pdf"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "id": "29",
+    "title": "Cuddle, like steamed rolls",
+    "group": "Writing",
+    "year": "2021 秋冬刊 · 2022 上网",
+    "medium": "图文写作 · LEAP 委约",
+    "terms": "像花卷一样拥抱，信，拥抱，蜷曲，蕨，螃蟹，海螺壳，小心心，揪揪，星星伴我心，柠檬草，jojo，xinxin",
+    "summary": "四节以通信为框架，身体的卷曲在新芽、拥抱和螃蟹钻进的海螺壳之间移动。英文 PDF 由 ghost cascade 翻译，另见中英网页。信中人物不作生平。",
+    "question": "隔了很久才寄来的回信，还能钻回从前那个拥抱的形状吗？",
+    "related": [
+      "02",
+      "25",
+      "27"
+    ],
+    "url": "https://xindizhou.com/Cuddle-like-steamed-rolls",
+    "path": "references/projects/29.md",
+    "players": [],
+    "links": [
+      {
+        "label": "在线阅读",
+        "url": "https://mp.weixin.qq.com/s/0tZ-C17aV03nFTRmkQjjXw"
+      },
+      {
+        "label": "click to read",
+        "url": "https://files.cargocollective.com/712547/cuddle-like-steamed-rolls.pdf"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "id": "30",
+    "title": "What is xindi",
+    "group": "Profile",
+    "year": "资料",
+    "medium": "官网自介与 2026 年履历",
+    "terms": "xindi，艺术家，简介，lowercase creature，CV，履历",
+    "summary": "小写署名。网站自介把书写、种植、想象放在一起。履历中的预告、年份及译名与展方记录交叉核对。",
+    "question": "如果一种书写需要种植，我会怎样把等待发芽的时间也算进去？",
+    "related": [
+      "02",
+      "11",
+      "15",
+      "24"
+    ],
+    "url": "https://xindizhou.com/What-is-xindi",
+    "path": "references/projects/30.md",
+    "players": [],
+    "links": [
+      {
+        "label": "CV",
+        "url": "https://files.cargocollective.com/712547/xindi---cv-2026.pdf"
+      },
+      {
+        "label": "@natureborndi",
+        "url": "https://www.instagram.com/natureborndi/"
+      },
+      {
+        "label": "lowercasedxindi",
+        "url": "https://soundcloud.com/lowercasedxindi"
+      }
+    ],
+    "image_count": 0
+  }
+]

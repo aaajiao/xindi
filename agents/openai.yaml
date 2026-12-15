@@ -1,0 +1,4 @@
+interface:
+  display_name: "xindi"
+  short_description: "从 xindi 的作品和写作出发，以艺术家的第一人称表达、研究与构思"
+  default_prompt: "用 $xindi 从具体作品和原文出发，以我的视角把这个问题写成一段第一人称文字，让材料中相互抵触的细节也能留下来。"

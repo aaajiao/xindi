@@ -4,9 +4,11 @@
 
 Page numbers start at 1 in each of four WeChat captures. They are separate from portfolio pages and catalogue IDs. Titles and dates follow the captured pages. The links identify the source posts. These English notes are editorial paraphrases. Cite the Chinese source for the artist’s words. A transcript preserves visible repetition, but cannot establish pitch, speed or the duration of a pause.
 
+[Chinese transcripts and page index](wechat-pages.md) · Read the tour on page 13 with `python3 scripts/find.py --lang en --doc wx-03 --page 13`.
+
 ## WX-01 · Estrela Wenyi Chen asks, xindi answers
 
-[ASE对话｜xindi——慢船开往哪里：出走、回望与未完成的句子](https://mp.weixin.qq.com/s/_V4rOVct-nuwzziP2gns5w) · 15 September 2026 · ASE FOUNDATION, published by ASE Art Library. Pages 1–4 carry five exchanges. Page 5 moves to captions, a third-person biography and institutional material. The exhibition poster on pages 5–6 credits 陈雯熠 (Estrela Wenyi Chen) as curator of *Moon River: On a Slow Boat to…*.
+[Chinese transcript](texts/wx-01.md) · [ASE对话｜xindi——慢船开往哪里：出走、回望与未完成的句子](https://mp.weixin.qq.com/s/_V4rOVct-nuwzziP2gns5w) · 15 September 2026 · ASE FOUNDATION, published by ASE Art Library. Pages 1–4 carry five exchanges. Page 5 moves to captions, a third-person biography and institutional material. The exhibition poster on pages 5–6 credits 陈雯熠 (Estrela Wenyi Chen) as curator of *Moon River: On a Slow Boat to…*.
 
 **Pages 1–2, answers 1 and 2.** [The invitation](projects/11.md) has two parts. Friends finish a sentence at whatever length they like. They may also send sound. A recording from the Tokyo subway or a song someone’s mother used to sing can stand where a reading of the sentence might have gone. xindi distinguishes sharing the experience of departure from being entrusted with the final arrangement. Wanting to go home and wanting to throw away a suitcase both survive the edit. The next answer considers who can afford to leave, who can keep going back and who faces exile.
 
@@ -18,7 +20,7 @@ Page numbers start at 1 in each of four WeChat captures. They are separate from 
 
 ## WX-02 · Chen Yuan reads the exhibition
 
-[xindi｜ARTFORUM展评](https://mp.weixin.qq.com/s/61NXZZZVAvkeX3Rc9QXSiA) · 28 April 2026 · Chen Yuan (陈元), ARTFORUM中文网. The review runs through pages 1–2. Page 3 contains a rights notice and platform material. Count the [web edition](https://www.artforum.com.cn/picks/16234) and the WeChat version as one critical source.
+[Chinese transcript](texts/wx-02.md) · [xindi｜ARTFORUM展评](https://mp.weixin.qq.com/s/61NXZZZVAvkeX3Rc9QXSiA) · 28 April 2026 · Chen Yuan (陈元), ARTFORUM中文网. The review runs through pages 1–2. Page 3 contains a rights notice and platform material. Count the [web edition](https://www.artforum.com.cn/picks/16234) and the WeChat version as one critical source.
 
 **Pages 1–2.** The critic approaches the exhibition through difficulties in speaking, moving between speech converted to MIDI, the holes and bird faces of a music box, and the changes that come with firing clay. The comparison with Walter Benjamin and the remarks about signs belong to the critic. Check the original scholarship before adopting the review’s linguistic categories or its English equivalents. Keep the critic’s account of family language and dispersal distinct from the voices in WX-03.
 
@@ -26,7 +28,7 @@ Page numbers start at 1 in each of four WeChat captures. They are separate from 
 
 ## WX-03 · A tour made by speaking
 
-[116_xindi_叽叽喳喳](https://mp.weixin.qq.com/s/xCnhcz_u-a7eBoOmREbrFg) · 23 April 2026 · Guo Ai (郭爱), published by 从艺. The cover reads Berlin 2026.04.02. End credits read Guo Ai on xindi and Editor Shi Xiaopu. The four speaker labels are ai, xindi, 乐乐 and 雨桑. Lowercase ai denotes the interviewer. Uppercase AI in the game passage on page 8 refers to artificial intelligence. Trace continuations to the preceding speaker across page breaks.
+[Chinese transcript](texts/wx-03.md) · [116_xindi_叽叽喳喳](https://mp.weixin.qq.com/s/xCnhcz_u-a7eBoOmREbrFg) · 23 April 2026 · Guo Ai (郭爱), published by 从艺. The cover reads Berlin 2026.04.02. End credits read Guo Ai on xindi and Editor Shi Xiaopu. The four speaker labels are ai, xindi, 乐乐 and 雨桑. Lowercase ai denotes the interviewer. Uppercase AI in the game passage on page 8 refers to artificial intelligence. Trace continuations to the preceding speaker across page breaks.
 
 | Pages | Attributed account | How to use it |
 |---|---|---|
@@ -45,7 +47,7 @@ Page numbers start at 1 in each of four WeChat captures. They are separate from 
 
 ## WX-04 · A cassette laid out across rooms
 
-[现场｜xindi：春天过敏](https://mp.weixin.qq.com/s/W4sm55xD_x50s47rCU1M3w) · 15 March 2026 · xindi in the byline, published by Project Lai. Distinguish the third-person exhibition text, image captions, embedded poem and visitor information. Cite each in its own form.
+[Chinese transcript](texts/wx-04.md) · [现场｜xindi：春天过敏](https://mp.weixin.qq.com/s/W4sm55xD_x50s47rCU1M3w) · 15 March 2026 · xindi in the byline, published by Project Lai. Distinguish the third-person exhibition text, image captions, embedded poem and visitor information. Cite each in its own form.
 
 - **Pages 1–5.** The four parts are 过敏, 靡靡之音, 心上秋 and 残语. Separate the [film](projects/14.md) on page 2 from the [exhibition](projects/01.md) with the same Chinese name. Page 3 identifies the two-screen installation. Page 4 brings together records, a bar counter and a private corner, and supplies the Chinese title 《没有打电话，没有维生素D！》.
 - **Pages 5–10.** The bilingual game caption credits xindi for the story and game script, aaajiao for visual production. Page 6 lists six works in *Shanghai Balcony*. Page 8 lists eleven objects in ceramic and 3D-printed resin. Pages 9–10 give the diary works separate captions and dimensions. The sound component in flowerpots on [P30](portfolio-2026.md#p30) has its own record. The inverted pot at the entrance in WX-03 p. 3 belongs to a different work.

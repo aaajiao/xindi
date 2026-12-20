@@ -96,8 +96,8 @@ footer a{white-space:nowrap}
 <nav>
   <div class="navbar">
     <a class="brand" href="#top">xindi</a>
-    <a id="methods" href="https://github.com/aaajiao/xindi/blob/v1.3.1/references/modes.en.md">Methods</a>
-    <a href="https://github.com/aaajiao/xindi/tree/v1.3.1">GitHub ↗</a>
+    <a id="methods" href="https://github.com/aaajiao/xindi/blob/v1.3.2/references/modes.en.md">Methods</a>
+    <a href="https://github.com/aaajiao/xindi/tree/v1.3.2">GitHub ↗</a>
     <div class="ui-lang" role="group" id="languages" aria-label="Interface language">
       <button id="en" lang="en" aria-pressed="true">English</button>
       <button id="zh" lang="zh-Hans" aria-pressed="false">中文</button>
@@ -106,7 +106,7 @@ footer a{white-space:nowrap}
 </nav>
 <main>
 <header class="intro">
-  <small>v1.3.1　/　xindi Skill　·　<span id="count"></span></small>
+  <small>v1.3.2　/　xindi Skill　·　<span id="count"></span></small>
   <h1 id="heading"></h1>
   <p id="intro"></p>
 </header>
@@ -381,7 +381,7 @@ function setLanguage(lang) {
                     'option-en','option-zh','option-parallel','option-independent','copy','reset','check','note','back']) {
     byId(id).textContent = strings[id];
   }
-  byId('methods').href = 'https://github.com/aaajiao/xindi/blob/v1.3.1/references/' +
+  byId('methods').href = 'https://github.com/aaajiao/xindi/blob/v1.3.2/references/' +
     (ui === 'en' ? 'modes.en.md' : 'modes.md');
   for (const id of ['en', 'zh']) byId(id).setAttribute('aria-pressed', String(id === ui));
   buttons.forEach((button, i) => { button.lastChild.textContent = cards[ui][i][0]; });

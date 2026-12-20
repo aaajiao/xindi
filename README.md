@@ -2,7 +2,7 @@
 
 **English** · [中文](README.zh-CN.md)
 
-**[v1.3.1](https://github.com/aaajiao/xindi/releases/tag/v1.3.1)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.3.1/xindi-v1.3.1.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.en.md) · [Interviews](references/interviews.md) · [Artist’s website](https://xindizhou.com/)
+**[v1.3.2](https://github.com/aaajiao/xindi/releases/tag/v1.3.2)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.3.2/xindi-v1.3.2.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.en.md) · [Interviews](references/interviews.md) · [Full transcripts](references/wechat-pages.md) · [Artist’s website](https://xindizhou.com/)
 
 A Codex skill for writing, translation and research through the work of artist and writer [xindi](https://xindizhou.com/).
 
@@ -46,10 +46,10 @@ The [2026 portfolio](references/portfolio-2026.md) follows the original sequence
 
 ## Install
 
-Download [xindi-v1.3.1.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.1/xindi-v1.3.1.zip), unzip it and put the entire `xindi` folder in `~/.codex/skills/`. If the destination directory does not yet exist, you can also install with Git.
+Download [xindi-v1.3.2.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.2/xindi-v1.3.2.zip), unzip it and put the entire `xindi` folder in `~/.codex/skills/`. If the destination directory does not yet exist, you can also install with Git.
 
 ```sh
-git clone --branch v1.3.1 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
+git clone --branch v1.3.2 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
 ```
 
 Open a new Codex session and try a prompt.
@@ -62,7 +62,9 @@ Open a new Codex session and try a prompt.
 
 ## Reading guide
 
-[Two conversations and two exhibition records](references/wechat.en.md) follow a spoken tour, a question about translation, the credits of a sound work and different accounts of the same exhibition. These notes paraphrase the published texts. The public package excludes the captures and transcripts.
+[Two conversations and two exhibition records](references/wechat.en.md) follow a spoken tour, a question about translation, the credits of a sound work and different accounts of the same exhibition. The English notes paraphrase the published texts. The [page index](references/wechat-pages.md) opens any of the 49 pages in the Chinese Markdown transcripts.
+
+[ASE interview](references/texts/wx-01.md) · [Chen Yuan’s review](references/texts/wx-02.md) · [Four-person tour](references/texts/wx-03.md) · [Project Lai exhibition post](references/texts/wx-04.md)
 
 The two editions share 29 projects and one artist profile. Each catalogue entry has descriptions, keywords and a writing prompt in both languages. Eight Chinese descriptions are marked as editorial search labels. The original pages, quotations and credits keep their source languages. Some background notes and the detailed project pages are in Chinese.
 
@@ -85,6 +87,8 @@ Portfolio pages and catalogue entries have separate numbering. Portfolio page 20
 python3 scripts/find.py --lang en --doc portfolio-2026 --page 20
 python3 scripts/find.py --lang en --id 20
 python3 scripts/find.py --lang en --doc wechat blink
+python3 scripts/find.py --lang en --doc wx-03 睫毛上的晴天
+python3 scripts/find.py --lang en --doc wx-01 --page 3
 python3 scripts/find.py --lang en --doc portfolio-2026 intimacy
 python3 scripts/find.py --lang en --doc editions "ghost cascade"
 python3 scripts/find.py --lang en --doc modes.zh counter-read
@@ -102,4 +106,4 @@ To test search and local note storage, run `python3 -B -m unittest discover -s t
 
 [VERSION](VERSION) records the skill version. Each release has a Git tag. The catalogue follows the artist’s website as accessed on 15 December 2026. It covers 19 work pages, four collaborations, four writing pages, two exhibitions and a separate artist profile. A single page may contain several works.
 
-First-person exercises and research questions are editorial drafts. For xindi’s own words, consult the linked original texts or documented interviews. The public edition includes a Markdown transcription of the portfolio and preview images. Other works are linked to public sources. Private manuscripts, the full collection and original PDFs are excluded. Rights to works, translations and images remain with their respective rights holders.
+First-person exercises and research questions are editorial drafts. For xindi’s own words, consult the linked original texts or documented interviews. The public edition includes the portfolio in Markdown, preview images and four WeChat article transcripts. Other works are linked to public sources. Private manuscripts, the full collection and original PDFs are excluded. Rights to works, translations and images remain with their respective rights holders.

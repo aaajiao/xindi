@@ -2,7 +2,7 @@
 
 [English](README.md) · **中文**
 
-**[v1.3.1](https://github.com/aaajiao/xindi/releases/tag/v1.3.1)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.3.1/xindi-v1.3.1.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[艺术家网站](https://xindizhou.com/)
+**[v1.3.2](https://github.com/aaajiao/xindi/releases/tag/v1.3.2)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.3.2/xindi-v1.3.2.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[四篇全文](references/wechat-pages.md)　·　[艺术家网站](https://xindizhou.com/)
 
 这是一个从艺术家与写作者 [xindi](https://xindizhou.com/) 的作品出发，协助创作、翻译与研究的 Codex Skill。
 
@@ -46,10 +46,10 @@
 
 ## 开始使用
 
-下载 [xindi-v1.3.1.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.1/xindi-v1.3.1.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
+下载 [xindi-v1.3.2.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.2/xindi-v1.3.2.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
 
 ```sh
-git clone --branch v1.3.1 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
+git clone --branch v1.3.2 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
 ```
 
 安装后在新的 Codex 会话中试写。
@@ -62,7 +62,9 @@ git clone --branch v1.3.1 --depth 1 https://github.com/aaajiao/xindi.git ~/.code
 
 ## 阅读路径
 
-[两次对谈与两份展览记录](references/wechat.md)补入 ASE 的五组问答、从艺的多人导览、陈元展评和 Project Lai 现场稿。可从口语改稿、双语题名、声音编排与发言人核对进入。公开包仅提供研究笔记与原链接。
+[两次对谈与两份展览记录](references/wechat.md)补入 ASE 的五组问答、从艺的多人导览、陈元展评和 Project Lai 现场稿。可从口语改稿、双语题名、声音编排与发言人核对进入。打开[逐页目录](references/wechat-pages.md)可直达四篇 Markdown 转写中的任一页，共 49 页。
+
+[ASE 对话](references/texts/wx-01.md) · [陈元展评](references/texts/wx-02.md) · [从艺多人导览](references/texts/wx-03.md) · [Project Lai 现场稿](references/texts/wx-04.md)
 
 中英文目录共用 29 个项目和一份艺术家简介。每项都有中英文介绍、检索词和创作提问。其中 8 个中文检索名标明为编辑描述。保留原始资料的语言、署名与引文。详尽的作品页及部分背景笔记仍以中文为主。
 
@@ -83,6 +85,8 @@ git clone --branch v1.3.1 --depth 1 https://github.com/aaajiao/xindi.git ~/.code
 python3 scripts/find.py --doc portfolio-2026 --page 20
 python3 scripts/find.py --doc portfolio-2026 亲密
 python3 scripts/find.py --doc wechat 睫毛
+python3 scripts/find.py --doc wx-03 睫毛上的晴天
+python3 scripts/find.py --doc wx-01 --page 3
 python3 scripts/find.py --doc field-notes Puzzle
 python3 scripts/find.py --lang en --doc editions "ghost cascade"
 python3 scripts/find.py --doc modes.en counter-read
@@ -101,4 +105,4 @@ python3 scripts/find.py --doc liquid-pages --page 12
 
 [VERSION](VERSION) 记录技能版本，Git 标签对应每次发布。作品目录依据 2026 年 12 月 15 日读取的官网，含 19 个作品页、4 个合作页、4 个写作页、2 个展览页，以及单列的简介。项目页可包含多件作品。
 
-第一人称练习和研究提问均为拟稿。引用艺术家本人请回到署名原文或可核实的访谈。公开版收录作品集的 Markdown 转录与图版预览。其他原作以公开来源链接提供，未收录私人手稿、文集全文或原始 PDF。作品、译文与图像的权利归各自权利人。
+第一人称练习和研究提问均为拟稿。引用艺术家本人请回到署名原文或可核实的访谈。公开版收录作品集的 Markdown 转录、图版预览及四篇微信文章的逐页转写。其他原作以公开来源链接提供，未收录私人手稿、文集全文或原始 PDF。作品、译文与图像的权利归各自权利人。

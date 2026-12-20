@@ -6,7 +6,10 @@ __pycache__/
 .env.*
 /private/
 /assets/
-/references/texts/
+# Keep manuscript files private except for the four published WeChat transcripts.
+/references/texts/*
+!/references/texts/wx-0[1-4].md
+/references/wechat-local.md
 *.pdf
 *.docx
 *.zip

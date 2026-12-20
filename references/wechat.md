@@ -4,9 +4,11 @@
 
 这里的页码按四份微信截图 PDF 各自计数，从 1 开始。它们与作品集 P01–P52、官网项目编号各自独立。标题和日期照页面，原链接供定位。下文是编者转述与对读。公开问答、经编辑的谈话、展评、展览图注分开引用。录音未随文章提供，文字中的重复可以核对，语速、音高和停顿秒数无法从截图复原。
 
+[四篇全文与逐页目录](wechat-pages.md) · 用 `python3 scripts/find.py --doc wx-03 --page 13` 读导览第 13 页。
+
 ## WX-01　陈雯熠问，xindi 答
 
-[《ASE对话｜xindi——慢船开往哪里：出走、回望与未完成的句子》](https://mp.weixin.qq.com/s/_V4rOVct-nuwzziP2gns5w) · 2026 年 9 月 15 日 · 署名 ASE FOUNDATION · ASE Art Library 发布。第 1–4 页共五组问答。第 5 页起有作品图注、第三人称简介及机构信息。第 5–6 页为《月河：乘慢船前往…》展览海报，列陈雯熠（Estrela Wenyi Chen）为策展人。
+[读全文](texts/wx-01.md) · [《ASE对话｜xindi——慢船开往哪里：出走、回望与未完成的句子》](https://mp.weixin.qq.com/s/_V4rOVct-nuwzziP2gns5w) · 2026 年 9 月 15 日 · 署名 ASE FOUNDATION · ASE Art Library 发布。第 1–4 页共五组问答。第 5 页起有作品图注、第三人称简介及机构信息。第 5–6 页为《月河：乘慢船前往…》展览海报，列陈雯熠（Estrela Wenyi Chen）为策展人。
 
 **第 1–2 页，第一、二答**　[慢船](projects/11.md)的邀请分成两步。朋友用自己愿意的长度接完一句话，还可以选择交一段声音。有人给东京地铁里的声音，有人给童年时母亲常唱的歌。共同经历出发，与受托处理这些材料，是 xindi 在回答里分开的两件事。最后由她组织叙事。想回家和想丢掉行李箱可以同时留下。下一答把能否出发、能否常回去和被迫流亡放在不同的位置。
 
@@ -18,7 +20,7 @@
 
 ## WX-02　陈元怎样读展览
 
-[《xindi｜ARTFORUM展评》](https://mp.weixin.qq.com/s/61NXZZZVAvkeX3Rc9QXSiA) · 2026 年 4 月 28 日 · 陈元撰文 · ARTFORUM中文网。第 1–2 页是正文，第 3 页有版权提示与平台内容。[同一作者的网页刊本](https://www.artforum.com.cn/picks/16234)按同一篇评论使用。
+[读全文](texts/wx-02.md) · [《xindi｜ARTFORUM展评》](https://mp.weixin.qq.com/s/61NXZZZVAvkeX3Rc9QXSiA) · 2026 年 4 月 28 日 · 陈元撰文 · ARTFORUM中文网。第 1–2 页是正文，第 3 页有版权提示与平台内容。[同一作者的网页刊本](https://www.artforum.com.cn/picks/16234)按同一篇评论使用。
 
 **第 1–2 页**　陈元从言语受阻进入展场，把口头录音转成 MIDI、音乐盒的孔与鸟脸、陶瓷烧制的偏移放在一起读。陈元借本雅明讨论翻译，另谈能指与所指。引用这些联系应署陈元。文中关于“残语”“半语者”的分类和中英术语对应，做语言学论证时另查原始研究。谈家庭语言和离散时，也要分清评论者概括与 WX-03 里的发言。
 
@@ -26,7 +28,7 @@
 
 ## WX-03　一次靠说话完成的导览
 
-[《116_xindi_叽叽喳喳》](https://mp.weixin.qq.com/s/xCnhcz_u-a7eBoOmREbrFg) · 2026 年 4 月 23 日 · 署名郭爱 · 从艺发布。封面标 Berlin 2026.04.02。文尾列 Guo Ai on xindi、Editor Shi Xiaopu。发言标记有 ai、xindi、乐乐、雨桑。小写 ai 是谈话中郭爱的称呼，第 8 页游戏段的 AI 才涉及人工智能。跨页时回到上一处明确的发言标记。
+[读全文](texts/wx-03.md) · [《116_xindi_叽叽喳喳》](https://mp.weixin.qq.com/s/xCnhcz_u-a7eBoOmREbrFg) · 2026 年 4 月 23 日 · 署名郭爱 · 从艺发布。封面标 Berlin 2026.04.02。文尾列 Guo Ai on xindi、Editor Shi Xiaopu。发言标记有 ai、xindi、乐乐、雨桑。小写 ai 是谈话中郭爱的称呼，第 8 页游戏段的 AI 才涉及人工智能。跨页时回到上一处明确的发言标记。
 
 | 截图页 | 说话人和动作 | 可以怎样读 |
 |---|---|---|
@@ -45,7 +47,7 @@
 
 ## WX-04　把展厅排成一卷磁带
 
-[《现场｜xindi：春天过敏》](https://mp.weixin.qq.com/s/W4sm55xD_x50s47rCU1M3w) · 2026 年 3 月 15 日 · 页面署名 xindi · Project Lai 发布。以第三人称说明、图注、嵌入诗句和展览资料分别著录。不要将整篇当成访谈录。
+[读全文](texts/wx-04.md) · [《现场｜xindi：春天过敏》](https://mp.weixin.qq.com/s/W4sm55xD_x50s47rCU1M3w) · 2026 年 3 月 15 日 · 页面署名 xindi · Project Lai 发布。以第三人称说明、图注、嵌入诗句和展览资料分别著录。不要将整篇当成访谈录。
 
 - **第 1–5 页**　在 una 依次排出过敏、靡靡之音、心上秋、残语。第 2 页的[影片](projects/14.md)与同名[个展](projects/01.md)分别定年。第 3 页注明上海现场的双屏装置。第 4 页把异形唱片、吧台和私密角落编进同一组。此页亦可查《没有打电话，没有维生素D！》的中文用名。
 - **第 5–10 页**　第 5 页中英文图注署 xindi 原小说与游戏脚本、aaajiao 视觉制作。第 6 页列《上海阳台》六件。第 8 页列十一件陶瓷及 3D 打印树脂。第 9、10 页把日记组作分成两件，分别标材料与尺寸。[作品集 P30](portfolio-2026.md#p30)的花盆声音组件另列，也与 WX-03 第 3 页的入口花盆分开。

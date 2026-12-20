@@ -42,8 +42,33 @@ NOTES = {
     "local-reading": ("本地写作笔记", "Local writing notes"),
     "thesis-audit": ("本地研究核查", "Local source check"),
 }
+WECHAT = {
+    "wx-01": {
+        "label": "ASE 访谈 · Q 陈雯熠，A xindi，另见图注和机构文字",
+        "label_en": "ASE interview · Q Estrela Wenyi Chen, A xindi. Captions and institutional text separate.",
+        "rank": 6,
+    },
+    "wx-02": {
+        "label": "展评 · 陈元撰文",
+        "label_en": "Exhibition review by Chen Yuan.",
+        "rank": 4,
+    },
+    "wx-03": {
+        "label": "多人对谈 · ai 是郭爱，另有 xindi、乐乐、雨桑",
+        "label_en": "Edited conversation · ai is Guo Ai. Other speakers include xindi, 乐乐 and 雨桑.",
+        "rank": 6,
+        "turn_labels": ["xindi", "乐乐", "雨桑", "ai"],
+    },
+    "wx-04": {
+        "label": "展览发布 · 分清图注、第三人称说明与引诗",
+        "label_en": "Exhibition post · distinguish captions, third-person copy and quoted verse.",
+        "rank": 4,
+    },
+}
 LOCAL = REF / "local-sources.json"
 TEXTS = json.loads(LOCAL.read_text(encoding="utf-8")) if LOCAL.is_file() else {}
+# Older local installations also listed these same four transcripts.
+TEXTS.update(WECHAT)
 CATALOGUE_EN = REF / "catalogue.en.json"
 ENGLISH = json.loads(CATALOGUE_EN.read_text(encoding="utf-8")) if CATALOGUE_EN.is_file() else {}
 
@@ -104,6 +129,8 @@ class Interface:
         if path.parent == REF / "texts":
             item = TEXTS[path.stem]
             label = self(item["label"], item.get("label_en", item["label"]))
+            if path.stem in WECHAT:
+                return self("微信刊文逐页转写", "WeChat article · page-by-page transcript") + " · " + label
             return self("仅供本地研究", "Local research only") + " · " + label
         return self(*NOTES[base_name(path.stem)])
 

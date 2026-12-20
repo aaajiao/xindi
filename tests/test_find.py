@@ -64,6 +64,31 @@ class SearchTests(unittest.TestCase):
             self.assertIn("Chinese title", find("--lang", "en", "--id", key))
         self.assertIn("optional", find("--lang", "en", "--id", "11"))
 
+    def test_wechat_transcript_pages_and_credits(self):
+        for doc, count, credit in [("wx-01", 9, "陈雯熠"), ("wx-02", 3, "陈元"),
+                                   ("wx-03", 25, "郭爱"), ("wx-04", 12, "展览发布")]:
+            with self.subTest(doc=doc):
+                whole = find("--doc", doc)
+                self.assertIn("微信刊文逐页转写", whole.splitlines()[0])
+                self.assertIn(credit, whole.splitlines()[0])
+                self.assertNotIn("仅供本地研究", whole.splitlines()[0])
+                headings = [line for line in whole.splitlines() if line.startswith("## p. ")]
+                self.assertEqual(headings, [f"## p. {n}" for n in range(1, count + 1)])
+                page = find("--doc", doc, "--page", str(count))
+                self.assertIn(f"p. {count}", page.splitlines())
+                find("--doc", doc, "--page", str(count + 1), status=2)
+
+    def test_wechat_speaker_and_source_language(self):
+        args = ("--doc", "wx-03", "睫毛上的晴天")
+        hit = find(*args)
+        self.assertIn("references/texts/wx-03.md · p. 3", hit)
+        self.assertIn("最近的发言标记 xindi", hit)
+        english = find("--lang", "en", *args)
+        self.assertIn("page-by-page transcript", english)
+        self.assertIn("Latest speaker label xindi", english)
+        self.assertIn("睫毛上的晴天", english)
+        self.assertNotIn("Local research only", english)
+
     def test_invalid_queries(self):
         for args in [("--id", "31"), ("--page", "1"), ("--limit", "0"),
                      ("--doc", "liquid-pages", "--page", "24"),
@@ -166,6 +191,21 @@ class LocalLayoutTests(unittest.TestCase):
         self.assertIn("这段文字", result)
         self.assertIn("仅供本地研究 · 引文", find(*args, script=self.cli))
         find("--lang", "en", "--doc", "../test.en", script=self.cli, status=2)
+
+    def test_bundled_transcripts_and_optional_local_manifest(self):
+        for key in ("wx-03", "wx-05", "draft"):
+            (self.ref / "texts" / f"{key}.md").write_text("# Talk\n\nxindi：开门", encoding="utf-8")
+        args = ("--doc", "wx-03", "开门")
+        initial = find(*args, script=self.cli)
+        self.assertIn("最近的发言标记 xindi", initial)
+        manifest = {key: {"label": "旧标签", "rank": 4} for key in ("wx-03", "draft")}
+        (self.ref / "local-sources.json").write_text(json.dumps(manifest), encoding="utf-8")
+        self.assertEqual(find(*args, script=self.cli), initial)
+        hits = find("开门", script=self.cli)
+        self.assertEqual(hits.count("wx-03.md"), 1)
+        self.assertIn("仅供本地研究 · 旧标签", hits)
+        self.assertNotIn("wx-05.md", hits)
+        find("--doc", "wx-05", script=self.cli, status=2)
 
     def test_printed_speaker_is_carried_across_pages(self):
         manifest = {"trial": {"label": "对话", "rank": 6, "turn_labels": ["讲者", "听众"]}}

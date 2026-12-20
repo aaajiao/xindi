@@ -1,6 +1,6 @@
 # 原始资料入口
 
-[四篇微信资料](wechat.md) · [English](wechat.en.md)。用 `--doc wechat` 查中文，`--lang en --doc wechat` 查英文。原链接标明来源，截图与转写不在公开包内。
+[四篇微信资料](wechat.md) · [English](wechat.en.md)。用 `--doc wechat` 查中文笔记，`--lang en --doc wechat` 查英文笔记。读[四篇逐页全文](wechat-pages.md)用 `--doc wx-01` 至 `--doc wx-04`，加 `--page` 指定页码。
 
 [2026 作品集 · P01–52](portfolio-2026.md)　·　[版本核对](portfolio-notes.md)　·　[写作的入口](writing.md)
 

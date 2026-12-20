@@ -1,10 +1,28 @@
 # xindi
 
-**[v1.1.0](https://github.com/aaajiao/xindi/releases/tag/v1.1.0)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.1.0/xindi-v1.1.0.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[艺术家网站](https://xindizhou.com/)
+**[v1.2.0](https://github.com/aaajiao/xindi/releases/tag/v1.2.0)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[艺术家网站](https://xindizhou.com/)
 
 一滴水想帮助一个快干了的东西。对方想知道，干了以后，自己有没有骨头。现在该由谁改变方向？
 
-这个问题来自 xindi 的小说[《剩余液体》](references/liquid-pages.md)。用这个 Codex skill 写作时，可以从一个这样的小麻烦出发。让一件作品带来提问，再找另一件会改变提问的作品。写下去，也让材料有机会推翻最初的想法。
+这个问题来自 xindi 的小说[《剩余液体》](references/liquid-pages.md)。用这个 Codex skill 写作时，可以从一个这样的小麻烦出发。先读手头的文字、图像或场地条件。需要时，再找一件作品来改变最初的提问。
+
+## 九种工作方法
+
+在新会话中输入 `$xindi` 和你的问题。也可以点明任务，例如 `$xindi rewrite`。这些词用来提示写作方式，可以省略或组合。下载后在浏览器打开 [tools/cards.html](tools/cards.html)，选一张卡，换成自己的材料，再复制到会话里。页面离线运行，不上传或保存输入。
+
+| 构思与写作 | 合作与现场 | 研究与核查 |
+|---|---|---|
+| `create` 构思作品 | `interview` 核对原话或拟答 | `research` 历史与理论 |
+| `voice` 第一人称拟稿 | `performance` 排练声音谱 | `archive` 编排档案 |
+| `rewrite` 修改原稿 | `translate` 翻译与朗读 | `counter-read` 反向阅读 |
+
+> $xindi counter-read 从滑梯的制造地点出发，读一遍《猪吞蛇》。把它理解为寓言，能解释什么，又漏了什么？
+
+> $xindi performance 房间里放了一支麦克风和一张空白歌单。写一份两分钟的声音谱。观众不选歌时，演出也能继续。
+
+[九个完整示例](references/modes.md)　·　[从旧站作品、展场文字和声音合作读起](references/field-notes.md)　·　[声音档案](references/listening.md)　·　[版本实验和改稿记录](references/practice.md)
+
+改稿反馈与听辨片段只在明确要求保存时写入本机的 `~/.local/share/xindi/notes/`。记录按编号分开，采用明文存储。普通检索不会读它们。升级时保留这个目录。若已有带私有手稿的完整版，请勿用公开包覆盖。
 
 ## 读作品集
 
@@ -14,13 +32,13 @@
 
 ## 开始使用
 
-下载 [xindi-v1.1.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.1.0/xindi-v1.1.0.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
+下载 [xindi-v1.2.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
 
 ```sh
-git clone --branch v1.1.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
+git clone --branch v1.2.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
 ```
 
-在新的 Codex 会话里输入 `$xindi` 和你的问题。
+安装后在新的 Codex 会话中试写。
 
 > $xindi 我想做一件新作品，关于公共洗衣房里烘干后没人来拿的衣服。用第一人称写一段中文，再说说怎样调查“早就干了”这句话。
 
@@ -43,12 +61,16 @@ git clone --branch v1.1.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.code
 
 ```sh
 python3 scripts/find.py --doc portfolio-2026 --page 20
-python3 scripts/find.py --doc portfolio-2026 ASCII
+python3 scripts/find.py --doc portfolio-2026 亲密
+python3 scripts/find.py --doc field-notes Puzzle
+python3 scripts/find.py --doc writing 亲密 缝纫
 python3 scripts/find.py "口水"
 python3 scripts/find.py --id 23
 python3 scripts/find.py --doc interviews 猪吞蛇
 python3 scripts/find.py --doc liquid-pages --page 12
 ```
+
+原词无结果时会尝试 15 组中英检索词中的对应项，并标明编辑补词。可用 `--exact` 关闭。输出区分拟稿、书目、作品集编注和页码摘要。需要引语时回到署名原件。开发者可运行 `python3 -B -m unittest discover -s tests` 检查检索和本地记录。
 
 ## 版本与来源
 
@@ -58,10 +80,10 @@ python3 scripts/find.py --doc liquid-pages --page 12
 
 ## English
 
-A Codex skill for first-person drafting, translation and research through the work of [xindi](https://xindizhou.com/). Start with an action, compare how it changes across two works, and ask what evidence could change your reading.
+A Codex skill for first-person drafting, translation and research through the work of [xindi](https://xindizhou.com/). Begin with the source or the situation at hand. Ask what could change your reading. Choose a [working method](references/modes.md) or describe the task in your own words. Open `tools/cards.html` locally for nine editable prompts. Artist feedback and listening notes are stored only on request, outside the installation folder.
 
-Install the `xindi` folder from the [release](https://github.com/aaajiao/xindi/releases/tag/v1.1.0) under `~/.codex/skills/`. In a new session, try this prompt.
+Install the `xindi` folder from the [release](https://github.com/aaajiao/xindi/releases/tag/v1.2.0) under `~/.codex/skills/`. In a new session, try this prompt.
 
-> $xindi Write a short first-person proposal about someone holding a lift door open for footsteps that never arrive. Then suggest a way to study how long “a moment” lasts.
+> $xindi create Write a short first-person proposal about someone holding a lift door open for footsteps that never arrive. Then suggest a way to study how long “a moment” lasts.
 
 Read the [2026 portfolio](references/portfolio-2026.md) in English, with 52 numbered pages and 50 offline plates. The [editorial notes](references/portfolio-notes.md) distinguish the portfolio from website and player records. Most notes are in Chinese. The [catalogue](references/index.md) includes English titles. The [page guide](references/liquid-pages.md) maps the Chinese and English editions of *Liquid Left*. Drafts and interpretive questions are editorial exercises. For quotations, consult the linked primary sources.

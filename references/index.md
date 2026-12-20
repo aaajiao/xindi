@@ -1,5 +1,7 @@
 # xindi 的作品目录
 
+[旧站、声音设计、展场文字与活动](field-notes.md)　·　[声音档案](listening.md)
+
 [作品集 P01–P52](portfolio-2026.md)　·　[版本与图像说明](portfolio-notes.md)　·　[从写作进入作品](writing.md)
 
 P 表示作品集文件页序。官网编号按目录独立排列。履历中仅列名的项目与有独立作品页的项目分开记录。

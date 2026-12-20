@@ -26,3 +26,7 @@ __pycache__/
 /references/local-reading.md
 /references/cuddle-notes.md
 *.pages
+!/tools/cards.html
+/references/local-sources.json
+/references/thesis-audit.md
+*.jsonl

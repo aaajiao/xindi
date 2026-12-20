@@ -26,6 +26,8 @@
 
 ## 3. 可定位到声音版本的广播
 
+另见[个人音轨与整期节目的计时](listening.md)、[两项声音设计与影片署名](field-notes.md#sound-design)及[选歌邀请的第一人称作品文字](field-notes.md#still-soaking)。节目、合作者与叙述者各自署名。
+
 - **2024-07-09，[Listening into hope | Spatial Strategies](https://refugeworldwide.com/radio/listening-into-hope-spatial-strategies-09-jul-2024)**。Refuge Worldwide 的实验性多人谈话节目，参与者列有 Xindi Zhou。[电台整期录音](https://soundcloud.com/refugeworldwide/listening-into-hope-spatial)时长 2:58:20，7 月 10 日上传。xindi 的[个人版本 We Still Need To Talk](https://soundcloud.com/lowercasedxindi/we-still-need-to-talk-refuge-worldwide-version)时长 12:44，8 月 27 日上传。[作品页](https://xindizhou.com/We-Still-Need-to-Talk)把现场作品标为 14 分钟，描述她用诗歌、歌唱和声音处理仇恨、沟通与希望。作品页与电台均记 2024 年 7 月 9 日，CV 第 3 页列 2025 年，以前两项为准。不能把个人版当作整期访谈，也未确定其在整期节目中的时间点。
 - **2025-06-29，SAVVYZΛΛR 的 [Shorelines: Listening to a Voyage of Echoes](https://www.savvy-contemporary.com/en/events/2025/shorelines/)（另有[德文站页面](https://www.savvy-contemporary.com/de/events/2025/shorelines/)）。** 柏林、波茨坦调频及线上广播。曲目表第二项是 xindi 的 [On A Slow Boat to…](https://soundcloud.com/lowercasedxindi/on-a-slow-boat-to)，7:04，2 月 27 日上传。[艺术家自述](https://xindizhou.com/On-a-Slow-Boat-to)说明她请近年来离开中国的朋友补完一个未完句，再把他们的声音编成旋律。九人提供文字和声音，不能把每个“我”都归给 xindi。
 - **2025-08-11，Archipel Radio takeover。** [xindi 发布的 fill my heart with song, not blue, and let me sing forevermore](https://soundcloud.com/lowercasedxindi/fill-my-heart-with-song-not-blue-and-let-me-sing-forevermore)时长 20:23，8 月 20 日上传。日期与节目关系来自她的曲目说明，未找到独立节目单。不将此段时长套用到[同题影像](https://xindizhou.com/Fill-my-heart-with-song-not-blue-and-let-me-sing-forevermore)。

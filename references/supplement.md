@@ -26,6 +26,10 @@
 - **Her Tropical Diaries**。[柏林白湖艺术学院数字刺绣工作坊](https://kh-berlin.de/hochschule/einrichtungen/werkstaetten/digitales-sticken)在 Xindi Zhou 名下列有 2024/25 冬季学期、Raumstrategien、该题及两图。可与官网 *Her tropical diary, leaves leaves* 对读，保留标题差异。另见[学院 Friction 档案](https://kh-berlin.de/en/projects/project-detail/4015)，多幅他人作品的照片标 xindi 持有图片权利，勿把作品作者随图归入。
 - **Várzea, Spaces for Relief**。[柏林白湖艺术学院圣保罗项目档案](https://kh-berlin.de/en/projects/project-detail/4220)在贡献者中明确列 Xindi Zhou，组图说明中也有 xindi 与其他四位成员。可确认参加 2025 年第 36 届圣保罗双年展的公共项目。个人具体分工另据官网 *Floodplain of the Body*。
 
+## 旧站与声音合作
+
+[*Just schlafen, influencer*、《毛种》与 *eo*](field-notes.md#halle-6) 有一张合并的艺术家作品页，分别记录三件作品。另见 [Puzzle 与 Garden of Nowhere](field-notes.md#sound-design) 的声音设计署名。原有官网编号保持不变。
+
 ## 尚待辨认
 
-旧目录线索《毛种》、*Just schlafen, influencer* 等缺可核对的独立作品页。*Where Did All The Deleted Text Go?* 和 *A Strangler Fig’s Dream* 先按履历第 2 页各自登记，勿凭相同的植物或删除意象同官网的 *The Writer’s Dream, in Chewing* 合并。对艺术家未再列出的旧作，保留可核验出处与其当时的描述，不推测撤下缘由。
+*Where Did All The Deleted Text Go?* 和 *A Strangler Fig’s Dream* 先按履历第 2 页各自登记，勿凭相同的植物或删除意象同官网的 *The Writer’s Dream, in Chewing* 合并。对艺术家未再列出的旧作，保留可核验出处与其当时的描述，不推测撤下缘由。

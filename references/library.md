@@ -2,6 +2,8 @@
 
 [2026 作品集 · P01–52](portfolio-2026.md)　·　[版本核对](portfolio-notes.md)　·　[写作的入口](writing.md)
 
+查询[补充来源](field-notes.md)、[声音版本](listening.md)和[写作实验](practice.md)，分别用 `--doc field-notes`、`--doc listening` 和 `--doc practice`。输入 `--help` 查看本包可用文档。关键词先按原词归一检索。无结果时用 15 组编辑整理的中英词对辅助查找，屏幕会列出扩展词。`--exact` 关闭扩展，仍归一大小写和标点。私人修改记录独立保存在安装目录外，不进入搜索。
+
 使用 `python3 scripts/find.py --doc portfolio-2026 --page 20` 打开一页。作品集有 50 张离线图版。图像描述是检索辅助，拟作事实引述请回到对应文字或可见画面。
 
 本页链接到艺术家或出版机构提供的公开版本。核实题名、文字、版面及署名时请打开对应版本。图片可从每件[项目](index.md)的编号链接查看，拍摄者信息以原页标注为准。播放器和游戏保留原始入口。

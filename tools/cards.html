@@ -1,0 +1,105 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xindi · 九张调用卡</title>
+<style>
+:root{--ink:#172e25;--muted:#52645a;--bg:#faf9f2;--line:#c5cfc4;--leaf:#115840;--red:#a03b22;--milk:#f1f3ea}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.82 -apple-system,'PingFang SC',sans-serif}html{scroll-padding-top:80px}h1,h2,h3,.brand{font-family:Georgia,'Songti SC',serif;font-weight:600;line-height:1.35}h1,h2,h3,p{margin:0}a{color:var(--leaf);text-underline-offset:4px}a:hover{color:var(--red)}nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}nav div,main{max-width:1120px;padding-inline:34px;margin:auto}nav div{display:flex;align-items:center;gap:26px;height:62px}nav a{font-size:14px;text-decoration:none}.brand{margin-right:auto;font-size:30px;font-style:italic}.intro{padding:42px 0 30px}.intro h1{font-size:clamp(34px,4.2vw,54px);margin:8px 0 12px}.intro p{max-width:49em;color:var(--muted)}small,.key,.n{font:13px/1.55 ui-monospace,Menlo,monospace;color:var(--muted)}.key{color:var(--red);margin-bottom:5px}.desk{display:grid;grid-template-columns:235px minmax(0,1fr);border-block:1px solid var(--ink);padding:24px 0 28px;gap:40px}button,textarea{font:inherit}button{cursor:pointer}button:focus-visible,textarea:focus-visible{outline:2px solid var(--red);outline-offset:3px}.modes{display:flex;flex-direction:column;gap:3px}.modes button{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;display:flex;align-items:center;gap:18px}.modes button:hover{background:#e2ebdf}.modes button[aria-pressed=true]{color:white;background:var(--leaf)}.modes button[aria-pressed=true] .n{color:white}#panel h2{font-size:26px;margin:0 0 12px}label{display:block;color:var(--muted);font-size:14px;margin:6px 0}textarea{width:100%;padding:11px 15px;border:1px solid var(--line);border-radius:3px;background:#fffef9;display:block;resize:vertical;min-height:84px;line-height:1.68;color:var(--ink)}#draft{background:var(--milk);min-height:150px;font-size:15px}.act{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:12px}.act button{background:var(--leaf);color:white;border:1px solid var(--leaf);padding:6px 16px;font-size:15px;border-radius:4px}.act .reset{background:transparent;color:var(--leaf)}#status{font-size:14px;color:var(--red)}.test{margin-top:15px;font-size:14px;color:var(--muted)}.test strong{color:var(--red)}article{max-width:895px;margin:66px auto 0}article h2{font-size:30px;margin:56px 0 20px;padding-top:12px;border-top:1px solid var(--ink)}article h3{font-size:23px;margin:34px 0 15px}article p,li{margin:14px 0}.table-scroll{overflow:auto}table{width:100%;font-size:14px;border-collapse:collapse;line-height:1.7}th,td{text-align:left;padding:10px;vertical-align:top;min-width:106px;border-bottom:1px solid var(--line)}th{background:#e5ece0}code{overflow-wrap:anywhere;white-space:normal;font-size:13px}footer{margin:60px 0 42px;border-top:1px solid var(--line);padding-top:17px;font-size:14px;color:var(--muted)}footer a{float:right}
+@media(max-width:740px){nav div,main{padding-inline:19px}nav div{gap:15px}nav a{font-size:13px}.brand{font-size:24px}.desk{display:block;padding:18px 0}.modes{display:grid;gap:4px;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:25px}.modes button{padding:7px 3px;justify-content:center;text-align:center;font-size:13px}.n{display:none}.intro{padding:25px 0 18px}.intro p{font-size:14px}#panel h2{font-size:22px}#draft{min-height:230px}.table-scroll table{min-width:620px}article h2{font-size:25px}}
+@media print{nav,.desk,.intro p,footer{display:none}.table-scroll{overflow:visible}tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}article{margin-top:10px}}
+textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #b04320;outline-offset:3px} .desk{margin-bottom:30px}footer{margin-top:0} @media print{.desk{display:block}.modes,.act{display:none}}
+</style></head>
+<body id="top"><nav><div><a class="brand" href="#top">xindi</a><a href="#desk">调用卡</a><a href="https://github.com/aaajiao/xindi/blob/v1.2.0/references/modes.md">方法</a><a href="https://github.com/aaajiao/xindi/tree/v1.2.0">GitHub ↗</a></div></nav>
+<main><header class="intro"><small>v1.2.0　/　xindi Skill　·　09 种任务</small><h1>从哪一句开始？</h1><p>选一项任务，换成自己的材料。复制生成的文字，到装有 $xindi 的会话里使用。页面只在本机组合文字，不联网提交内容，也不保存输入。</p></header>
+<section class="desk" id="desk"><div class="modes" aria-label="任务选择"><button data-number="0" aria-pressed="false"><span class="n">01</span>构思新作品</button><button data-number="1" aria-pressed="false"><span class="n">02</span>第一人称</button><button data-number="2" aria-pressed="false"><span class="n">03</span>给原稿改字</button><button data-number="3" aria-pressed="false"><span class="n">04</span>采访与事实</button><button data-number="4" aria-pressed="false"><span class="n">05</span>声音与排练</button><button data-number="5" aria-pressed="false"><span class="n">06</span>中英翻译</button><button data-number="6" aria-pressed="false"><span class="n">07</span>历史与理论</button><button data-number="7" aria-pressed="false"><span class="n">08</span>档案与署名</button><button data-number="8" aria-pressed="false"><span class="n">09</span>反向阅读</button></div><div id="panel"><div class="key" id="key"></div><h2 id="question"></h2>
+<label for="topic">这次的材料或限制</label><textarea id="topic" autocomplete="off" spellcheck="false" rows="2"></textarea>
+<label for="draft">可复制的调用文字</label><textarea readonly id="draft" rows="7"></textarea>
+<div class="act"><button id="copy">复制调用文字</button><button id="reset" class="reset">恢复示例</button><span id="status" role="status"></span></div>
+<p class="test"><strong>读完后检查　</strong><span id="review"></span></p></div></section><footer>这些情境是试写提示，引用作品请核对原件。　<a href="#top">返回开头 ↑</a></footer></main>
+<script>
+const modes = ["create", "voice", "rewrite", "interview", "performance", "translate", "research", "archive", "counter-read"];
+const examples = [
+  [
+    "构思新作品",
+    "什么让它只能发生在这里？",
+    "公共洗衣房，一台烘干机显示还剩一分钟。",
+    "请给我三个不同的开始。第一种让场地里的计时决定动作，第二种从文字或图像的位置出发，第三种由两个人的约定决定。三种之间不共用道具。选一个离开这里就无法成立的方案，用第一人称写成 200 字以内的试作。把需要现场验证的条件留在稿外。",
+    "看三种方案改变了什么。只换一种物件、保留同一套情节，仍然是一个方案。"
+  ],
+  [
+    "第一人称",
+    "这次的“我”在对谁说？",
+    "展览上有一把椅子，坐下去才能听清声音。写给正站在门口的人。",
+    "从我做了什么、对方可以怎样回应写起，给一段 120 字的第一人称拟稿。对方可以拒绝。只用我给的情境，不补写童年、家庭或已经发生的展览。正文里不要介绍艺术家。",
+    "读完后，门口的人知道自己可以做什么。核对是否有一句凭空出现的私生活。"
+  ],
+  [
+    "给原稿改字",
+    "哪一句不顺，反而应该保留？",
+    "我把耳机给你。我把耳机给你。第二次，给你的已经没电了。",
+    "这是我写的草稿。只做一次轻量修改，保留人称、重复和断句。给出可直接使用的版本。再挑出一处你刻意没改的地方，告诉我它对时间、声音或意思有什么用。不要添新的意象。",
+    "先判断作者已经完成的工作，再决定哪里需要编辑。记录这一次修改，不把偏好扩展成永远如此。"
+  ],
+  [
+    "采访与事实",
+    "采访者的前提有多可靠？",
+    "采访者说我一贯认为，亲密就是消除人与人之间的边界。",
+    "先找最能支持采访者的公开材料，再找最能限制这个说法的一处。分别标出本人说过的、作品人物说过的和读者的推论，并给我定位到节或页的来源。接着另写一段可口述的英文拟答，80 词以内。没有证据的旧发言不要加引号。",
+    "能同时解释这个读法从哪里来，以及“一贯”为什么需要收窄。拟答与原话应一眼可分。"
+  ],
+  [
+    "声音与排练",
+    "一句话能唱多长，谁来决定？",
+    "自助结账机前两分钟。不能录音录像，不能妨碍任何顾客。",
+    "请先想出三种决定声音何时开始和停止的条件，分别来自机器、文字和两个人的约定。选一个最依赖这个场地的，写成从 00:00 到 02:00 的分秒谱。给出现场器材、提示没出现或观众不回应时的处理。另附 80 字内的观众说明。区分现场待验证条件和已知事实。",
+    "试着把计时器拿掉。若作品还能由一次真实发生的变化推进，就有了排练的起点。需要使用场地设备的方案先列出许可和试机条件。"
+  ],
+  [
+    "中英翻译",
+    "代词变了，谁被算进来？",
+    "比较 On A Slow Boat to… 的作品集 P32 和艺术家官网的结尾。",
+    "先列两处可核的最短原词组和来源。各给一种中文译法，指出所有格、单复数和停顿改变了谁在说话。再按口头朗读处理一遍。原词、你的译文与口语改写分栏，不能推断修改先后或动机。",
+    "译文的差异要能从两个来源读出来。英译者做的选择不要自动算作 xindi 一贯的英文习惯。"
+  ],
+  [
+    "历史与理论",
+    "作品怎样决定要查的证据？",
+    "自动字幕上一行消失时，下一行里的“我”会被理解为谁？",
+    "从一个可定位的作品细节开始，把它转成一个可反驳的研究问题。给我研究摘要、比较材料、一个相反解释，以及什么观察会迫使我修改判断。区分现有证据和未做的试验。让论文独立成立。引用重要史料时核对独立来源，政治史需有中文与独立英文材料。给编辑的稿件和仅供本地的取材说明分开。",
+    "先找能让自己改变主意的证据。文学细节可以决定测试什么，不能替代测试结果。"
+  ],
+  [
+    "档案与署名",
+    "哪些句子还有证据，哪些只剩下推测？",
+    "一则原文找不到、但有两次不同转述的公开留言。",
+    "先把两次转述、能查到的原始记录和时间分开。给出一条档案样例，记录称呼对象、日期或时段、版本、编辑动作、可公开范围和不确定性。同一原文的转载不能当两个独立证人。未证实删除就只写未找到，不补写缺失的留言。材料不足时给待填记录。",
+    "在记录中留下空位。研究者的判断不应进入原话栏。"
+  ],
+  [
+    "反向阅读",
+    "这一次，允许作品反驳我们吗？",
+    "找一件不能用“柔软”“倾听”或“非人类亲密”充分解释的 xindi 作品。",
+    "先从作品材料、分工、制造地点或使用条件中找证据，再读现有世界观。提出一种能解释更多细节的读法，并指出仍有哪个细节不合。如果哪句旧推论应暂缓使用，请具体指出。不要擅自改写档案或艺术家原话。",
+    "新材料能否改变此前的判断，比重复一套熟悉的修辞更能检验这个技能。"
+  ]
+];
+const byId=id=>document.getElementById(id);
+let picked=0; const drafts=examples.map(r=>r[2]);
+const buttons=Array.from(document.querySelectorAll('button[data-number]'));
+function compose(){
+ const value=byId('topic').value;
+ drafts[picked]=value;
+ byId('draft').value='$xindi '+modes[picked]+' '+value.trim()+'\n\n'+examples[picked][3];byId('status').textContent='';
+}
+function choose(n){
+ picked=n;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===n)));
+ const row=examples[n];byId('key').textContent=String(n+1).padStart(2,'0')+'　/　'+modes[n]+'　·　'+row[0];
+ byId('topic').value=drafts[n];byId('question').textContent=row[1];byId('review').textContent=row[4];compose()
+}
+buttons.forEach((b,i)=>b.onclick=()=>choose(i));
+byId('topic').oninput=compose;
+byId('reset').onclick=()=>{drafts[picked]=examples[picked][2];choose(picked)};
+byId('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(byId('draft').value);byId('status').textContent='已复制'}
+ catch{byId('draft').focus();byId('draft').select();byId('status').textContent='已选中，请按 ⌘C 或 Ctrl+C'}
+};
+choose(0);
+</script></body></html>

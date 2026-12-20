@@ -1,5 +1,7 @@
 # 《剩余液体》 / Liquid Left　逐页索引
 
+[中文全文 / Chinese text](texts/liquid-zh.md) · [文集版 / Collection](texts/theway.md#p96) · [写作目录 / Writings](readings.md)
+
 **中文** · [English](liquid-pages.en.md)
 
 xindi，2021 年短篇。[作品页](https://xindizhou.com/Liquid-Left)列出[中文原作](https://files.cargocollective.com/712547/-.pdf)与 [ghost cascade 英译本](https://files.cargocollective.com/712547/Liquid-Left.pdf)。以下按 PDF 文件页序计，封面为第 1 页。中英页码按情节对应，英文重排且有措辞差异。表中为检索提示，非原文引句。粗体标明中文正文的六个分节题。

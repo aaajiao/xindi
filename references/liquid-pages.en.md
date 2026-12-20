@@ -1,5 +1,7 @@
 # Liquid Left / 剩余液体 · Parallel page guide
 
+[中文全文 / Chinese text](texts/liquid-zh.md) · [文集版 / Collection](texts/theway.md#p96) · [写作目录 / Writings](readings.md)
+
 **English** · [中文](liquid-pages.md)
 
 xindi, 2021. The [project page](https://xindizhou.com/Liquid-Left) links the [Chinese original](https://files.cargocollective.com/712547/-.pdf) and the [English translation by ghost cascade](https://files.cargocollective.com/712547/Liquid-Left.pdf). Count PDF pages from the cover. The lines below are editorial summaries keyed to events. Use the actual edition for quotations or line breaks. The six section headings are shown in bold.

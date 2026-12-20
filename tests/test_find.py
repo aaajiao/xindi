@@ -89,6 +89,49 @@ class SearchTests(unittest.TestCase):
         self.assertIn("睫毛上的晴天", english)
         self.assertNotIn("Local research only", english)
 
+    def test_writing_transcripts_and_page_boundaries(self):
+        for doc, count, label in [
+                ("liquid-zh", 23, "OCR"), ("green-zh", 6, "Chinese fiction"),
+                ("cuddle-zh", 5, "working draft"), ("closeness", 9, "embedded quotations"),
+                ("theway", 136, "each byline"), ("mimi", 28, "fictional speakers")]:
+            with self.subTest(doc=doc):
+                whole = find("--doc", doc, "--lang", "en").splitlines()
+                self.assertIn("Writing transcript", whole[0])
+                self.assertIn(label, whole[0])
+                self.assertEqual([line for line in whole if line.startswith("## p. ")],
+                                 [f"## p. {n}" for n in range(1, count + 1)])
+                page = find("--doc", doc, "--page", str(count))
+                self.assertIn(f"p. {count}", page.splitlines())
+                self.assertNotIn("<a name=", page)
+                find("--doc", doc, "--page", str(count + 1), status=2)
+        self.assertIn("写作全文与版本目录", find("--doc", "readings").splitlines()[0])
+        self.assertIn("Writing transcripts and editions", find("--lang", "en", "--doc", "readings"))
+
+    def test_text_search_and_editorial_summaries(self):
+        for doc, term, page in [("green-zh", "我想逃开蕨", 4), ("cuddle-zh", "霸王蕨", 2),
+                                ("closeness", "海子", 7), ("mimi", "Love Coo Coo", 19),
+                                ("liquid-zh", "等待一个枯萎的时刻", 12)]:
+            with self.subTest(doc=doc):
+                hit = find("--lang", "en", "--doc", doc, term)
+                self.assertIn(f"texts/{doc}.md · p. {page} · Writing transcript", hit)
+                self.assertNotIn("Editorial summary", hit)
+        self.assertIn("引诗署名海子", find("--doc", "closeness", "--page", "7"))
+        self.assertIn("摘要", find("--doc", "liquid-pages", "--page", "12"))
+
+    def test_collection_spread_and_translation_credits(self):
+        page = find("--doc", "theway", "--page", "33")
+        self.assertIn("跨页合读", page)
+        self.assertNotIn("~~~", page)
+        self.assertIn("p. 33", find("--doc", "theway", "最后的语言"))
+        for page, term in [(53, "A single thin sheet"), (96, "once plumped")]:
+            with self.subTest(page=page):
+                hit = find("--lang", "en", "--doc", "theway", term)
+                self.assertIn(f"p. {page} · Writing transcript", hit)
+                self.assertIn("English translation by ghost cascade", hit)
+                self.assertNotIn("~~~", hit)
+                original = find("--doc", "theway", "--page", str(page + 1))
+                self.assertNotIn("ghost cascade", original.splitlines()[1])
+
     def test_invalid_queries(self):
         for args in [("--id", "31"), ("--page", "1"), ("--limit", "0"),
                      ("--doc", "liquid-pages", "--page", "24"),
@@ -226,11 +269,11 @@ class LocalLayoutTests(unittest.TestCase):
             target.parent.mkdir(exist_ok=True)
             target.write_text("hidden-test-value", encoding="utf-8")
         self.assertIn("公开书目", find("--doc", "theway", script=self.cli, status=2))
-        manifest = {"theway": {"label": "sample", "rank": 7}}
+        manifest = {"private-book": {"label": "sample", "rank": 7}}
         (self.ref / "local-sources.json").write_text(json.dumps(manifest), encoding="utf-8")
         text = "# Book\n\n## p. 33\n\nFirst\nsecond\n\n> 跨页合读\n\n## p. 34\n\nNext"
-        (self.ref / "texts" / "theway.md").write_text(text, encoding="utf-8")
-        output = find("--doc", "theway", "--page", "33", script=self.cli)
+        (self.ref / "texts" / "private-book.md").write_text(text, encoding="utf-8")
+        output = find("--doc", "private-book", "--page", "33", script=self.cli)
         self.assertIn("跨页合读", output)
         self.assertNotIn("Next", output)
         self.assertIn("仅供本地", output)

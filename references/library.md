@@ -1,5 +1,7 @@
 # 原始资料入口
 
+[写作全文与版本目录 / Writings and editions](readings.md)
+
 [四篇微信资料](wechat.md) · [English](wechat.en.md)。用 `--doc wechat` 查中文笔记，`--lang en --doc wechat` 查英文笔记。读[四篇逐页全文](wechat-pages.md)用 `--doc wx-01` 至 `--doc wx-04`，加 `--page` 指定页码。
 
 [2026 作品集 · P01–52](portfolio-2026.md)　·　[版本核对](portfolio-notes.md)　·　[写作的入口](writing.md)
@@ -16,7 +18,7 @@
 | 《绿舌头》 | [中文 6 页](https://files.cargocollective.com/712547/--final.pdf) · [ghost cascade 英译 9 页](https://files.cargocollective.com/712547/The-Green-Tongue-.pdf) | [作品](projects/27.md) · [《巫读娃娃》](publications.md) |
 | 《像花卷一样拥抱》 | [ghost cascade 英译 PDF](https://files.cargocollective.com/712547/cuddle-like-steamed-rolls.pdf) | [刊方中英文网页](publications.md) |
 | White Gold, Rubber Fever | [分署名笔记 DOCX](https://files.cargocollective.com/712547/artist-notes-White-gold-rubber-fever.docx) | [分工](projects/24.md)。三段分别归各自署名人，xindi 的文字在中段。 |
-| The Way We Talk, The Way We Melt | [目录照片](https://payload.cargocollective.com/1/22/712547/14594891/DSC00253-2_o.jpg) | [书影](projects/26.md)与[三辑目录](publications.md)。公开包只收录研究笔记，不含全书。 |
+| The Way We Talk, The Way We Melt | [目录照片](https://payload.cargocollective.com/1/22/712547/14594891/DSC00253-2_o.jpg) | [书影](projects/26.md)与[三辑目录](publications.md)。[文集内文](texts/theway.md)保留 136 页页序，图中文字按可辨部分转录。 |
 | 履历 | [官网简介](https://xindizhou.com/What-is-xindi) · [CV 2026](https://files.cargocollective.com/712547/xindi---cv-2026.pdf) | [站外资料](public.md) · [冲突与核查](audit.md) |
 
 [结构化目录](catalogue.json)以官网页面为单位，含题名、时间、媒介、检索词、摘要、新拟问题、相关项目编号、原始网址与播放器。编号 22、23 仅有目录缩略图，编号 30 为简介。相关编号用于对读，不推定改编关系。

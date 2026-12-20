@@ -6,9 +6,15 @@ __pycache__/
 .env.*
 /private/
 /assets/
-# Keep manuscript files private except for the four published WeChat transcripts.
+# Track only the listed editions and selected pages containing visual text.
 /references/texts/*
 !/references/texts/wx-0[1-4].md
+!/references/texts/closeness.md
+!/references/texts/cuddle-zh.md
+!/references/texts/green-zh.md
+!/references/texts/liquid-zh.md
+!/references/texts/mimi.md
+!/references/texts/theway.md
 /references/wechat-local.md
 *.pdf
 *.docx
@@ -22,6 +28,14 @@ __pycache__/
 *.mp4
 *.wav
 *.mov
+
+!/references/texts/theway/
+/references/texts/theway/*
+!/references/texts/theway/p-00[89].jpg
+!/references/texts/theway/p-01[23].jpg
+!/references/texts/theway/p-02[789].jpg
+!/references/texts/theway/p-03[0-57].jpg
+!/references/texts/theway/p-04[89].jpg
 
 # Versioned plates rendered from the portfolio
 !/references/portfolio-2026/p[0-9][0-9].jpg

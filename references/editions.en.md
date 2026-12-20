@@ -1,5 +1,7 @@
 # Which text, whose voice?
 
+[写作全文与版本目录 / Writings and editions](readings.md)
+
 **English** · [中文](editions.md) · [Writing across languages](languages.en.md) · [Source library](library.md)
 
 Keep the work, language, edition, passage, speaker, writer and translator together. A first-person text in English may leave the language of composition unknown. A missing translator credit cannot establish self-translation. This guide locates versions. Check quotations against the actual source.

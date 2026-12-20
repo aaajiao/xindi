@@ -1,8 +1,10 @@
-# xindi · 中文工作指引 · v1.3.2
+# xindi · 中文工作指引 · v1.4.0
 
 **中文** · [English](SKILL.md) · [中文目录](references/index.md) · [English catalogue](references/index.en.md)
 
-与英文指引共用 `$xindi`，按用户指定的语言交付。未指定时沿用请求的语言。只切换回复语言，不自行翻译作为证据的原件。保留作品里有作用的语言交替。
+能读取文件或网址的 agent 可直接使用本指引。相对链接从当前文件所在位置解析。无法运行脚本时，直接查阅 Markdown 正文与页码。
+
+按用户指定的语言交付。未指定时沿用请求的语言。只切换回复语言，不自行翻译作为证据的原件。保留作品里有作用的语言交替。
 
 ## 先决定两种语言的关系
 
@@ -41,9 +43,11 @@
 
 ## 版本与查找
 
+- 从[六份写作与版本目录](references/readings.md)读正文。《剩余液体》[中文单行本](references/texts/liquid-zh.md#p12)和[文集版](references/texts/theway.md#p96)分页不同。核对《口水》第 32–33 页时分清跨页原行与编者合读。查《像花卷一样拥抱》先区分工作稿和刊本。《无限接近你的我》第 7 页是引诗。
+
 - [2026 作品集](references/portfolio-2026.md)按 P01–P52 引用。分清作品集说明、图像描述和编注。[版本差异](references/portfolio-notes.md)保留各自的时长、材料与署名。官网编号与作品集页码独立。
 - 《剩余液体》从[逐页对照](references/liquid-pages.md)、[小说版本](references/liquid-sources.md)、[游戏署名](references/game.md)进入。区分 2018 装置、2021 小说及在制项目、2024–26 陶瓷与树脂和 2025 合作游戏。小说情节、游戏规则、试玩观察和新提案分别取证。
-- [研究方法](references/thesis.md)与[理论文献](references/bibliography.md)帮助设计独立论文。创意手稿和历史理论篇可合成一篇完整论文。理论篇独立立论，避免写成创作阐释。档案中的真实留言和虚构频道分开。
+- 读 [*Mimi Radio* 创意原稿](references/texts/mimi.md)时先确定频道和说话人。历史判断另行取证。[研究方法](references/thesis.md)与[理论文献](references/bibliography.md)帮助设计独立论文。创意手稿和历史理论篇可合成一篇完整论文。理论篇独立立论，避免写成创作阐释。档案中的真实留言和虚构频道分开。
 - 在技能目录运行 `python3 scripts/find.py --help` 查看本版资料。默认中文，`--lang en` 使用英文界面与可用的英文索引，`--lang zh` 选中文。用 `--id 20` 查项目，`--doc portfolio-2026 --page 20` 查作品集，`--doc liquid-pages --page 12` 查小说摘要，`--doc interviews 猪头蛇` 查访谈线索。原词无结果时会尝试有限双语词表，`--exact` 可关闭扩展。检索结果的标签只说明来源类型，引文须回原件。未随包附上的全文按公开链接核实。
 
 ## 交付前

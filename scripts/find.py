@@ -31,6 +31,7 @@ NOTES = {
     "practice": ("编辑方法与练习", "Editorial methods and exercises"),
     "public": ("站外资料索引", "External source index"),
     "publications": ("出版与机构记录", "Publications and institutional records"),
+    "readings": ("写作全文与版本目录", "Writing transcripts and editions"),
     "supplement": ("补充资料与编注", "Additional sources and editorial notes"),
     "thesis": ("论文研究方法", "Research methods"),
     "voice": ("编辑读法与新拟练习", "Editorial readings and writing exercises"),
@@ -65,10 +66,35 @@ WECHAT = {
         "rank": 4,
     },
 }
+WRITINGS = {
+    "liquid-zh": {"label": "小说中文本 · OCR", "label_en": "Chinese fiction · OCR", "rank": 7},
+    "green-zh": {"label": "小说中文本", "label_en": "Chinese fiction", "rank": 7},
+    "cuddle-zh": {
+        "label": "中文工作稿，另核刊本",
+        "label_en": "Chinese working draft, check the published version",
+        "rank": 7,
+    },
+    "closeness": {
+        "label": "叙事文本与引文",
+        "label_en": "Narrative and embedded quotations",
+        "rank": 7,
+    },
+    "theway": {
+        "label": "文集内文与编注，分篇核署名",
+        "label_en": "Collection with editorial notes, check each byline",
+        "rank": 7,
+    },
+    "mimi": {
+        "label": "英文创意原稿，含角色",
+        "label_en": "English creative manuscript with fictional speakers",
+        "rank": 7,
+    },
+}
 LOCAL = REF / "local-sources.json"
 TEXTS = json.loads(LOCAL.read_text(encoding="utf-8")) if LOCAL.is_file() else {}
-# Older local installations also listed these same four transcripts.
+# Older local installations also listed the bundled texts in their private manifest.
 TEXTS.update(WECHAT)
+TEXTS.update(WRITINGS)
 CATALOGUE_EN = REF / "catalogue.en.json"
 ENGLISH = json.loads(CATALOGUE_EN.read_text(encoding="utf-8")) if CATALOGUE_EN.is_file() else {}
 
@@ -108,6 +134,7 @@ KEYWORDS = (
 PAGE_ROW = re.compile(r"^\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(.+?)\s*\|$")
 PAGE_HEADING = re.compile(r"^## P(\d{2}) · (.+)$", re.M)
 TEXT_HEADING = re.compile(r"^## p\. (\d+)[ \t]*$", re.M)
+TEXT_FENCE = re.compile(r"^~~~(?:text)?[ \t]*(?:\n|\Z)", re.M)
 LINK = re.compile(r"(!?)\[([^\]\n]*)\]\(((?:[^()\n]|\([^()\n]*\))*)\)")
 URL = re.compile(r"(?:https?://|www\.)[^\s<>，。；]+", re.I)
 
@@ -125,12 +152,19 @@ class Interface:
     def __call__(self, zh, en):
         return en if self.english else zh
 
-    def source(self, path):
+    def source(self, path, page=None):
         if path.parent == REF / "texts":
             item = TEXTS[path.stem]
             label = self(item["label"], item.get("label_en", item["label"]))
             if path.stem in WECHAT:
                 return self("微信刊文逐页转写", "WeChat article · page-by-page transcript") + " · " + label
+            if path.stem in WRITINGS:
+                # The two stories alternate languages in opposite orders in this edition.
+                if path.stem == "theway" and (page in range(53, 72, 2) or page in range(96, 123, 2)):
+                    label += self(" · 英译 ghost cascade", " · English translation by ghost cascade")
+                if path.stem == "closeness" and page == 7:
+                    label += self(" · 引诗署名海子", " · Quoted poem credited to Hai Zi")
+                return self("写作转录", "Writing transcript") + " · " + label
             return self("仅供本地研究", "Local research only") + " · " + label
         return self(*NOTES[base_name(path.stem)])
 
@@ -276,20 +310,24 @@ def show_page(path, number, parser, ui):
     if portfolio:
         print(f"{portfolio_location(number)} · {ui.source(path)}", sections[number], sep="\n")
     else:
-        page = re.sub(r'<a name="p\d+"></a>\s*', "", sections[number])
-        print(body.splitlines()[0], ui.source(path), page[3:], sep="\n")
+        page = re.sub(r'<a (?:name|id)="p\d+"></a>\n*', "", sections[number])
+        print(body.splitlines()[0], ui.source(path, number), TEXT_FENCE.sub("", page[3:]).rstrip(), sep="\n")
 
 
 def text_hits(path, groups, ui):
     """Retain page context across paragraphs, line breaks and section numbers."""
     heading = ""
+    page = None
     found = set()
     turns = TEXTS[path.stem].get("turn_labels", [])
     speaker = ""
     for block in re.split(r"\n{2,}", read(path)):
         block = block.strip()
         if block.startswith("#") and not (heading.startswith("p. ") and block.startswith("###")):
-            heading = block.splitlines()[0].lstrip("# ")
+            first = block.splitlines()[0]
+            heading = first.lstrip("# ")
+            marker = TEXT_HEADING.fullmatch(first)
+            page = int(marker[1]) if marker else None
         # Keep a visible byline even when a long paragraph is excerpted mid-sentence.
         # Across page breaks the latest printed label is context, never a new attribution.
         if turns:
@@ -300,13 +338,13 @@ def text_hits(path, groups, ui):
         result_key = (heading, speaker)
         if result_key in found:
             continue
-        block = re.sub(r"(?m)^~~~(?:text)?$", "", block)
+        block = TEXT_FENCE.sub("", block)
         line = " ".join(plain_text(block).split())
         terms = match_terms(groups, norm(line))
         if terms:
             found.add(result_key)
             score = TEXTS[path.stem]["rank"]
-            label = f"{path.relative_to(ROOT)} · {heading} · {ui.source(path)}"
+            label = f"{path.relative_to(ROOT)} · {heading} · {ui.source(path, page)}"
             if speaker:
                 label += ui(" · 最近的发言标记 ", " · Latest speaker label ") + speaker
             yield score, f"{label}\n  {excerpt(line, terms[0])}"

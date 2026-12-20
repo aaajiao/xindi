@@ -96,8 +96,8 @@ footer a{white-space:nowrap}
 <nav>
   <div class="navbar">
     <a class="brand" href="#top">xindi</a>
-    <a id="methods" href="https://github.com/aaajiao/xindi/blob/v1.3.2/references/modes.en.md">Methods</a>
-    <a href="https://github.com/aaajiao/xindi/tree/v1.3.2">GitHub ↗</a>
+    <a id="methods" href="https://github.com/aaajiao/xindi/blob/v1.4.0/references/modes.en.md">Methods</a>
+    <a href="https://github.com/aaajiao/xindi/tree/v1.4.0">GitHub ↗</a>
     <div class="ui-lang" role="group" id="languages" aria-label="Interface language">
       <button id="en" lang="en" aria-pressed="true">English</button>
       <button id="zh" lang="zh-Hans" aria-pressed="false">中文</button>
@@ -106,7 +106,7 @@ footer a{white-space:nowrap}
 </nav>
 <main>
 <header class="intro">
-  <small>v1.3.2　/　xindi Skill　·　<span id="count"></span></small>
+  <small>v1.4.0　/　xindi Skill　·　<span id="count"></span></small>
   <h1 id="heading"></h1>
   <p id="intro"></p>
 </header>
@@ -146,8 +146,8 @@ const labels = {
   en: {
     title: 'xindi · Nine prompt cards', languages: 'Interface language', modes: 'Choose a task',
     methods: 'Methods', count: '09 prompt cards', heading: 'Where do we begin?',
-    intro: 'Choose a card, add your own material and decide how to write in each language. Copy the prompt into a session with $xindi installed. This page works offline and never saves or sends your text.',
-    'topic-label': 'Your material or constraints', 'draft-label': 'Prompt for Codex', 'output-label': 'Output',
+    intro: 'Choose a card, add your own material and decide how to write in each language. Share the prompt with an agent that can read the xindi skill. This page works offline and never saves or sends your text.',
+    'topic-label': 'Your material or constraints', 'draft-label': 'Prompt for your agent', 'output-label': 'Output',
     'option-en': 'English', 'option-zh': 'Chinese', 'option-parallel': 'Parallel translation', 'option-independent': 'Two originals',
     copy: 'Copy prompt', reset: 'Reset example', copied: 'Copied', selected: 'Text selected. Use Copy, ⌘C or Ctrl+C.',
     empty: 'Add your material or reset the example.', check: 'Read it back',
@@ -156,7 +156,7 @@ const labels = {
   zh: {
     title: 'xindi · 九张调用卡', languages: '界面语言', modes: '任务选择',
     methods: '方法', count: '09 种任务', heading: '从哪一句开始？',
-    intro: '选一张卡，换成自己的材料，再选写作语言和方式。复制生成的文字，到装有 $xindi 的会话里使用。页面只在本机组合文字，不联网提交内容，也不保存输入。',
+    intro: '选一张卡，换成自己的材料，再选写作语言和方式。把生成的提示交给能读取 xindi 技能的 agent。页面只在本机组合文字，不联网提交内容，也不保存输入。',
     'topic-label': '这次的材料或限制', 'draft-label': '可复制的调用文字', 'output-label': '写作语言与方式',
     'option-en': '英文', 'option-zh': '中文', 'option-parallel': '中英对照翻译', 'option-independent': '中英文独立创作',
     copy: '复制调用文字', reset: '恢复示例', copied: '已复制', selected: '已选中文字，请点复制或按 ⌘C 或 Ctrl+C。',
@@ -352,7 +352,7 @@ function compose() {
   const direction = mode === 'translate' ? translation : instructions;
   const source = topic.value;
   const empty = !source.trim();
-  draft.value = empty ? '' : '$xindi ' + mode + ' ' + source + '\n\n' +
+  draft.value = empty ? '' : (ui === 'zh' ? '请用 xindi 技能（' + mode + '）。' : 'Use the xindi skill (' + mode + '). ') + source + '\n\n' +
     cards[ui][picked][3] + lengthHint(mode, output) + '\n\n' + direction[ui][output];
   byId('print-draft').textContent = draft.value;
   byId('copy').disabled = empty;
@@ -381,7 +381,7 @@ function setLanguage(lang) {
                     'option-en','option-zh','option-parallel','option-independent','copy','reset','check','note','back']) {
     byId(id).textContent = strings[id];
   }
-  byId('methods').href = 'https://github.com/aaajiao/xindi/blob/v1.3.2/references/' +
+  byId('methods').href = 'https://github.com/aaajiao/xindi/blob/v1.4.0/references/' +
     (ui === 'en' ? 'modes.en.md' : 'modes.md');
   for (const id of ['en', 'zh']) byId(id).setAttribute('aria-pressed', String(id === ui));
   buttons.forEach((button, i) => { button.lastChild.textContent = cards[ui][i][0]; });

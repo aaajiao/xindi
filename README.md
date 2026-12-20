@@ -2,27 +2,75 @@
 
 **English** · [中文](README.zh-CN.md)
 
-**[v1.3.2](https://github.com/aaajiao/xindi/releases/tag/v1.3.2)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.3.2/xindi-v1.3.2.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.en.md) · [Interviews](references/interviews.md) · [Full transcripts](references/wechat-pages.md) · [Artist’s website](https://xindizhou.com/)
+**[v1.4.0](https://github.com/aaajiao/xindi/releases/tag/v1.4.0)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.4.0/xindi-v1.4.0.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.en.md) · [Interviews](references/interviews.md) · [Writings](references/readings.md) · [WeChat transcripts](references/wechat-pages.md) · [Artist’s website](https://xindizhou.com/)
 
-A Codex skill for writing, translation and research through the work of artist and writer [xindi](https://xindizhou.com/).
+A bilingual [Agent Skill](https://agentskills.io/specification) for writing, translation, performance and research through the work of artist and writer [xindi](https://xindizhou.com/). Start with [SKILL.md](SKILL.md) or the [Chinese guide](SKILL.zh-CN.md).
 
 A drop of water wants to help a creature that’s drying out. The creature wants to dry out and see if it has bones. Who should change course?
 
-That question comes from xindi’s story [*Liquid Left*](references/liquid-pages.en.md). Try starting with a small dilemma like this one. Read a sentence, look at an image or listen to what’s happening in a room. Bring in another work if it changes the question.
+That question comes from xindi’s story [*Liquid Left*](references/texts/liquid-zh.md#p12). Try starting with a small dilemma like this one. Read a sentence, look at an image or listen to what’s happening in a room. Bring in another work if it changes the question.
+
+## Install
+
+### One command
+
+With Node.js, npm and Git available, run this from your project directory to install xindi for all agents supported by the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). `--all` selects every target without prompting. If a client is skipped because it has no project directory, select it explicitly with `-a` below.
+
+```sh
+npx skills add aaajiao/xindi --all
+```
+
+To choose a client interactively, run `npx skills add aaajiao/xindi`. To target a specific client, pick one line.
+
+```sh
+npx skills add aaajiao/xindi -a claude-code
+npx skills add aaajiao/xindi -a codex
+npx skills add aaajiao/xindi -a cursor
+npx skills add aaajiao/xindi -a openclaw
+```
+
+### Scope, verification and updates
+
+For a user-wide installation across projects, add `-g`. Choose one scope so your agent loads a single copy. Back up any custom edition with additional files before replacing it.
+
+```sh
+npx skills add aaajiao/xindi --all -g
+```
+
+Use the row for your installation. [Skills CLI commands](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) run outside the chat.
+
+| Scope | Verify | Update xindi |
+|---|---|---|
+| Current project | `npx skills list` | `npx skills update xindi -p` |
+| User-wide | `npx skills list -g` | `npx skills update xindi -g` |
+
+### ZIP or direct reading
+
+- **Manual install.** Extract [xindi-v1.4.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.4.0/xindi-v1.4.0.zip) into your agent’s skills directory. Keep the folder intact with `xindi/SKILL.md` at the top and `references/`, `scripts/` and `tools/` beside it. To update a manual install, replace that public folder with the new release.
+- **No skill installer.** Give the agent the extracted folder and ask it to open [SKILL.md](SKILL.md). If the agent can read URLs, you can paste this instruction instead.
+
+```text
+Read https://raw.githubusercontent.com/aaajiao/xindi/main/SKILL.md
+Resolve each relative link against the file containing it.
+Use the xindi skill to compare the Chinese standalone edition of
+Liquid Left with the collection. Name both editions and cite the pages.
+```
+
+Reload skills or start a new session if your client needs it. To check the installation, ask “Use the xindi skill to find the two halves of the sentence across pages 32 and 33 of the collection. Where does the reading order change?” The agent should locate [the spread](references/texts/theway.md#p32) and distinguish the editorial reconstruction from the printed lines.
 
 ## One skill, two languages
 
-Use the same `$xindi` in English and Chinese. Specify an output language or let the request set it. Ask for a **parallel translation** when the texts should correspond. Ask for **two originals** when each piece should find its own form.
+One skill handles English and Chinese. Specify an output language or let the request set it. Ask for a **parallel translation** when the texts should correspond. Ask for **two originals** when each piece should find its own form.
 
-> $xindi create The only part of the last train still on the board is the blinking colon. Write two independent pieces, one in Chinese and one in English.
+> Use the xindi skill. The only part of the last train still on the board is the blinking colon. Write two independent pieces, one in Chinese and one in English.
 
-> $xindi translate Translate the Chinese piece into English, line by line. Keep the two languages side by side.
+> Use the xindi skill. Translate the Chinese piece into English, line by line. Keep the two languages side by side.
 
 [English instructions](SKILL.md) · [中文工作指引](SKILL.zh-CN.md) · [Writing across languages](references/languages.en.md) · [Editions and credits](references/editions.en.md)
 
 ## Nine ways to work
 
-In a new Codex session, type `$xindi` followed by your question. You can also name a task, as in `$xindi rewrite`, or combine several. For editable examples, open [tools/cards.html](tools/cards.html) in a browser after downloading the project. Switch the interface between Chinese and English. Choose English, Chinese, parallel translation or two originals separately for each card. The page works offline and never saves or uploads your input.
+Ask your agent to use xindi in plain language. Clients with explicit skill mentions can also use `$xindi rewrite`. Combine tasks as needed. For editable examples, open [tools/cards.html](tools/cards.html) in a browser after downloading the project. Switch the interface between Chinese and English. Choose English, Chinese, parallel translation or two originals separately for each card. The page works offline and never saves or uploads your input.
 
 | Making and writing | Collaboration and performance | Research and verification |
 |---|---|---|
@@ -30,9 +78,9 @@ In a new Codex session, type `$xindi` followed by your question. You can also na
 | `voice` Draft in the first person | `performance` Write a sound score for rehearsal | `archive` Assemble an archive |
 | `rewrite` Revise a draft | `translate` Translate or adapt for reading aloud | `counter-read` Challenge a familiar interpretation |
 
-> $xindi counter-read Start with where the slide was made. What does reading *Snake in a Pig* as a fable explain, and what does it leave out?
+> Use the xindi skill. Start with where the slide was made. What does reading *Snake in a Pig* as a fable explain, and what does it leave out?
 
-> $xindi performance There’s a microphone and a blank song list in the room. Write a two-minute sound score that can continue even if nobody chooses a song.
+> Use the xindi skill. There’s a microphone and a blank song list in the room. Write a two-minute sound score that can continue even if nobody chooses a song.
 
 [Nine worked examples](references/modes.en.md) · [Earlier works, exhibition texts and sound collaborations](references/field-notes.md) · [Listening archive](references/listening.en.md) · [Writing experiments and revision notes](references/practice.en.md)
 
@@ -44,23 +92,17 @@ Turn to [*Yin Yin*, page 20](references/portfolio-2026.md#p20). After the family
 
 The [2026 portfolio](references/portfolio-2026.md) follows the original sequence of 52 pages, with English descriptions and 50 image plates. Follow the links to the [project records](references/index.en.md), compare [materials and dimensions across versions](references/portfolio-notes.md) or trace [a gesture through fiction, a collection and a sound work](references/writing.md).
 
-## Install
+## Try a prompt
 
-Download [xindi-v1.3.2.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.2/xindi-v1.3.2.zip), unzip it and put the entire `xindi` folder in `~/.codex/skills/`. If the destination directory does not yet exist, you can also install with Git.
+> Use the xindi skill to write a short first-person text in Chinese about clothes left in a launderette after the dryer stops. Then suggest a way to investigate the phrase “they’ve been dry for ages.”
 
-```sh
-git clone --branch v1.3.2 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
-```
+> Use the xindi skill to compare page 12 of the Chinese edition of *Liquid Left* with the gesture of shielding a leaf in the game. Distinguish the story, the game mechanics and a new proposal. Present the comparison in English and Chinese.
 
-Open a new Codex session and try a prompt.
-
-> $xindi Write a short first-person text in Chinese about clothes left in a launderette after the dryer stops. Then suggest a way to investigate the phrase “they’ve been dry for ages.”
-
-> $xindi Compare page 12 of the Chinese edition of *Liquid Left* with the gesture of shielding a leaf in the game. Distinguish the story, the game mechanics and a new proposal. Present the comparison in English and Chinese.
-
-> $xindi create Write a short first-person proposal about someone holding a lift door open for footsteps that never arrive. Then suggest a way to study how long “a moment” lasts.
+> Use the xindi skill. Write a short first-person proposal about someone holding a lift door open for footsteps that never arrive. Then suggest a way to study how long “a moment” lasts.
 
 ## Reading guide
+
+[Six texts and their editions](references/readings.md) span 207 pages across *Liquid Left*, *Green Tongue*, *Cuddle, like steamed rolls*, *Infinite closeness to you*, *The Way We Talk, The Way We Melt* and the creative part of *Mimi Radio*. The [18 entries in the collection](references/readings.md#collection) link to both stories in Chinese and English. Sixteen plates preserve visual writing. Transcriptions of image text cover the legible portions.
 
 [Two conversations and two exhibition records](references/wechat.en.md) follow a spoken tour, a question about translation, the credits of a sound work and different accounts of the same exhibition. The English notes paraphrase the published texts. The [page index](references/wechat-pages.md) opens any of the 49 pages in the Chinese Markdown transcripts.
 
@@ -79,7 +121,7 @@ The two editions share 29 projects and one artist profile. Each catalogue entry 
 
 ## Search offline
 
-Run these commands from the project root using Python 3. The search uses only the standard library. The portfolio and image plates work offline. External sites and media players require an internet connection.
+Read the Markdown directly or use the optional search and note tools. Run them from the skill folder with Python 3 and its standard library. The portfolio and image plates work offline. External sites and media players require an internet connection.
 
 Portfolio pages and catalogue entries have separate numbering. Portfolio page 20 is *Yin Yin*. Project 20 is *Planet AB*.
 
@@ -93,7 +135,10 @@ python3 scripts/find.py --lang en --doc portfolio-2026 intimacy
 python3 scripts/find.py --lang en --doc editions "ghost cascade"
 python3 scripts/find.py --lang en --doc modes.zh counter-read
 python3 scripts/find.py --lang en --id 23
+python3 scripts/find.py --lang en --doc readings
+python3 scripts/find.py --lang en --doc liquid-zh --page 12
 python3 scripts/find.py --lang en --doc liquid-pages --page 12
+python3 scripts/find.py --lang en --doc theway --page 33
 ```
 
 Both tools default to Chinese for compatibility. Add `--lang en` for English or `--lang zh` for Chinese. For a bilingual document, use `--doc modes.en` or `--doc modes.zh` to choose a specific edition independently of the interface. Try `python3 scripts/notes.py --lang en template edit` to see the revision fields without saving anything.
@@ -106,4 +151,4 @@ To test search and local note storage, run `python3 -B -m unittest discover -s t
 
 [VERSION](VERSION) records the skill version. Each release has a Git tag. The catalogue follows the artist’s website as accessed on 15 December 2026. It covers 19 work pages, four collaborations, four writing pages, two exhibitions and a separate artist profile. A single page may contain several works.
 
-First-person exercises and research questions are editorial drafts. For xindi’s own words, consult the linked original texts or documented interviews. The public edition includes the portfolio in Markdown, preview images and four WeChat article transcripts. Other works are linked to public sources. Private manuscripts, the full collection and original PDFs are excluded. Rights to works, translations and images remain with their respective rights holders.
+First-person exercises and research questions are editorial drafts. For xindi’s own words, consult the linked original texts or documented interviews. The public edition includes six writings, the portfolio, four WeChat article transcripts and selected plates. Original PDFs, the Pages file, collaborative research drafts and personal notes stay local. Rights to works, translations and images remain with their respective rights holders.

@@ -1,4 +1,4 @@
 interface:
   display_name: "xindi"
-  short_description: "从 xindi 的作品与原文出发，构思、写作、排练、研究和检验已有读法"
-  default_prompt: "用 $xindi 从公共洗衣房里一直显示还剩一分钟的烘干机出发，写一段可现场试演的第一人称草稿。"
+  short_description: "Writing, performance and research with xindi · 中英文写作、现场与研究"
+  default_prompt: "Use $xindi to write two independent pieces, one in Chinese and one in English, about a dryer that has one minute left."

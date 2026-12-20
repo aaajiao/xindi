@@ -2,17 +2,27 @@
 
 **English** · [中文](README.zh-CN.md)
 
-**[v1.2.0](https://github.com/aaajiao/xindi/releases/tag/v1.2.0)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.md) · [Interviews](references/interviews.md) · [Artist’s website](https://xindizhou.com/)
+**[v1.3.0](https://github.com/aaajiao/xindi/releases/tag/v1.3.0)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.3.0/xindi-v1.3.0.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.en.md) · [Interviews](references/interviews.md) · [Artist’s website](https://xindizhou.com/)
 
 A Codex skill for writing, translation and research through the work of artist and writer [xindi](https://xindizhou.com/).
 
 A drop of water wants to help a creature that’s drying out. The creature wants to dry out and see if it has bones. Who should change course?
 
-That question comes from xindi’s story [*Liquid Left*](references/liquid-pages.md). Try starting with a small dilemma like this one. Read a sentence, look at an image or listen to what’s happening in a room. Bring in another work if it changes the question.
+That question comes from xindi’s story [*Liquid Left*](references/liquid-pages.en.md). Try starting with a small dilemma like this one. Read a sentence, look at an image or listen to what’s happening in a room. Bring in another work if it changes the question.
+
+## One skill, two languages
+
+Use the same `$xindi` in English and Chinese. Specify an output language or let the request set it. Ask for a **parallel translation** when the texts should correspond. Ask for **two originals** when each piece should find its own form.
+
+> $xindi create The only part of the last train still on the board is the blinking colon. Write two independent pieces, one in Chinese and one in English.
+
+> $xindi translate Translate the Chinese piece into English, line by line. Keep the two languages side by side.
+
+[English instructions](SKILL.md) · [中文工作指引](SKILL.zh-CN.md) · [Writing across languages](references/languages.en.md) · [Editions and credits](references/editions.en.md)
 
 ## Nine ways to work
 
-In a new Codex session, type `$xindi` followed by your question. You can also name a task, as in `$xindi rewrite`, or combine several. For editable examples, open [tools/cards.html](tools/cards.html) in a browser after downloading the project. The cards are in Chinese and work offline. The page neither saves nor uploads your input.
+In a new Codex session, type `$xindi` followed by your question. You can also name a task, as in `$xindi rewrite`, or combine several. For editable examples, open [tools/cards.html](tools/cards.html) in a browser after downloading the project. Switch the interface between Chinese and English. Choose English, Chinese, parallel translation or two originals separately for each card. The page works offline and never saves or uploads your input.
 
 | Making and writing | Collaboration and performance | Research and verification |
 |---|---|---|
@@ -24,7 +34,7 @@ In a new Codex session, type `$xindi` followed by your question. You can also na
 
 > $xindi performance There’s a microphone and a blank song list in the room. Write a two-minute sound score that can continue even if nobody chooses a song.
 
-[Nine worked examples](references/modes.md) · [Earlier works, exhibition texts and sound collaborations](references/field-notes.md) · [Listening archive](references/listening.md) · [Writing experiments and revision notes](references/practice.md)
+[Nine worked examples](references/modes.en.md) · [Earlier works, exhibition texts and sound collaborations](references/field-notes.md) · [Listening archive](references/listening.en.md) · [Writing experiments and revision notes](references/practice.en.md)
 
 The skill saves feedback and listening notes only on request, in separate plain-text files under `~/.local/share/xindi/notes/`. Ordinary searches skip these files. Keep this directory when upgrading. If your local edition includes private manuscripts, avoid overwriting it with the public package.
 
@@ -32,14 +42,14 @@ The skill saves feedback and listening notes only on request, in separate plain-
 
 Turn to [*Yin Yin*, page 20](references/portfolio-2026.md#p20). After the family’s parrot died, xindi’s father wrote a poem for the bird. xindi wrote the poem along the holes in a strip of punched music paper. Turn the paper over and those same holes become the blush on a bird’s cheeks.
 
-The [2026 portfolio](references/portfolio-2026.md) follows the original sequence of 52 pages, with English descriptions and 50 image plates. Follow the links to the [project records](references/index.md), compare [materials and dimensions across versions](references/portfolio-notes.md) or trace [a gesture through fiction, a collection and a sound work](references/writing.md).
+The [2026 portfolio](references/portfolio-2026.md) follows the original sequence of 52 pages, with English descriptions and 50 image plates. Follow the links to the [project records](references/index.en.md), compare [materials and dimensions across versions](references/portfolio-notes.md) or trace [a gesture through fiction, a collection and a sound work](references/writing.md).
 
 ## Install
 
-Download [xindi-v1.2.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip), unzip it and put the entire `xindi` folder in `~/.codex/skills/`. If the destination directory does not yet exist, you can also install with Git.
+Download [xindi-v1.3.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.0/xindi-v1.3.0.zip), unzip it and put the entire `xindi` folder in `~/.codex/skills/`. If the destination directory does not yet exist, you can also install with Git.
 
 ```sh
-git clone --branch v1.2.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
+git clone --branch v1.3.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
 ```
 
 Open a new Codex session and try a prompt.
@@ -52,16 +62,16 @@ Open a new Codex session and try a prompt.
 
 ## Reading guide
 
-Most research notes are in Chinese. The catalogue includes English titles, and the page guide pairs the Chinese and English editions of *Liquid Left*.
+The two editions share 29 projects and one artist profile. Each catalogue entry has descriptions, keywords and a writing prompt in both languages. Ten Chinese descriptions are marked as editorial search labels. The original pages, quotations and credits keep their source languages. Some background notes and the detailed project pages are in Chinese.
 
 | Task | Where to start |
 |---|---|
 | Compare versions | [Portfolio](references/portfolio-2026.md) · [Editorial notes](references/portfolio-notes.md) · [Writing](references/writing.md) |
-| Write in the first person or propose a work | [Who finishes whose sentence?](references/worldview.md) · [Voice and style](references/voice.md) |
-| Check a work or collaboration credit | [29 projects and artist profile](references/index.md) · [Other works](references/supplement.md) · [Game credits](references/game.md) · [Catalogue checks](references/audit.md) |
+| Write in the first person or propose a work | [Who finishes whose sentence?](references/worldview.en.md) · [Voice and style](references/voice.en.md) |
+| Check a work or collaboration credit | [29 projects and artist profile](references/index.en.md) · [Other works](references/supplement.md) · [Game credits](references/game.md) · [Catalogue checks](references/audit.md) |
 | Verify what xindi said or wrote | [Interviews and broadcasts](references/interviews.md) · [Published writing](references/publications.md) · [Source notes](references/public.md) |
 | Write a historical or theoretical paper | [Research methods](references/thesis.md) · [24 references](references/bibliography.md) |
-| Locate an original | [Source library](references/library.md) · [Page guide to *Liquid Left*](references/liquid-pages.md) |
+| Locate an original | [Source library](references/library.md) · [Page guide to *Liquid Left*](references/liquid-pages.en.md) |
 
 ## Search offline
 
@@ -70,15 +80,18 @@ Run these commands from the project root using Python 3. The search uses only th
 Portfolio pages and catalogue entries have separate numbering. Portfolio page 20 is *Yin Yin*. Project 20 is *Planet AB*.
 
 ```sh
-python3 scripts/find.py --doc portfolio-2026 --page 20
-python3 scripts/find.py --id 20
-python3 scripts/find.py --doc portfolio-2026 intimacy
-python3 scripts/find.py --doc field-notes Puzzle
-python3 scripts/find.py --id 23
-python3 scripts/find.py --doc liquid-pages --page 12
+python3 scripts/find.py --lang en --doc portfolio-2026 --page 20
+python3 scripts/find.py --lang en --id 20
+python3 scripts/find.py --lang en --doc portfolio-2026 intimacy
+python3 scripts/find.py --lang en --doc editions "ghost cascade"
+python3 scripts/find.py --lang en --doc modes.zh counter-read
+python3 scripts/find.py --lang en --id 23
+python3 scripts/find.py --lang en --doc liquid-pages --page 12
 ```
 
-When a search finds no matches, the tool checks a list of 15 Chinese–English word pairs and labels any terms it adds. Use `--exact` to turn this off. Search results distinguish drafts, bibliography entries, portfolio notes and page summaries. Check the original before quoting.
+Both tools default to Chinese for compatibility. Add `--lang en` for English or `--lang zh` for Chinese. For a bilingual document, use `--doc modes.en` or `--doc modes.zh` to choose a specific edition independently of the interface. Try `python3 scripts/notes.py --lang en template edit` to see the revision fields without saving anything.
+
+A search with no direct matches tries 24 groups of related terms and catalogue title variants. The tool labels its additions. Use `--exact` to turn this off. Search results distinguish drafts, bibliography entries, portfolio notes and page summaries. Check the original before quoting.
 
 To test search and local note storage, run `python3 -B -m unittest discover -s tests`.
 

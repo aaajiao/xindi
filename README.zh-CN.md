@@ -2,7 +2,7 @@
 
 [English](README.md) · **中文**
 
-**[v1.2.0](https://github.com/aaajiao/xindi/releases/tag/v1.2.0)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[艺术家网站](https://xindizhou.com/)
+**[v1.3.0](https://github.com/aaajiao/xindi/releases/tag/v1.3.0)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.3.0/xindi-v1.3.0.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[艺术家网站](https://xindizhou.com/)
 
 这是一个从艺术家与写作者 [xindi](https://xindizhou.com/) 的作品出发，协助创作、翻译与研究的 Codex Skill。
 
@@ -10,9 +10,19 @@
 
 这个问题来自 xindi 的小说[《剩余液体》](references/liquid-pages.md)。用这个 Codex skill 写作时，可以从一个这样的小麻烦出发。先读手头的文字、图像或场地条件。需要时，再找一件作品来改变最初的提问。
 
+## 一个入口，两种语言
+
+用同一个 `$xindi`，指定想要的语言，也可以沿用提问的语言。需要两篇互相对应时选**中英对照翻译**。希望两篇各有自己的第一句、节奏和结尾时选**中英文独立创作**。
+
+> $xindi create 站台的屏幕上，末班车只剩下一个闪烁的冒号。请分别独立写一篇中文和一篇英文短作。
+
+> $xindi translate 把刚才的中文短作逐行译成英文，中英并排。
+
+[中文工作指引](SKILL.zh-CN.md) · [English instructions](SKILL.md) · [双语写作](references/languages.md) · [版本与署名](references/editions.md)
+
 ## 九种工作方法
 
-在新会话中输入 `$xindi` 和你的问题。也可以点明任务，例如 `$xindi rewrite`。这些词用来提示写作方式，可以省略或组合。下载后在浏览器打开 [tools/cards.html](tools/cards.html)，选一张卡，换成自己的材料，再复制到会话里。页面离线运行，不上传或保存输入。
+在新会话中输入 `$xindi` 和你的问题。也可以点明任务，例如 `$xindi rewrite`。这些词用来提示写作方式，可以省略或组合。下载后在浏览器打开 [tools/cards.html](tools/cards.html)，选一张卡，换成自己的材料，再复制到会话里。页面离线运行，不上传或保存输入。可以切换中英文界面，每张卡都可以单独选择英文、中文、中英对照翻译或中英文独立创作。
 
 | 构思与写作 | 合作与现场 | 研究与核查 |
 |---|---|---|
@@ -36,10 +46,10 @@
 
 ## 开始使用
 
-下载 [xindi-v1.2.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
+下载 [xindi-v1.3.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.0/xindi-v1.3.0.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
 
 ```sh
-git clone --branch v1.2.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
+git clone --branch v1.3.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
 ```
 
 安装后在新的 Codex 会话中试写。
@@ -51,6 +61,8 @@ git clone --branch v1.2.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.code
 > $xindi create 为一个替迟迟没到的脚步声按住电梯开门键的人，写一段第一人称提案。再想想怎样研究“一会儿”到底有多长。
 
 ## 阅读路径
+
+中英文目录共用 29 个项目和一份艺术家简介。每项都有中英文介绍、检索词和创作提问。其中 10 个中文检索名标明为编辑描述。保留原始资料的语言、署名与引文。详尽的作品页及部分背景笔记仍以中文为主。
 
 | 想做什么 | 从哪里开始 |
 |---|---|
@@ -69,6 +81,8 @@ git clone --branch v1.2.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.code
 python3 scripts/find.py --doc portfolio-2026 --page 20
 python3 scripts/find.py --doc portfolio-2026 亲密
 python3 scripts/find.py --doc field-notes Puzzle
+python3 scripts/find.py --lang en --doc editions "ghost cascade"
+python3 scripts/find.py --doc modes.en counter-read
 python3 scripts/find.py --doc writing 亲密 缝纫
 python3 scripts/find.py "口水"
 python3 scripts/find.py --id 23
@@ -76,7 +90,9 @@ python3 scripts/find.py --doc interviews 猪吞蛇
 python3 scripts/find.py --doc liquid-pages --page 12
 ```
 
-原词无结果时会尝试 15 组中英检索词中的对应项，并标明编辑补词。可用 `--exact` 关闭。输出区分拟稿、书目、作品集编注和页码摘要。需要引语时回到署名原件。开发者可运行 `python3 -B -m unittest discover -s tests` 检查检索和本地记录。
+检索与笔记工具默认中文。`--lang en` 切到英文，`--lang zh` 选中文。双语文档可用 `--doc modes.en` 或 `--doc modes.zh` 指定版本。用 `python3 scripts/notes.py --lang en template edit` 预览英文改稿模板，不会创建记录。
+
+原词无结果时会尝试 24 组中英检索词中的对应项和目录题名，并标明编辑补词。可用 `--exact` 关闭。输出区分拟稿、书目、作品集编注和页码摘要。需要引语时回到署名原件。开发者可运行 `python3 -B -m unittest discover -s tests` 检查检索和本地记录。
 
 ## 版本与来源
 

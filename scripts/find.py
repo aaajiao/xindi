@@ -13,52 +13,72 @@ PORTFOLIO = "portfolio-2026"
 
 # Register sources explicitly. Never walk personal working folders or edit logs.
 NOTES = {
-    "audit": "编辑核查",
-    "bibliography": "研究书目",
-    "field-notes": "站外资料与编注",
-    "game": "合作署名与编注",
-    "index": "目录与拟问",
-    "interviews": "采访与活动索引，原话核对原页",
-    "library": "资料索引",
-    "liquid-pages": "小说索引",
-    "liquid-sources": "小说版本记录",
-    "listening": "声音资料与听辨说明",
-    "modes": "使用示例与拟稿",
-    PORTFOLIO: "作品集转录与编注",
-    "portfolio-notes": "作品集版本核查",
-    "practice": "编辑方法与练习",
-    "public": "站外资料索引",
-    "publications": "出版与机构记录",
-    "supplement": "补充资料与编注",
-    "thesis": "论文研究方法",
-    "voice": "编辑读法与新拟练习",
-    "worldview": "第一人称拟稿，非本人引语",
-    "writing": "编辑读法与新拟练习",
-    "book-reading": "本地文集笔记",
-    "cuddle-notes": "本地版本笔记",
-    "local-reading": "本地写作笔记",
-    "thesis-audit": "本地研究核查",
+    "audit": ("编辑核查", "Editorial fact check"),
+    "bibliography": ("研究书目", "Research bibliography"),
+    "editions": ("写作版本与署名", "Editions and credits"),
+    "field-notes": ("站外资料与编注", "External sources and editorial notes"),
+    "game": ("合作署名与编注", "Collaboration credits and editorial notes"),
+    "index": ("目录与拟问", "Catalogue and draft questions"),
+    "interviews": ("采访与活动索引，原话核对原页", "Interview and event index · verify quotations at source"),
+    "languages": ("双语写作方法与练习", "Bilingual writing methods and exercises"),
+    "library": ("资料索引", "Source library"),
+    "liquid-pages": ("小说索引", "Story index"),
+    "liquid-sources": ("小说版本记录", "Story editions"),
+    "listening": ("声音资料与听辨说明", "Sound sources and listening notes"),
+    "modes": ("使用示例与拟稿", "Example prompts and drafts"),
+    PORTFOLIO: ("作品集转录与编注", "Portfolio transcription and editorial notes"),
+    "portfolio-notes": ("作品集版本核查", "Portfolio edition check"),
+    "practice": ("编辑方法与练习", "Editorial methods and exercises"),
+    "public": ("站外资料索引", "External source index"),
+    "publications": ("出版与机构记录", "Publications and institutional records"),
+    "supplement": ("补充资料与编注", "Additional sources and editorial notes"),
+    "thesis": ("论文研究方法", "Research methods"),
+    "voice": ("编辑读法与新拟练习", "Editorial readings and writing exercises"),
+    "worldview": ("第一人称拟稿，非本人引语", "First-person draft · do not quote as xindi"),
+    "writing": ("编辑读法与新拟练习", "Editorial readings and writing exercises"),
+    "book-reading": ("本地文集笔记", "Local collection notes"),
+    "cuddle-notes": ("本地版本笔记", "Local edition notes"),
+    "local-reading": ("本地写作笔记", "Local writing notes"),
+    "thesis-audit": ("本地研究核查", "Local source check"),
 }
-# Only an explicitly provisioned local edition registers manuscript names.
 LOCAL = REF / "local-sources.json"
 TEXTS = json.loads(LOCAL.read_text(encoding="utf-8")) if LOCAL.is_file() else {}
-DOCS = {}
-for directory, labels in ((REF, NOTES), (REF / "texts", TEXTS)):
-    for name in labels:
-        path = directory / f"{name}.md"
-        if (re.fullmatch(r"[a-zA-Z0-9_-]+", name) and path.is_file()
-                and not path.is_symlink() and path.resolve().parent == directory
-                and (directory == REF or name not in NOTES)):
-            DOCS[name] = path
+CATALOGUE_EN = REF / "catalogue.en.json"
+ENGLISH = json.loads(CATALOGUE_EN.read_text(encoding="utf-8")) if CATALOGUE_EN.is_file() else {}
 
-# Search aids, never treated as the artist's translations or as quotations.
+
+def documents():
+    docs = {}
+    for name in NOTES:
+        for key in (name, name + ".en"):
+            path = REF / f"{key}.md"
+            if path.is_file() and not path.is_symlink() and path.resolve().parent == REF:
+                docs[key] = path
+    for name in TEXTS:
+        path = REF / "texts" / f"{name}.md"
+        if (re.fullmatch(r"[a-zA-Z0-9_-]+", name) and name not in NOTES
+                and path.is_file() and not path.is_symlink() and path.resolve().parent == REF / "texts"):
+            docs[name] = path
+    return docs
+
+
+DOCS = documents()
+
+# Editorial search aids. None of these terms establishes a translation credit.
 KEYWORDS = (
-    ("亲密", "intimacy"), ("母语", "mother tongue"), ("母亲", "mother"),
-    ("哀悼", "mourning"), ("悲伤", "grief"), ("聆听", "listening"),
-    ("广播", "radio"), ("黑胶", "vinyl"), ("鹦鹉", "parrot"),
-    ("写作", "writing"), ("口吃", "stuttering"), ("耳语", "whisper"),
-    ("缝纫", "sewing"), ("刺绣", "embroidery"), ("声音设计", "sound design"),
+    ("亲密", "intimacy", "亲密关系"), ("母语", "mother tongue", "native language"),
+    ("母亲", "mother", "妈妈", "母女", "motherhood"), ("哀悼", "mourning", "mourn"),
+    ("悲伤", "grief", "grieving"), ("聆听", "listening", "倾听"),
+    ("广播", "radio", "broadcast"), ("黑胶", "vinyl"),
+    ("鹦鹉", "parrot"), ("写作", "writing"), ("口吃", "stuttering", "stammering"),
+    ("耳语", "whisper", "私语"), ("缝纫", "sewing", "stitching"),
+    ("刺绣", "embroidery"), ("声音设计", "sound design", "音效设计"),
+    ("表演", "performance"), ("打孔纸", "punched paper", "punched music paper"),
+    ("分类", "taxonomy", "classification"), ("手写", "handwriting", "handwritten"),
+    ("滑梯", "slide"), ("场地", "venue", "site"),
+    ("合作", "collaboration"), ("游戏", "game"), ("译者", "translator"),
 )
+
 PAGE_ROW = re.compile(r"^\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(.+?)\s*\|$")
 PAGE_HEADING = re.compile(r"^## P(\d{2}) · (.+)$", re.M)
 TEXT_HEADING = re.compile(r"^## p\. (\d+)[ \t]*$", re.M)
@@ -66,10 +86,43 @@ LINK = re.compile(r"(!?)\[([^\]\n]*)\]\(((?:[^()\n]|\([^()\n]*\))*)\)")
 URL = re.compile(r"(?:https?://|www\.)[^\s<>，。；]+", re.I)
 
 
-def source(path):
-    if path.parent == REF / "texts":
-        return "仅供本地研究 · " + TEXTS[path.stem]["label"]
-    return NOTES[path.stem]
+def base_name(name):
+    return name[:-3] if name.endswith((".en", ".zh")) else name
+
+
+class Interface:
+    """Select labels and published reading guides. Source documents keep their own wording."""
+
+    def __init__(self, language):
+        self.english = language == "en"
+
+    def __call__(self, zh, en):
+        return en if self.english else zh
+
+    def source(self, path):
+        if path.parent == REF / "texts":
+            item = TEXTS[path.stem]
+            label = self(item["label"], item.get("label_en", item["label"]))
+            return self("仅供本地研究", "Local research only") + " · " + label
+        return self(*NOTES[base_name(path.stem)])
+
+    def doc(self, name):
+        if name.endswith(".zh"):
+            return DOCS.get(base_name(name)) if base_name(name) in NOTES else None
+        if self.english and name + ".en" in DOCS:
+            return DOCS[name + ".en"]
+        return DOCS.get(name)
+
+    def page_label(self, zh, en):
+        if en in ("—", "-"):
+            english = self("无对应英文页", "No corresponding English page")
+        else:
+            english = self(f"英文第 {en} 页", f"English PDF {en}")
+        return self(f"中文第 {zh} 页 · {english} · 小说索引摘要（非原文）",
+                    f"Chinese PDF {zh} · {english} · Editorial summary of the story")
+
+    def project(self, record):
+        return ENGLISH.get(record["id"], record) if self.english else record
 
 
 def plain_text(text, *, portfolio=False):
@@ -105,6 +158,25 @@ def match_terms(groups, *fields):
     return matched
 
 
+def expand_terms(terms, groups):
+    """Add known variants only on a second pass. Keep ambiguous titles separate in results."""
+    titles = [(item["title"], item["title_zh"]) for item in ENGLISH.values()
+              if item.get("title_zh")]
+    suggestions = []
+    for term, group in zip(terms, groups):
+        added = []
+        for variants in (*KEYWORDS, *titles):
+            if group[0] in map(norm, variants):
+                for candidate in variants:
+                    key = norm(candidate)
+                    if key and key not in group:
+                        group.append(key)
+                        added.append(candidate)
+        if added:
+            suggestions.append(f"{term} → " + " / ".join(added))
+    return suggestions
+
+
 def excerpt(line, key):
     start = 0
     if key:
@@ -130,7 +202,7 @@ def portfolio_location(number):
     return f"{location} · {image.relative_to(ROOT)}" if image.is_file() else location
 
 
-def portfolio_hits(path, groups):
+def portfolio_hits(path, groups, ui):
     for number, page in pages(read(path), PAGE_HEADING):
         heading, _, body = page.partition("\n")
         title = heading[3:]
@@ -140,15 +212,10 @@ def portfolio_hits(path, groups):
         if terms:
             key = next((t for t in terms if t not in head), None)
             score = sum(10 if t in head else 6 for t in terms)
-            yield score, f"{title} · {portfolio_location(number)} · {source(path)}\n  {excerpt(line, key)}"
+            yield score, f"{title} · {portfolio_location(number)} · {ui.source(path)}\n  {excerpt(line, key)}"
 
 
-def page_label(zh, en):
-    english = "无对应英文页" if en in ("—", "-") else f"英文第 {en} 页"
-    return f"中文第 {zh} 页 · {english} · 小说索引摘要（非原文）"
-
-
-def show_summary(body, number, parser):
+def show_summary(body, number, parser, ui):
     rows = {}
     for line in body.splitlines():
         match = PAGE_ROW.fullmatch(line.strip())
@@ -156,34 +223,36 @@ def show_summary(body, number, parser):
             zh, en, summary = match.groups()
             rows[int(zh)] = (en, summary)
     if not rows:
-        parser.error("未找到《剩余液体》的页码索引")
+        parser.error(ui("未找到《剩余液体》的页码索引", "The Liquid Left page guide is unavailable"))
     if number not in rows:
-        parser.error(f"中文 PDF 页码须在 {min(rows)} 至 {max(rows)} 之间")
+        parser.error(ui(f"中文 PDF 页码须在 {min(rows)} 至 {max(rows)} 之间",
+                        f"Choose a Chinese PDF page from {min(rows)} to {max(rows)}"))
     en, summary = rows[number]
-    print(body.splitlines()[0], page_label(number, en), summary, sep="\n")
+    print(body.splitlines()[0], ui.page_label(number, en), summary, sep="\n")
     intro = body.split("|", 1)[0]
     for link in re.findall(r"\[[^\]]+\]\(https?://[^)]+\)", intro):
         print(link)
 
 
-def show_page(path, number, parser):
+def show_page(path, number, parser, ui):
     body = read(path)
-    if path.stem == "liquid-pages":
-        return show_summary(body, number, parser)
+    if base_name(path.stem) == "liquid-pages":
+        return show_summary(body, number, parser, ui)
     portfolio = path.stem == PORTFOLIO
     sections = dict(pages(body, PAGE_HEADING if portfolio else TEXT_HEADING))
     if not sections:
-        parser.error("该资料没有文件分页，请按关键词检索")
+        parser.error(ui("该资料没有文件分页，请按关键词检索", "This document has no page numbers. Search by keyword."))
     if number not in sections:
-        parser.error(f"{path.stem} 没有第 {number} 页，页序为 {min(sections)} 至 {max(sections)}")
+        parser.error(ui(f"{path.stem} 没有第 {number} 页，页序为 {min(sections)} 至 {max(sections)}",
+                        f"Page {number} is unavailable in {path.stem}. Choose {min(sections)} to {max(sections)}."))
     if portfolio:
-        print(f"{portfolio_location(number)} · {source(path)}", sections[number], sep="\n")
+        print(f"{portfolio_location(number)} · {ui.source(path)}", sections[number], sep="\n")
     else:
         page = re.sub(r'<a name="p\d+"></a>\s*', "", sections[number])
-        print(body.splitlines()[0], source(path), page[3:], sep="\n")
+        print(body.splitlines()[0], ui.source(path), page[3:], sep="\n")
 
 
-def text_hits(path, groups):
+def text_hits(path, groups, ui):
     """Retain page context across paragraphs, line breaks and section numbers."""
     heading = ""
     found = set()
@@ -199,16 +268,16 @@ def text_hits(path, groups):
         if terms:
             found.add(heading)
             score = TEXTS[path.stem]["rank"]
-            label = f"{path.relative_to(ROOT)} · {heading} · {source(path)}"
+            label = f"{path.relative_to(ROOT)} · {heading} · {ui.source(path)}"
             yield score, f"{label}\n  {excerpt(line, terms[0])}"
 
 
-def document_hits(path, groups):
+def document_hits(path, groups, ui):
     if path.stem == PORTFOLIO:
-        yield from portfolio_hits(path, groups)
+        yield from portfolio_hits(path, groups, ui)
         return
     if path.parent == REF / "texts":
-        yield from text_hits(path, groups)
+        yield from text_hits(path, groups, ui)
         return
     heading = ""
     for line in read(path).splitlines():
@@ -218,68 +287,115 @@ def document_hits(path, groups):
         plain = plain_text(line)
         if not match_terms(groups, norm(plain)):
             continue
-        row = PAGE_ROW.fullmatch(line) if path.stem == "liquid-pages" else None
+        row = PAGE_ROW.fullmatch(line) if base_name(path.stem) == "liquid-pages" else None
         if row:
             zh, en, summary = row.groups()
-            yield 5, f"{path.relative_to(ROOT)} · {page_label(zh, en)}\n  {summary}"
+            yield 5, f"{path.relative_to(ROOT)} · {ui.page_label(zh, en)}\n  {summary}"
         else:
-            label = f"{path.relative_to(ROOT)} · {heading} · {source(path)}"
+            label = f"{path.relative_to(ROOT)} · {heading} · {ui.source(path)}"
             if line.startswith("#"):
                 yield 5, label
             else:
                 yield 4, f"{label}\n  {plain}"
 
 
-def project_hits(records, groups):
+def show_project(record, ui):
+    project = ui.project(record)
+    if ui.english and project is not record:
+        print(f"# {record['id']} · {project['title']}")
+        print(project["group"], project["year"], project["medium"], sep=" · ")
+        if project.get("title_zh"):
+            label = "Chinese search label (editorial)" if project["zh_editorial"] else "Chinese title"
+            print(label, project["title_zh"], sep=" · ")
+        print("Keywords", project["terms"], sep=" · ")
+        print("\nEditorial summary", project["summary"], sep="\n")
+        print("\nDraft question · do not quote as xindi", project["question"], sep="\n")
+        if record.get("url"):
+            print("\nSource", record["url"], sep=" · ")
+        if record.get("related"):
+            print("Related entries", ", ".join(record["related"]), sep=" · ")
+    else:
+        print(read(ROOT / record["path"]).split("## 图像文件")[0].rstrip())
+    count = record.get("image_count", len(record.get("images", [])))
+    label = ui("图像链接数（含目录缩略图）", "Image links including thumbnails")
+    print(f"\n→ {record['path']} · {label} {count}")
+
+
+def project_hits(records, groups, ui):
     for record in records:
-        head = norm(" ".join(str(record[key]) for key in
-                             ("title", "terms", "medium", "year", "group")))
-        notes = norm(record["summary"] + " " + record["question"])
+        # Match either language regardless of the interface. Exact titles outrank similar works.
+        en = ENGLISH.get(record["id"], {})
+        titles = {norm(record["title"]), norm(en.get("title", "")), norm(en.get("title_zh", ""))}
+        headings = ("title", "title_zh", "terms", "medium", "year", "group")
+        head = norm(" ".join(str(item.get(key, "")) for item in (record, en) for key in headings))
+        notes = norm(" ".join(item.get(key, "") for item in (record, en) for key in ("summary", "question")))
         body = re.split(r"^## (?:原页链接|按原页顺序查看图像|目录缩略图|页面链接|图像文件)",
                         read(ROOT / record["path"]), maxsplit=1, flags=re.M)[0]
         terms = match_terms(groups, head, notes, norm(plain_text(body)))
         if terms:
-            score = sum(12 if t in head else 6 if t in notes else 2 for t in terms)
-            yield score, f"{record['path']} · {record['title']} · 项目索引与拟问\n  {record['summary']}"
+            score = sum(18 if t in titles else 12 if t in head else 6 if t in notes else 2 for t in terms)
+            project = ui.project(record)
+            label = ui("项目索引与拟问", "Project index · editorial summary")
+            yield score, f"{record['path']} · {project['title']} · {label}\n  {project['summary']}"
 
 
-def search(records, docs, groups):
-    hits = list(project_hits(records, groups))
+def search(records, docs, groups, ui):
+    hits = list(project_hits(records, groups, ui))
     for path in docs:
-        hits.extend(document_hits(path, groups))
+        hits.extend(document_hits(path, groups, ui))
     return hits
 
 
-def main():
-    parser = argparse.ArgumentParser(description="检索 xindi 的作品和现有资料。多词按交集，无参数列出作品。")
-    parser.add_argument("terms", nargs="*", help="中文或外文检索词")
+def parse_arguments():
+    # Resolve language before rendering help, including when --lang follows --help.
+    selector = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
+    option = selector.add_argument("--lang", choices=("zh", "zh-CN", "en"), default="zh")
+    options, _ = selector.parse_known_args()
+    ui = Interface(options.lang)
+    option.help = ui("界面及双语笔记语言。默认中文，原始资料保持原文。另有英文帮助 --lang en --help",
+                     "Interface and bilingual guides. Default zh. Primary sources retain their language.")
+    parser = argparse.ArgumentParser(
+        parents=[selector], allow_abbrev=False,
+        description=ui("检索 xindi 的作品和现有资料。多词按交集，无参数列出作品。",
+                       "Search xindi’s works and references. All terms must match. Omit terms to list works."))
+    parser.add_argument("terms", nargs="*", help=ui("中文或外文检索词", "Keywords in either language"))
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--id", type=int, metavar="1..30", help="查看作品编号对应的资料")
-    mode.add_argument("--doc", help="阅读或检索文档，可选 " + "、".join(sorted(DOCS)))
-    parser.add_argument("--page", type=int, help="按文件页序读取，liquid-pages 按中文页码显示中英对照摘要")
-    parser.add_argument("--limit", type=int, default=12, help="关键词命中上限，默认 12")
-    parser.add_argument("--exact", action="store_true", help="只查原词，保留大小写和标点归一，不用双语扩展")
+    mode.add_argument("--id", type=int, metavar="1..30",
+                      help=ui("查看作品编号对应的资料", "Read a catalogue entry by number"))
+    mode.add_argument("--doc", help=ui("选择文档。双语版可加 .en 或 .zh 指定版本。可选 ",
+                                       "Read or search a guide. Append .en or .zh to select an edition. Available ") +
+                      ui("、", ", ").join(sorted(DOCS)))
+    parser.add_argument("--page", type=int, help=ui("按文件页序读取，liquid-pages 按中文页码显示中英对照摘要",
+                                                   "Read a file page. For liquid-pages use the Chinese PDF page."))
+    parser.add_argument("--limit", type=int, default=12, help=ui("关键词命中上限，默认 12", "Maximum results, default 12"))
+    parser.add_argument("--exact", action="store_true",
+                        help=ui("只查原词，保留大小写和标点归一，不用双语扩展",
+                                "Skip search aids. Case and punctuation are still normalized."))
     args = parser.parse_args()
     if args.limit < 1:
-        parser.error("--limit 须为正数")
-    if args.doc is not None and args.doc not in DOCS:
-        hint = "可查 --doc publications 的公开书目。" if args.doc == "theway" else "用 --help 查看可用资料。"
-        parser.error("当前安装未收录该文档。" + hint)
+        parser.error(ui("--limit 须为正数", "--limit must be positive"))
+    if args.doc is not None and not ui.doc(args.doc):
+        hint = ui("用 --help 查看可用资料。", "See --help for available documents.")
+        if args.doc == "theway":
+            hint = ui("可查 --doc publications 的公开书目。", "Consult --doc publications for the public bibliography.")
+        parser.error(ui("当前安装未收录该文档。", "Document unavailable in this installation. ") + hint)
     if args.page is not None and not args.doc:
-        parser.error("--page 需配合 --doc 指定文档")
+        parser.error(ui("--page 需配合 --doc 指定文档", "--page requires --doc"))
     if args.terms and (args.id is not None or args.page is not None):
-        parser.error("按编号或页码直读时请勿附加检索词")
-    terms = [norm(t) for t in args.terms]
-    if not all(terms):
-        parser.error("检索词须包含文字或数字")
+        parser.error(ui("按编号或页码直读时请勿附加检索词", "Omit search terms when reading an entry or a page."))
+    if not all(norm(t) for t in args.terms):
+        parser.error(ui("检索词须包含文字或数字", "Each search term needs at least one letter or digit."))
+    return args, parser, ui
 
+
+def main():
+    args, parser, ui = parse_arguments()
     if args.doc:
-        path = DOCS[args.doc]
+        path = ui.doc(args.doc)
         if args.page is not None:
-            show_page(path, args.page, parser)
-            return
-        if not terms:
-            print(source(path), read(path), sep="\n")
+            return show_page(path, args.page, parser, ui)
+        if not args.terms:
+            print(ui.source(path), read(path), sep="\n")
             return
         records, docs = [], [path]
     else:
@@ -287,33 +403,30 @@ def main():
         if args.id is not None:
             record = next((r for r in records if int(r["id"]) == args.id), None)
             if record is None:
-                parser.error("没有该编号，请先运行无参数列表查看可用编号")
-            print(read(ROOT / record["path"]).split("## 图像文件")[0].rstrip())
-            count = record.get("image_count", len(record.get("images", [])))
-            print(f"\n→ {record['path']} · 图像链接数（含目录缩略图） {count}")
-            return
-        if not terms:
+                parser.error(ui("没有该编号，请先运行无参数列表查看可用编号",
+                                "Unknown entry. Omit --id to see the catalogue."))
+            return show_project(record, ui)
+        if not args.terms:
             for record in records:
-                print(record["id"], record["title"], record["year"], record["path"], sep=" · ")
+                project = ui.project(record)
+                print(record["id"], project["title"], project["year"], record["path"], sep=" · ")
             return
-        docs = [path for key, path in DOCS.items() if key != "index"]
+        docs = [path for key, path in DOCS.items() if base_name(key) != "index"]
+        # Stable tie-break for parallel editions. Keep searchable passages in either language.
+        docs.sort(key=lambda path: path != ui.doc(base_name(path.stem)))
 
-    groups = [[t] for t in terms]
-    hits = search(records, docs, groups)
+    groups = [[norm(t)] for t in args.terms]
+    hits = search(records, docs, groups, ui)
     if not hits and not args.exact:
-        suggestions = []
-        for term, group in zip(args.terms, groups):
-            for zh, en in KEYWORDS:
-                if group[0] in (norm(zh), norm(en)):
-                    other = en if group[0] == norm(zh) else zh
-                    group.append(norm(other))
-                    suggestions.append(f"{term} → {other}")
+        suggestions = expand_terms(args.terms, groups)
         if suggestions:
-            print("原词未命中，以下加查编辑补充的双语检索词（非原文对译）")
-            print("、".join(suggestions))
-            hits = search(records, docs, groups)
+            print(ui("原词未命中，以下加查编辑补充的双语检索词（非原文对译）",
+                     "No initial matches. Trying editorial search aids. Verify translations at source."))
+            print(ui("、", ", ").join(suggestions))
+            hits = search(records, docs, groups, ui)
     if not hits:
-        print("现有资料中未找到匹配项。可换用中文名、原题或其他拼写。")
+        print(ui("现有资料中未找到匹配项。可换用中文名、原题或其他拼写。",
+                 "No matches. Try the original title, the Chinese name or another spelling."))
     for _, result in sorted(hits, key=lambda hit: -hit[0])[:args.limit]:
         print(result)
 

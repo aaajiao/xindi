@@ -65,6 +65,56 @@ class SearchTests(unittest.TestCase):
                 find(*args, status=2)
 
 
+class LanguageTests(unittest.TestCase):
+    def test_help_errors_and_no_hits(self):
+        self.assertIn("Keywords", find("--help", "--lang", "en"))
+        self.assertIn("Choose a Chinese PDF page",
+                      find("--lang", "en", "--doc", "liquid-pages", "--page", "24", status=2))
+        self.assertIn("Unknown entry", find("--lang=en", "--id", "31", status=2))
+        self.assertIn("No matches", find("--lang", "en", "not-a-catalogue-token-081"))
+        self.assertEqual(find("--lang", "zh-CN"), find())
+
+    def test_catalogue_and_homonyms(self):
+        data = SCRIPT.parents[1] / "references"
+        catalogue = json.loads((data / "catalogue.json").read_text(encoding="utf-8"))
+        english = json.loads((data / "catalogue.en.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(english), {row["id"] for row in catalogue})
+        listing = find("--lang", "en").splitlines()
+        self.assertEqual(len(listing), len(catalogue))
+        for record, line in zip(catalogue, listing):
+            entry = english[record["id"]]
+            self.assertIn(entry["title"], line)
+            self.assertIn(record["path"], line)
+        results = find("--lang", "en", "春天过敏", "--limit", "2")
+        self.assertIn("01.md", results)
+        self.assertIn("14.md", results)
+        self.assertIn("Draft question", find("--id", "28", "--lang", "en"))
+        self.assertIn("Chinese search label (editorial)", find("--lang", "en", "--id", "03"))
+        self.assertIn("23.md", find("--lang", "en", "aaajiao", "视觉", "--limit", "1"))
+
+    def test_language_of_guides_and_fixed_editions(self):
+        english = find("--lang", "en", "--doc", "modes", "counter-read")
+        self.assertIn("modes.en.md", english)
+        self.assertNotIn("modes.md", english)
+        self.assertIn("modes.md", find("--lang", "en", "--doc", "modes.zh", "counter-read"))
+        self.assertIn("modes.en.md", find("--doc", "modes.en", "counter-read"))
+        page = find("--doc", "liquid-pages", "--lang", "en", "--page", "12")
+        for marker in ("Chinese PDF 12", "English PDF 12–13", "Editorial summary", "ghost cascade", "dry"):
+            self.assertIn(marker, page)
+        self.assertIn("No corresponding English page",
+                      find("--doc", "liquid-pages", "--lang", "en", "--page", "23"))
+
+    def test_search_aids_and_unchanged_sources(self):
+        hit = find("--lang", "en", "--doc", "portfolio-2026", "亲密", "--limit", "1")
+        self.assertIn("editorial search aids", hit)
+        self.assertIn("P39", hit)
+        self.assertIn("intimacy", hit)
+        self.assertIn("No matches", find("--lang", "en", "--doc", "portfolio-2026", "亲密", "--exact"))
+        interview = find("--doc", "interviews", "--lang", "en", "猪头蛇")
+        self.assertIn("verify quotations at source", interview)
+        self.assertIn("猪吞蛇", interview)
+
+
 class LocalLayoutTests(unittest.TestCase):
     """Use synthetic local files only. No user library is needed or modified."""
 
@@ -82,6 +132,30 @@ class LocalLayoutTests(unittest.TestCase):
         (root / "item.md").write_text("# Title\n## 图像文件\nimage-file", encoding="utf-8")
         (self.ref / "catalogue.json").write_text(json.dumps([record]), encoding="utf-8")
         (self.ref / "interviews.md").write_text("# Talk\n\n亲密", encoding="utf-8")
+
+    def test_title_lookup_across_editions(self):
+        pair = {"01": {"title": "Snow Globe", "title_zh": "雪景球"}}
+        (self.ref / "catalogue.en.json").write_text(json.dumps(pair), encoding="utf-8")
+        (self.ref / "modes.md").write_text("# 雪景球", encoding="utf-8")
+        (self.ref / "modes.en.md").write_text("# Snow Globe", encoding="utf-8")
+        en = find("--lang", "en", "--doc", "modes", "雪景球", script=self.cli)
+        self.assertIn("雪景球 → Snow Globe", en)
+        self.assertIn("modes.en.md", en)
+        zh = find("--doc", "modes", "Snow Globe", script=self.cli)
+        self.assertIn("Snow Globe → 雪景球", zh)
+        self.assertIn("modes.md", zh)
+        self.assertNotIn("雪景球", find("--doc", "modes", "Snow Globe", "--exact", script=self.cli))
+
+    def test_private_labels_follow_the_interface(self):
+        manifest = {"test": {"label": "引文", "label_en": "Attributed text", "rank": 7}}
+        (self.ref / "local-sources.json").write_text(json.dumps(manifest), encoding="utf-8")
+        (self.ref / "texts" / "test.md").write_text("# Story\n\n## p. 1\n\n这段文字", encoding="utf-8")
+        args = ("--doc", "test", "--page", "1")
+        result = find("--lang", "en", *args, script=self.cli)
+        self.assertIn("Local research only · Attributed text", result)
+        self.assertIn("这段文字", result)
+        self.assertIn("仅供本地研究 · 引文", find(*args, script=self.cli))
+        find("--lang", "en", "--doc", "../test.en", script=self.cli, status=2)
 
     def test_coexisting_notes_texts_and_private_exclusions(self):
         for path in ["private/corrections.md", "references/corrections.md",

@@ -1,5 +1,7 @@
 # xindi 的作品目录
 
+**中文** · [English](index.en.md) · [双语写作](languages.md) · [版本与署名](editions.md)
+
 [旧站、声音设计、展场文字与活动](field-notes.md)　·　[声音档案](listening.md)
 
 [作品集 P01–P52](portfolio-2026.md)　·　[版本与图像说明](portfolio-notes.md)　·　[从写作进入作品](writing.md)

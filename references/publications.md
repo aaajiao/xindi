@@ -28,7 +28,7 @@
 | My language, your pattern | 28 ASCII码中的即兴故事\*4 · 36 Have to give up · 38 肚子抱怨 · 40 It is what it is · 41 Chosen Mother Tongue · 43 思想工作 · 44/46 我说的是残句 |
 | The melting point of us | 51 不love back · 53/54 绿舌头 · 74/75 寻获和失落的勇气 · 82/83 呼唤鹦鹉的名字 · 96/97 剩余液体 · 126 How to Plant the New Language |
 
-末条标注 126，不能据此推算总页数。目录显示同名文本被收录，未核对书内版本与单独发布的 PDF 是否逐字相同。
+末条标注 126。另核 136 页内文文件，第 5 页的三辑及 18 条题目与目录书影相符。第 71、122 页分别署 ghost cascade 英译。文集与单行版本存在措辞差异，见[写作与版本](writing.md)。
 
 [书展原版平面图](https://missread.com/wp-content/uploads/default/Floorplan_MissRead_2025_Digital.pdf)（[来源文件](https://missread.com/wp-content/uploads/default/Floorplan_MissRead_2025_Digital.pdf)，第 1 页）标明主展为 2025 年 6 月 13–15 日，地点是柏林世界文化宫 HKW。名录中的 Raumstrategien 为 K12，Weißensee Kunsthochschule Berlin 另列 K13。此图只用于核对展位和日期。书与作者的对应见上方的书展参展页。
 

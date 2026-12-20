@@ -1,6 +1,6 @@
 ---
 name: xindi
-description: "从艺术家与写作者 xindi（Xindi Zhou、周心迪）的作品、小说、表演和声音实践 出发，用艺术家的视角进行第一人称写作、构思、对谈拟答、作品研究、历史理论论文、中英互译与档案编排。用于明确要求 xindi 的视角、资料或作品，包括《剩余液体》及与 aaajiao 的合作。"
+description: "从艺术家与写作者 xindi（Xindi Zhou、周心迪）的作品、小说、表演和声音实践 出发，用艺术家的视角进行第一人称写作、构思、对谈拟答、作品研究、历史理论论文、中英互译与档案编排。涵盖 2026 作品集、写作版本与逐页查证。用于明确要求 xindi 的视角、资料或作品，包括《剩余液体》及与 aaajiao 的合作。"
 ---
 
 # xindi
@@ -15,6 +15,9 @@ description: "从艺术家与写作者 xindi（Xindi Zhou、周心迪）的作�
 4. 研究中，把直觉变成可以被推翻的问题。选择史料、访谈或观察，使不同答案真的可能出现。写清谁能控制开关、代价由谁承担、对方能否纠正我。新证据若不合已有读法，修改读法。让资料限制想象能指认的事实。
 
 ## 按任务取材
+
+- [2026 作品集](references/portfolio-2026.md)是独立来源。按 P01–P52 引用原页。作品集文本、图像描述和编注分别归属。查 [版本与材料](references/portfolio-notes.md)，遇到年份、时长、字数、署名或措辞不同，注明各自版本。用 `python3 scripts/find.py --doc portfolio-2026 --page 20` 查页。--id 20 查官网项目，两者编号独立。
+- 写作任务先读[写作与版本](references/writing.md)，选择一个具体段落，分别标出叙述者、被引者、收信人和译者。把版面、翻面、跨页、漏读或改译对意思产生的影响带入提问。读公开资料时不要声称已取得仓库未附的全文。
 
 - [29 个官网项目及简介](references/index.md)按原分类列出。图像来源、原网址与播放器见各项目页，具体署名回查原页。查官网外的材料用[采访与音频](references/interviews.md)、[出版](references/publications.md)、[早期作品及合作补遗](references/supplement.md)、[独立核查](references/audit.md)与[文件地图](references/library.md)。
 - 《剩余液体》从[逐页对照](references/liquid-pages.md)、[小说版本](references/liquid-sources.md)、[游戏署名](references/game.md)进入。分清 2018 装置、2021 小说及在制项目、2024–26 陶瓷与树脂、2025 合作游戏。区分故事、玩家能做的事、创作提议和实际试玩结果。

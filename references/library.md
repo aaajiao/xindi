@@ -1,5 +1,9 @@
 # 原始资料入口
 
+[2026 作品集 · P01–52](portfolio-2026.md)　·　[版本核对](portfolio-notes.md)　·　[写作的入口](writing.md)
+
+使用 `python3 scripts/find.py --doc portfolio-2026 --page 20` 打开一页。作品集有 50 张离线图版。图像描述是检索辅助，拟作事实引述请回到对应文字或可见画面。
+
 本页链接到艺术家或出版机构提供的公开版本。核实题名、文字、版面及署名时请打开对应版本。图片可从每件[项目](index.md)的编号链接查看，拍摄者信息以原页标注为准。播放器和游戏保留原始入口。
 
 | 资料 | 原件 | 辅助索引 |
@@ -8,15 +12,15 @@
 | 《绿舌头》 | [中文 6 页](https://files.cargocollective.com/712547/--final.pdf) · [ghost cascade 英译 9 页](https://files.cargocollective.com/712547/The-Green-Tongue-.pdf) | [作品](projects/27.md) · [《巫读娃娃》](publications.md) |
 | 《像花卷一样拥抱》 | [ghost cascade 英译 PDF](https://files.cargocollective.com/712547/cuddle-like-steamed-rolls.pdf) | [刊方中英文网页](publications.md) |
 | White Gold, Rubber Fever | [分署名笔记 DOCX](https://files.cargocollective.com/712547/artist-notes-White-gold-rubber-fever.docx) | [分工](projects/24.md)。三段分别归各自署名人，xindi 的文字在中段。 |
-| The Way We Talk, The Way We Melt | [目录照片](https://payload.cargocollective.com/1/22/712547/14594891/DSC00253-2_o.jpg) | [书影](projects/26.md)与[三辑目录](publications.md)。尚未取得全书。 |
+| The Way We Talk, The Way We Melt | [目录照片](https://payload.cargocollective.com/1/22/712547/14594891/DSC00253-2_o.jpg) | [书影](projects/26.md)与[三辑目录](publications.md)。公开包只收录研究笔记，不含全书。 |
 | 履历 | [官网简介](https://xindizhou.com/What-is-xindi) · [CV 2026](https://files.cargocollective.com/712547/xindi---cv-2026.pdf) | [站外资料](public.md) · [冲突与核查](audit.md) |
 
 [结构化目录](catalogue.json)以官网页面为单位，含题名、时间、媒介、检索词、摘要、新拟问题、相关项目编号、原始网址与播放器。编号 22、23 仅有目录缩略图，编号 30 为简介。相关编号用于对读，不推定改编关系。
 
 ## 查一页
 
-从仓库根目录运行 `python3 scripts/find.py --doc liquid-pages --page 12`。输出按中文 PDF 的文件页序，给出英译对应页、检索摘要与原件链接。封面为第 1 页。页码选项只适用于这份对照索引。
+从仓库根目录运行 `python3 scripts/find.py --doc liquid-pages --page 12`。输出按中文 PDF 的文件页序，给出英译对应页、检索摘要与原件链接。封面为第 1 页。作品集另用 portfolio-2026 作为文档名。
 
 ## 其他查法
 
-不带参数列出所有条目。`--id 23` 直读合作游戏条目，`--doc publications` 阅读出版记录。关键词用空格分开，例如 `python3 scripts/find.py 母亲 泰语`。多词需同时见于同一项目或文档中的同一行。中文找不到时换原题、英文、相邻动作或其他拼写。新材料应注明署名、创作年、版本、来源及尚无法证实的地方。
+不带参数列出所有条目。`--id 23` 直读合作游戏条目，`--doc publications` 阅读出版记录。关键词用空格分开，例如 `python3 scripts/find.py 母亲 泰语`。多词需同时见于同一项目、同一作品集页面或其他文档中的同一行。中文找不到时换原题、英文、相邻动作或其他拼写。新材料应注明署名、创作年、版本、来源及尚无法证实的地方。

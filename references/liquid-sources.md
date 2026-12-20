@@ -1,5 +1,7 @@
 # 《剩余液体》 / Liquid Left　来源核验
 
+[作品集 P48–52](portfolio-2026.md#p48) 将出版与装置并列，P49 所列英文词数为 2713，下表的 2716 依官网。文集另见[版本读法](writing.md)。
+
 核验于 2026-12-15。[xindi 作品页](https://xindizhou.com/Liquid-Left)明确体裁为短篇虚构小说，标 2021 年，页脚为 June 2021。[官网 2026 年简历](https://files.cargocollective.com/712547/xindi---cv-2026.pdf)第 3 页 Publication 栏把出版方式列为自出版（Self-published），并在 Residency 栏列有同期线上驻地。项目支持来自上海当代艺术博物馆青策计划“他山之石，新代理人”。[PSA 官网](https://www.powerstationofart.com/ecp2020/en.html)确认其英文名为 Blue Cables in Venetian Watercourse。没有查到可据以确定首发日、ISBN 或英译首次发表时间的版权页。
 
 ## 官方在线阅读

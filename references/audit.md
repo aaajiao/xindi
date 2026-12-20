@@ -9,7 +9,7 @@
 | 编号 | 初版问题 | 核验及处理 |
 |---|---|---|
 | 01 | 上海个展和短片的中文标题相同。 | 2026 年上海个展英文用 *Spring-a-choo!*，2023 年影片英文为 *Spring Allergy*。图 26-04 目录以《春天过敏》对译后者。 |
-| 06 | 将纸背鸟脸和孔全部说成来自展评。 | [图 06-03](https://payload.cargocollective.com/1/22/712547/14634548/jpg8_1340_c.jpg)清楚显示橙色鸟脸与打孔，[图 06-04](https://payload.cargocollective.com/1/22/712547/14634548/jpg1_1340_c.jpg)显示摇柄和纸带正面的字。把孔看作腮红的读法归[陈元展评](https://www.artforum.com.cn/picks/16234)。现已区分。 |
+| 06 | 将纸背鸟脸和孔全部说成来自展评。 | [图 06-03](https://payload.cargocollective.com/1/22/712547/14634548/jpg8_1340_c.jpg)清楚显示橙色鸟脸与打孔，[图 06-04](https://payload.cargocollective.com/1/22/712547/14634548/jpg1_1340_c.jpg)显示摇柄和纸带正面的字。[作品集 P20](portfolio-2026.md#p20)明确把孔写作玄凤的腮红，也说明诗由父亲所作。[陈元展评](https://www.artforum.com.cn/picks/16234)同样提到这个细节。 |
 | 10 | 英文检索词漏逗号。 | [原页](https://xindizhou.com/Her-tropical-diary-leaves-leaves)为 *Spring, leave the mother tree*，已修。 |
 | 13 | “四次现场及广播”有可能被读成四加一。 | [官网](https://xindizhou.com/We-Still-Need-to-Talk)列四次活动，其中 [2024 年 7 月 9 日的集体节目](https://refugeworldwide.com/radio/listening-into-hope-spatial-strategies-09-jul-2024)列 Xindi Zhou 等多人。两页均支持 2024 年，CV 第 3 页在 2025 年栏。现已改为共四次。 |
 | 27、28 | 《绿舌头》末页“交换”抹平了疑问语气。《剩余液体》的 dry 想被风干，“保持干燥”弱化了动机。 | [《绿舌头》中文第 6 页](https://files.cargocollective.com/712547/--final.pdf)的叶脉纹在身上是叙述者的猜想，作者称其为半虚构小说。[《剩余液体》中文第 12–13 页](https://files.cargocollective.com/712547/-.pdf)写 dry 拒绝补水，想知道自己有没有骨头，后来又提出成为标本。两处现已修订。 |
@@ -35,4 +35,4 @@
 
 逐条对照[卡片](index.md)、官网原始文字与[作品索引](catalogue.json)中的编号。核查题名、页面日期、正文、可见文字、图数和关联项。30 条记录编号对应，无越界或指向自己的关联。研究阶段对 290 个登记图像文件逐一校验 SHA-256，全部匹配，289 个不同哈希。26-04 在复核后换入同一张照片的官网高清版，并重新生成校验值。01-10 与 05-01 内容相同，22、23 仅有目录缩略图。视觉抽查涵盖 06–08、16、18、20、21、26 的作品图、目录和特写，未逐帧看 GIF 或视频。
 
-另读 [采访与声音](interviews.md)、[游戏资料](game.md)、[出版资料](publications.md)、[小说页索引](liquid-pages.md)、[版本核查](liquid-sources.md)、小说中文检索本、履历、三人分署名笔记及《绿舌头》首尾。用 Poppler 核实页数并抽查《剩余液体》中文第 6、12、16、20、22 页，英文第 2、21、24 页和《像花卷一样拥抱》英文原页。小说中第 20 页有关湿的答复属于妈妈物，英译第 21 页用 the wet，游戏英文另用 the wetness。官网的游戏章节说明只作说明文字使用。未运行游戏、逐段核听声音、取得 26 全书或核查全部站外链接。
+另读 [采访与声音](interviews.md)、[游戏资料](game.md)、[出版资料](publications.md)、[小说页索引](liquid-pages.md)、[版本核查](liquid-sources.md)、小说中文检索本、履历、三人分署名笔记及《绿舌头》首尾。用 Poppler 核实页数并抽查《剩余液体》中文第 6、12、16、20、22 页，英文第 2、21、24 页和《像花卷一样拥抱》英文原页。小说中第 20 页有关湿的答复属于妈妈物，英译第 21 页用 the wet，游戏英文另用 the wetness。官网的游戏章节说明只作说明文字使用。初次核查只取得 26 书影。后续已核 136 页内文和[作品集](portfolio-notes.md)。仍未逐段核听所有声音或核查所有外链。

@@ -12,7 +12,7 @@
 | xindi 如何表述自己的操作 | [02](projects/02.md)、[11](projects/11.md)、[15](projects/15.md)、[17](projects/17.md)、[18](projects/18.md)、[19](projects/19.md)、[24 的个人笔记](https://files.cargocollective.com/712547/artist-notes-White-gold-rubber-fever.docx) | 从第一人称说明或分署段落找动词和犹疑。02 里的引文另有作者。24 中“聆听”的那一段属于 Elif Soğuksu。 |
 | xindi 与谁一起说 | [上海书展现场采访](https://podcasts.apple.com/sg/podcast/id1599856273?i=1000544632415) · [PSA 他山電台](https://www.trueart.com/news/435114.html) · [X 美术馆](https://xmuseum.org/public_program/字母，矿石，残留物：一场关于生态叙事和亲近感/) | 有受访名单或对谈议程，尚无经复听确认的本人逐字记录。按[采访及录音索引](interviews.md)和[出版记录](publications.md)再查，标出说话人与时间码后才能引用。 |
 | 表演如何变成广播 | [Refuge Worldwide](https://refugeworldwide.com/radio/listening-into-hope-spatial-strategies-09-jul-2024) · [个人录音版](https://soundcloud.com/lowercasedxindi/we-still-need-to-talk-refuge-worldwide-version) · [SAVVYZΛΛR 的歌单](https://www.savvy-contemporary.com/en/events/2025/shorelines/) | 现场版本、节目全长、单轨、上传日分别记录。电台和艺术家项目页都标 2024-07-09，CV 列在 2025 年。采用前者，并保留差异。 |
-| 别人如何听和看 | [陈元，Artforum 中文网，2026-04-28](https://www.artforum.com.cn/picks/16234) · [Project Lai 展览页](projects/01.md) | 纸带上的面颊、MIDI 及本雅明的关联按陈元署名。评论记《上海阳台》在近窗地面，07 的部分照片另见窗上。官网展方文字记 4 月 20 日结束，展评列 4 月 30 日。若无追加记录，写 2026 年春季上海个展。 |
+| 别人如何听和看 | [陈元，Artforum 中文网，2026-04-28](https://www.artforum.com.cn/picks/16234) · [Project Lai 展览页](projects/01.md) | [作品集 P20](portfolio-2026.md#p20)与陈元都提到腮红，父亲作诗见作品集。MIDI 及本雅明的关联按陈元署名。评论记《上海阳台》在近窗地面，07 的部分照片另见窗上。官网展方文字记 4 月 20 日结束，展评列 4 月 30 日。若无追加记录，写 2026 年春季上海个展。 |
 | 哪些项目未列在当日菜单 | [站外补遗](supplement.md) · [本人 CV](https://files.cargocollective.com/712547/xindi---cv-2026.pdf) · [艺术学院记录](publications.md) | Room 1、ASMR performance test、《猪头蛇》及声音合作等按各自证据处理。Mango、Pining 留待本人回链。同一页内的多件作品见附表。 |
 
 ## 让附属作品也能被找到
@@ -26,4 +26,4 @@
 
 ## 材料的边界
 
-[作品目录](index.md)对应站点地图的公开页面。每个项目都附有研究笔记与原页链接。图像按 288 个页面位置和 2 个目录缩略图索引，包含重复图。播放器保留公开入口。不能据播放器说明描述未观看的帧或未听的音色。公开出版物的链接与署名见[来源地图](library.md)。
+[作品目录](index.md)对应站点地图的公开页面。另见[作品集及原页图版](portfolio-2026.md)。每个项目都附有研究笔记与原页链接。图像按 288 个页面位置和 2 个目录缩略图索引，包含重复图。播放器保留公开入口。不能据播放器说明描述未观看的帧或未听的音色。公开出版物的链接与署名见[来源地图](library.md)。

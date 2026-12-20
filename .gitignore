@@ -19,3 +19,10 @@ __pycache__/
 *.mp4
 *.wav
 *.mov
+
+# Versioned plates rendered from the portfolio
+!/references/portfolio-2026/p[0-9][0-9].jpg
+/references/book-reading.md
+/references/local-reading.md
+/references/cuddle-notes.md
+*.pages

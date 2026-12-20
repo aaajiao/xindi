@@ -31,7 +31,7 @@
     "group": "Exhibition",
     "year": "2021",
     "medium": "重庆个展 · Organhaus",
-    "terms": "寄居蟹，裂缝，家，鼓苞，海绵蘑菇，蜷曲物，蟹蟹，地纹，爬行痕迹",
+    "terms": "寄居蟹，裂缝，家，鼓苞，海绵蘑菇，蜷曲物，蟹蟹，地纹，爬行痕迹，The curled thing，Under the bud，Ground pattern，玻璃海螺",
     "summary": "八个部分。中文第一人称从无壳寄居蟹引起的恶心写到家生成栖居者。中英文出现蚂蝗与 locust 的错位，引用注明版本。引述 Tsing 或 Gaard 另核原书。",
     "question": "借来的壳如果已经参与塑造我的肉，搬走的时候，壳能不能还清？",
     "related": [
@@ -46,7 +46,14 @@
     "path": "references/projects/02.md",
     "players": [],
     "links": [],
-    "image_count": 19
+    "image_count": 19,
+    "portfolio_2026_pages": [
+      43,
+      44,
+      45,
+      46,
+      47
+    ]
   },
   {
     "id": "03",
@@ -99,7 +106,10 @@
         "url": "https://soundcloud.com/lowercasedxindi/believe"
       }
     ],
-    "image_count": 8
+    "image_count": 8,
+    "portfolio_2026_pages": [
+      21
+    ]
   },
   {
     "id": "05",
@@ -108,7 +118,7 @@
     "year": "2026",
     "medium": "单频录像 · 07:57",
     "terms": "潮湿的，心上秋，鹦鹉，音音，Yinyin，潮湿的心，愁",
-    "summary": "从家中唱过的流行歌出发，把鹦鹉鸣声录音重新排成旋律，家庭影像由已离世的音音的想象视角组织。中文题名拆开“愁”。",
+    "summary": "用鹦鹉鸣声重编《潮湿的心》，家庭影像由已离世的音音的想象视角组织。作品集与官网均标 07:57，作品集所链 Vimeo 条目标 06:19。",
     "question": "如果把歌从叫声里抽走，我还认得它在叫谁吗？",
     "related": [
       "01",
@@ -120,7 +130,13 @@
     "path": "references/projects/05.md",
     "players": [],
     "links": [],
-    "image_count": 4
+    "image_count": 4,
+    "portfolio_2026_pages": [
+      16,
+      17,
+      18,
+      19
+    ]
   },
   {
     "id": "06",
@@ -128,8 +144,8 @@
     "group": "Work",
     "year": "2026",
     "medium": "打孔纸上书写与绘画、金属音乐盒部件 · 11 × 3 × 110 cm",
-    "terms": "音音，Yin Yin，鹦鹉，乐谱，手摇，打孔",
-    "summary": "图 03–05 可见摇柄、字与纸背鸟脸，陈元的《Artforum》展评把穿过脸颊的孔读作腮红。",
+    "terms": "音音，Yin Yin，鹦鹉，乐谱，手摇，打孔，父亲，悼诗，玄凤，腮红，poem，blush",
+    "summary": "作品集 P20 说明父亲为音音作悼诗。xindi 将诗写在打孔纸的孔位上，翻到背面让孔成为玄凤鹦鹉的腮红。图 03–05 可见摇柄、文字和鸟脸。",
     "question": "把纸翻到背面，一枚孔会从一个音符变成身体的哪一部分？",
     "related": [
       "03",
@@ -141,7 +157,10 @@
     "path": "references/projects/06.md",
     "players": [],
     "links": [],
-    "image_count": 6
+    "image_count": 6,
+    "portfolio_2026_pages": [
+      20
+    ]
   },
   {
     "id": "07",
@@ -149,8 +168,8 @@
     "group": "Work",
     "year": "2022–2026",
     "medium": "激光切纸 · 六件，尺寸可变",
-    "terms": "上海阳台，窗，纸刻，文字，阳台",
-    "summary": "图 01–06 见半透纸面依窗悬置，窗格和室外亮度参与阅读。官网列年代、材料、数量与尺寸可变，未附创作说明，中文题名及文字读法另见展评。",
+    "terms": "上海阳台，窗，纸刻，文字，阳台，土豆，杂草，手写，封控，ASCII，potatoes",
+    "summary": "作品集 P10 记上海封控时阳台上的杂草、盆栽和分发的土豆。xindi 依植物形状选择 ASCII 字母和符号，再添即兴手写与绘画。图 01–06 见纸面依窗悬置。",
     "question": "同一个笔画漏光的时候，屋内和街上的人分别读得出多少？",
     "related": [
       "01",
@@ -162,7 +181,15 @@
     "path": "references/projects/07.md",
     "players": [],
     "links": [],
-    "image_count": 20
+    "image_count": 20,
+    "portfolio_2026_pages": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
   },
   {
     "id": "08",
@@ -184,7 +211,15 @@
     "path": "references/projects/08.md",
     "players": [],
     "links": [],
-    "image_count": 36
+    "image_count": 36,
+    "portfolio_2026_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
   },
   {
     "id": "09",
@@ -205,7 +240,12 @@
     "path": "references/projects/09.md",
     "players": [],
     "links": [],
-    "image_count": 11
+    "image_count": 11,
+    "portfolio_2026_pages": [
+      23,
+      24,
+      25
+    ]
   },
   {
     "id": "10",
@@ -214,7 +254,7 @@
     "year": "2024–2025",
     "medium": "刺绣、雕塑与声音装置",
     "terms": "热带日记，花盆，母亲，泰语，树叶，Spring, leave the mother tree，The tree I swallowed and grew",
-    "summary": "从母亲在泰国写的 Facebook 日记中反复出现的 beautiful、free 到悬浮树叶。另有花盆内循环的 05:21 学习录音与旅途采音、金色织物和第二幅刺绣。单项请按原页细分。",
+    "summary": "从母亲在泰国写的 Facebook 日记里反复出现的 beautiful、free 到悬浮树叶。作品集 P27–31 分列两幅刺绣、金色织物和花盆中的 05:21 循环，花盆一项较官网多列陶瓷。",
     "question": "她在另一座城市学着说话，我用什么针脚翻译她的自由？谁决定哪里停针？",
     "related": [
       "04",
@@ -226,7 +266,15 @@
     "path": "references/projects/10.md",
     "players": [],
     "links": [],
-    "image_count": 16
+    "image_count": 16,
+    "portfolio_2026_pages": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ]
   },
   {
     "id": "11",
@@ -235,7 +283,7 @@
     "year": "2025",
     "medium": "声音诗 · 07:04",
     "terms": "去往……的船，迁移，离开，朋友，Slow Boat，九人",
-    "summary": "第一人称说明。九位朋友用声音和文字补足一个没有目的地的句子，xindi 将回答重编成旋律。关于人口流动规模的描述需另查统计。",
+    "summary": "九位朋友用声音和文字补足一句话，xindi 重编成旋律。作品集 P32 写 the departures，官网用 our departure。关于人口流动规模的描述需另查统计。",
     "question": "把目的地暂时留空，谁能接上来？我剪辑别人的停顿时有没有替他们做决定？",
     "related": [
       "04",
@@ -257,7 +305,10 @@
         "url": "https://soundcloud.com/xindi-zhou/on-a-slow-boat-to"
       }
     ],
-    "image_count": 4
+    "image_count": 4,
+    "portfolio_2026_pages": [
+      32
+    ]
   },
   {
     "id": "12",
@@ -279,7 +330,14 @@
     "path": "references/projects/12.md",
     "players": [],
     "links": [],
-    "image_count": 15
+    "image_count": 15,
+    "portfolio_2026_pages": [
+      33,
+      34,
+      35,
+      36,
+      37
+    ]
   },
   {
     "id": "13",
@@ -311,16 +369,19 @@
         "url": "https://soundcloud.com/xindi-zhou/we-still-need-to-talk-refuge-worldwide-version"
       }
     ],
-    "image_count": 7
+    "image_count": 7,
+    "portfolio_2026_pages": [
+      38
+    ]
   },
   {
     "id": "14",
     "title": "Spring Allergy",
     "group": "Work",
     "year": "2023",
-    "medium": "单频高清录像 · 07:57",
+    "medium": "单频高清录像 · 官网 07:57，作品集 08:18",
     "terms": "春天过敏，失声，花粉，飞絮，母亲，上海，柏林，泰国，德语",
-    "summary": "离开上海后学德语，与母亲在泰国练习英语、泰语的片段交织，想象并行的亲密。春天引起不适也催动生长。与 2026 上海展和同长的 05 分列。",
+    "summary": "离开上海后学德语，与母亲在泰国练习英语、泰语的片段交织，想象并行的亲密。作品集 P39 写 08:18，官网及视频平台记 07:57。勿与 2026 年上海同中文名的个展混用。",
     "question": "我们能否各自把不同语言里的第一个词念错，却在呼吸上同时开始？",
     "related": [
       "01",
@@ -334,7 +395,11 @@
       "https://player.vimeo.com/video/831138199?badge=0&autopause=0&player_id=0&app_id=58479"
     ],
     "links": [],
-    "image_count": 4
+    "image_count": 4,
+    "portfolio_2026_pages": [
+      39,
+      40
+    ]
   },
   {
     "id": "15",
@@ -357,7 +422,11 @@
       "https://player.vimeo.com/video/774659215?badge=0&autopause=0&player_id=0&app_id=58479"
     ],
     "links": [],
-    "image_count": 9
+    "image_count": 9,
+    "portfolio_2026_pages": [
+      41,
+      42
+    ]
   },
   {
     "id": "16",
@@ -365,8 +434,8 @@
     "group": "Work",
     "year": "2021",
     "medium": "数字绘图、数码印刷、亚克力 UV 打印、3D 打印树脂",
-    "terms": "Bones，骨头，轮廓，透明，骨骼",
-    "summary": "年份据官网项目日期。图 01–04 中弯曲的蓝色连续轮廓从平面到透明支撑与立体结构。没有自述把它指定为小说插图。",
+    "terms": "Bones，骨头，轮廓，透明，骨骼，Liquid Left，剩余液体，角色",
+    "summary": "作品集 P52 明说 Bones 受小说《剩余液体》中的一个角色启发，未说明是哪一个。该页为 150 × 100 × 40 cm 数码印刷与亚克力 UV 打印。官网另有绘图及树脂版本。",
     "question": "同一条轮廓什么时候开始需要支撑自己的重量？",
     "related": [
       "08",
@@ -378,7 +447,10 @@
     "path": "references/projects/16.md",
     "players": [],
     "links": [],
-    "image_count": 4
+    "image_count": 4,
+    "portfolio_2026_pages": [
+      52
+    ]
   },
   {
     "id": "17",
@@ -386,8 +458,8 @@
     "group": "Work",
     "year": "2021",
     "medium": "数字图像、海绵",
-    "terms": "容纳文字的缝隙，菌褶与妈妈形象，学唱歌，绿色情结，ASCII，蘑菇",
-    "summary": "双语第一人称。蘑菇图像转成 ASCII 字符，重现菌褶的裂缝，字符之间再次长出能容纳书写的空隙。页列四个分题。",
+    "terms": "容纳文字的缝隙，菌褶与妈妈形象，学唱歌，绿色情结，ASCII，蘑菇，即兴，手写，笔，Liquid Left，剩余液体",
+    "summary": "作品集 P50 将可互换的编码与不可复演的即兴手写并置。蘑菇图像转成 ASCII 字符，笔在字符之间继续写诗。P51 四幅图的空间顺序与官网列举的顺序不同。",
     "question": "假如第一次转写制造了更多空白，下一次书写该借谁的边角落脚？",
     "related": [
       "02",
@@ -400,7 +472,11 @@
     "path": "references/projects/17.md",
     "players": [],
     "links": [],
-    "image_count": 6
+    "image_count": 6,
+    "portfolio_2026_pages": [
+      50,
+      51
+    ]
   },
   {
     "id": "18",
@@ -493,8 +569,8 @@
     "group": "Collaboration",
     "year": "2025",
     "medium": "即兴声音 · 15:20",
-    "terms": "冬天，维生素，柏林，电话，楊誠，刘皓南，Yang Cheng，Liu Haonan",
-    "summary": "与楊誠、刘皓南的即兴，xindi 负责 spoken words。音乐署名所在的英文行写 Hainan，上行写 Haonan，引用保留差异。柏林冬天和恋爱见 01。",
+    "terms": "冬天，维生素，柏林，电话，楊誠，刘皓南，Yang Cheng，Liu Haonan，巴西，Brazil，恋人",
+    "summary": "与楊誠、刘皓南的即兴，xindi 负责 spoken words。P22 把巴西想象为恋人。作品集与官网参与者行写 Liu Haonan，官网音乐署名行另作 Hainan。",
     "question": "没人来电和没晒到太阳为什么能在一个节拍里抱怨？",
     "related": [
       "01",
@@ -517,7 +593,10 @@
         "url": "https://soundcloud.com/lowercasedxindi/no-call-no-vitamin-d"
       }
     ],
-    "image_count": 1
+    "image_count": 1,
+    "portfolio_2026_pages": [
+      22
+    ]
   },
   {
     "id": "23",
@@ -603,8 +682,8 @@
     "group": "Writing",
     "year": "2025",
     "medium": "自出版文集 · 六张书影",
-    "terms": "口水，The Way We Talk, The Way We Melt，Chosen Mother Tongue，I Speak in Broken Lines，诗，小说",
-    "summary": "图 01–03 可见英文题名与“口水”字样，图 04 目录三组共十八项，含《绿舌头》《剩余液体》。未取得全书，无法确认与展出本逐页相同。",
+    "terms": "口水，The Way We Talk, The Way We Melt，Chosen Mother Tongue，I Speak in Broken Lines，诗，小说，字的肉泥，呼唤鹦鹉的名字，文集，136 页",
+    "summary": "官网六张书影，目录三辑十八项与 136 页内文文件相符，含《绿舌头》《剩余液体》。未核定各次印本与展本逐页相同。",
     "question": "读者从哪面翻开这本书？翻到同一种语言的另一面时，口水是读出来的还是咽下去的？",
     "related": [
       "05",
@@ -627,7 +706,7 @@
     "year": "2021",
     "medium": "写作 · 中英两版",
     "terms": "绿舌头，霸王蕨，母亲，搬家，弄毛，The Green Tongue",
-    "summary": "半虚构小说。第一场从一盆寄来的蕨、一个裂盆和陷入地板的土开始。末页叙述者猜想蕨的叶脉纹在自己身上，又想起搬家。ghost cascade 英译。",
+    "summary": "半虚构小说。裂盆里的土先落进地板缝。末页叙述者猜想蕨的叶脉纹在自己身上。官网标 2021，文集内文第 72 页末署 2022。ghost cascade 英译，所引措辞按版本核对。",
     "question": "一句方言本来拿来形容谁，怎么长到叶子上去了？拥挤到哪一天，照料就成了搬家的理由？",
     "related": [
       "02",
@@ -657,8 +736,8 @@
     "group": "Writing",
     "year": "2021",
     "medium": "自出版短篇 · 中文 23 页，英译 24 页",
-    "terms": "剩余液体，滴滴，妈妈物，啊啊，眼泪骨头，湿，黏液，dry，mothing，tear bone",
-    "summary": "小说。交流增加液体，dry 拒绝补水，想风干后看看自己有没有骨头，两滴同名的滴滴相连且独立。ghost cascade 英译。中英文页码和游戏结尾分别核对。",
+    "terms": "剩余液体，滴滴，妈妈物，啊啊，眼泪骨头，湿，黏液，dry，mothing，tear bone，女性主义科幻，生态，驻地，装置，feminist science fiction",
+    "summary": "2021 年短篇。交流增加液体，dry 拒绝补水，两个滴滴相连且独立。作品集 P48–49 把小说与装置放在同一项目中。英文词数本册标 2713，官网标 2716。另核文集与游戏。",
     "question": "我想给你水，你却想看看自己有没有骨头。现在应该由谁改变方向？",
     "related": [
       "02",
@@ -681,7 +760,11 @@
         "url": "https://files.cargocollective.com/712547/-.pdf"
       }
     ],
-    "image_count": 1
+    "image_count": 1,
+    "portfolio_2026_pages": [
+      48,
+      49
+    ]
   },
   {
     "id": "29",
@@ -744,6 +827,11 @@
         "url": "https://soundcloud.com/lowercasedxindi"
       }
     ],
-    "image_count": 0
+    "image_count": 0,
+    "portfolio_2026_pages": [
+      1,
+      2,
+      3
+    ]
   }
 ]

@@ -1,89 +1,89 @@
 # xindi
 
-**[v1.2.0](https://github.com/aaajiao/xindi/releases/tag/v1.2.0)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[艺术家网站](https://xindizhou.com/)
+**English** · [中文](README.zh-CN.md)
 
-一滴水想帮助一个快干了的东西。对方想知道，干了以后，自己有没有骨头。现在该由谁改变方向？
+**[v1.2.0](https://github.com/aaajiao/xindi/releases/tag/v1.2.0)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.md) · [Interviews](references/interviews.md) · [Artist’s website](https://xindizhou.com/)
 
-这个问题来自 xindi 的小说[《剩余液体》](references/liquid-pages.md)。用这个 Codex skill 写作时，可以从一个这样的小麻烦出发。先读手头的文字、图像或场地条件。需要时，再找一件作品来改变最初的提问。
+A Codex skill for writing, translation and research through the work of artist and writer [xindi](https://xindizhou.com/).
 
-## 九种工作方法
+A drop of water wants to help a creature that’s drying out. The creature wants to dry out and see if it has bones. Who should change course?
 
-在新会话中输入 `$xindi` 和你的问题。也可以点明任务，例如 `$xindi rewrite`。这些词用来提示写作方式，可以省略或组合。下载后在浏览器打开 [tools/cards.html](tools/cards.html)，选一张卡，换成自己的材料，再复制到会话里。页面离线运行，不上传或保存输入。
+That question comes from xindi’s story [*Liquid Left*](references/liquid-pages.md). Try starting with a small dilemma like this one. Read a sentence, look at an image or listen to what’s happening in a room. Bring in another work if it changes the question.
 
-| 构思与写作 | 合作与现场 | 研究与核查 |
+## Nine ways to work
+
+In a new Codex session, type `$xindi` followed by your question. You can also name a task, as in `$xindi rewrite`, or combine several. For editable examples, open [tools/cards.html](tools/cards.html) in a browser after downloading the project. The cards are in Chinese and work offline. The page neither saves nor uploads your input.
+
+| Making and writing | Collaboration and performance | Research and verification |
 |---|---|---|
-| `create` 构思作品 | `interview` 核对原话或拟答 | `research` 历史与理论 |
-| `voice` 第一人称拟稿 | `performance` 排练声音谱 | `archive` 编排档案 |
-| `rewrite` 修改原稿 | `translate` 翻译与朗读 | `counter-read` 反向阅读 |
+| `create` Develop a new work | `interview` Check a quotation or draft an answer | `research` Write a historical or theoretical paper |
+| `voice` Draft in the first person | `performance` Write a sound score for rehearsal | `archive` Assemble an archive |
+| `rewrite` Revise a draft | `translate` Translate or adapt for reading aloud | `counter-read` Challenge a familiar interpretation |
 
-> $xindi counter-read 从滑梯的制造地点出发，读一遍《猪吞蛇》。把它理解为寓言，能解释什么，又漏了什么？
+> $xindi counter-read Start with where the slide was made. What does reading *Snake in a Pig* as a fable explain, and what does it leave out?
 
-> $xindi performance 房间里放了一支麦克风和一张空白歌单。写一份两分钟的声音谱。观众不选歌时，演出也能继续。
+> $xindi performance There’s a microphone and a blank song list in the room. Write a two-minute sound score that can continue even if nobody chooses a song.
 
-[九个完整示例](references/modes.md)　·　[从旧站作品、展场文字和声音合作读起](references/field-notes.md)　·　[声音档案](references/listening.md)　·　[版本实验和改稿记录](references/practice.md)
+[Nine worked examples](references/modes.md) · [Earlier works, exhibition texts and sound collaborations](references/field-notes.md) · [Listening archive](references/listening.md) · [Writing experiments and revision notes](references/practice.md)
 
-改稿反馈与听辨片段只在明确要求保存时写入本机的 `~/.local/share/xindi/notes/`。记录按编号分开，采用明文存储。普通检索不会读它们。升级时保留这个目录。若已有带私有手稿的完整版，请勿用公开包覆盖。
+The skill saves feedback and listening notes only on request, in separate plain-text files under `~/.local/share/xindi/notes/`. Ordinary searches skip these files. Keep this directory when upgrading. If your local edition includes private manuscripts, avoid overwriting it with the public package.
 
-## 读作品集
+## Read the portfolio
 
-从[《音音》第 20 页](references/portfolio-2026.md#p20)开始。父亲为一只鸟写了诗，xindi 沿着打孔纸上的孔写下这首诗。把纸翻过来，那些孔成了鸟脸上的腮红。
+Turn to [*Yin Yin*, page 20](references/portfolio-2026.md#p20). After the family’s parrot died, xindi’s father wrote a poem for the bird. xindi wrote the poem along the holes in a strip of punched music paper. Turn the paper over and those same holes become the blush on a bird’s cheeks.
 
-[作品集](references/portfolio-2026.md)依原册顺序保留 52 页、50 张图版和英文说明。各页可跳回[项目记录](references/index.md)，也可以追踪[媒体和尺寸的差异](references/portfolio-notes.md)。[写作与版本](references/writing.md)从小说、文集与声音作品里找出同一动作的不同写法。
+The [2026 portfolio](references/portfolio-2026.md) follows the original sequence of 52 pages, with English descriptions and 50 image plates. Follow the links to the [project records](references/index.md), compare [materials and dimensions across versions](references/portfolio-notes.md) or trace [a gesture through fiction, a collection and a sound work](references/writing.md).
 
-## 开始使用
+## Install
 
-下载 [xindi-v1.2.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
+Download [xindi-v1.2.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.2.0/xindi-v1.2.0.zip), unzip it and put the entire `xindi` folder in `~/.codex/skills/`. If the destination directory does not yet exist, you can also install with Git.
 
 ```sh
 git clone --branch v1.2.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
 ```
 
-安装后在新的 Codex 会话中试写。
+Open a new Codex session and try a prompt.
 
-> $xindi 我想做一件新作品，关于公共洗衣房里烘干后没人来拿的衣服。用第一人称写一段中文，再说说怎样调查“早就干了”这句话。
+> $xindi Write a short first-person text in Chinese about clothes left in a launderette after the dryer stops. Then suggest a way to investigate the phrase “they’ve been dry for ages.”
 
-> $xindi 比较《剩余液体》中文第 12 页和合作游戏里的护叶动作。区分小说情节、游戏规则和新的创作提议，给出中英对照。
-
-## 阅读路径
-
-| 想做什么 | 从哪里开始 |
-|---|---|
-| 作品集与版本 | [逐页阅读](references/portfolio-2026.md) · [作品集对读](references/portfolio-notes.md) · [写作](references/writing.md) |
-| 第一人称写作与创作提案 | [谁替谁把这句话说完](references/worldview.md) · [声音与文体](references/voice.md) |
-| 查作品、版本和合作分工 | [29 个官网项目与个人资料](references/index.md) · [其他作品](references/supplement.md) · [游戏](references/game.md) · [作品卡片核查](references/audit.md) |
-| 查本人实际说过什么 | [问答与广播](references/interviews.md) · [署名文章](references/publications.md) · [来源辨析](references/public.md) |
-| 写历史与理论论文 | [研究方法](references/thesis.md) · [24 项参考资料](references/bibliography.md) |
-| 找到原作 | [原始资料入口](references/library.md) · [小说页码](references/liquid-pages.md) |
-
-## 离线检索
-
-在仓库根目录运行，依赖 Python 3 标准库。作品集和图版可离线阅读。P20 是作品集页码，项目 20 是 Planet AB。原网站和视听链接需要联网。
-
-```sh
-python3 scripts/find.py --doc portfolio-2026 --page 20
-python3 scripts/find.py --doc portfolio-2026 亲密
-python3 scripts/find.py --doc field-notes Puzzle
-python3 scripts/find.py --doc writing 亲密 缝纫
-python3 scripts/find.py "口水"
-python3 scripts/find.py --id 23
-python3 scripts/find.py --doc interviews 猪吞蛇
-python3 scripts/find.py --doc liquid-pages --page 12
-```
-
-原词无结果时会尝试 15 组中英检索词中的对应项，并标明编辑补词。可用 `--exact` 关闭。输出区分拟稿、书目、作品集编注和页码摘要。需要引语时回到署名原件。开发者可运行 `python3 -B -m unittest discover -s tests` 检查检索和本地记录。
-
-## 版本与来源
-
-[VERSION](VERSION) 记录技能版本，Git 标签对应每次发布。作品目录依据 2026 年 12 月 15 日读取的官网，含 19 个作品页、4 个合作页、4 个写作页、2 个展览页，以及单列的简介。项目页可包含多件作品。
-
-第一人称练习和研究提问均为拟稿。引用艺术家本人请回到署名原文或可核实的访谈。公开版收录作品集的 Markdown 转录与图版预览。其他原作以公开来源链接提供，未收录私人手稿、文集全文或原始 PDF。作品、译文与图像的权利归各自权利人。
-
-## English
-
-A Codex skill for first-person drafting, translation and research through the work of [xindi](https://xindizhou.com/). Begin with the source or the situation at hand. Ask what could change your reading. Choose a [working method](references/modes.md) or describe the task in your own words. Open `tools/cards.html` locally for nine editable prompts. Artist feedback and listening notes are stored only on request, outside the installation folder.
-
-Install the `xindi` folder from the [release](https://github.com/aaajiao/xindi/releases/tag/v1.2.0) under `~/.codex/skills/`. In a new session, try this prompt.
+> $xindi Compare page 12 of the Chinese edition of *Liquid Left* with the gesture of shielding a leaf in the game. Distinguish the story, the game mechanics and a new proposal. Present the comparison in English and Chinese.
 
 > $xindi create Write a short first-person proposal about someone holding a lift door open for footsteps that never arrive. Then suggest a way to study how long “a moment” lasts.
 
-Read the [2026 portfolio](references/portfolio-2026.md) in English, with 52 numbered pages and 50 offline plates. The [editorial notes](references/portfolio-notes.md) distinguish the portfolio from website and player records. Most notes are in Chinese. The [catalogue](references/index.md) includes English titles. The [page guide](references/liquid-pages.md) maps the Chinese and English editions of *Liquid Left*. Drafts and interpretive questions are editorial exercises. For quotations, consult the linked primary sources.
+## Reading guide
+
+Most research notes are in Chinese. The catalogue includes English titles, and the page guide pairs the Chinese and English editions of *Liquid Left*.
+
+| Task | Where to start |
+|---|---|
+| Compare versions | [Portfolio](references/portfolio-2026.md) · [Editorial notes](references/portfolio-notes.md) · [Writing](references/writing.md) |
+| Write in the first person or propose a work | [Who finishes whose sentence?](references/worldview.md) · [Voice and style](references/voice.md) |
+| Check a work or collaboration credit | [29 projects and artist profile](references/index.md) · [Other works](references/supplement.md) · [Game credits](references/game.md) · [Catalogue checks](references/audit.md) |
+| Verify what xindi said or wrote | [Interviews and broadcasts](references/interviews.md) · [Published writing](references/publications.md) · [Source notes](references/public.md) |
+| Write a historical or theoretical paper | [Research methods](references/thesis.md) · [24 references](references/bibliography.md) |
+| Locate an original | [Source library](references/library.md) · [Page guide to *Liquid Left*](references/liquid-pages.md) |
+
+## Search offline
+
+Run these commands from the project root using Python 3. The search uses only the standard library. The portfolio and image plates work offline. External sites and media players require an internet connection.
+
+Portfolio pages and catalogue entries have separate numbering. Portfolio page 20 is *Yin Yin*. Project 20 is *Planet AB*.
+
+```sh
+python3 scripts/find.py --doc portfolio-2026 --page 20
+python3 scripts/find.py --id 20
+python3 scripts/find.py --doc portfolio-2026 intimacy
+python3 scripts/find.py --doc field-notes Puzzle
+python3 scripts/find.py --id 23
+python3 scripts/find.py --doc liquid-pages --page 12
+```
+
+When a search finds no matches, the tool checks a list of 15 Chinese–English word pairs and labels any terms it adds. Use `--exact` to turn this off. Search results distinguish drafts, bibliography entries, portfolio notes and page summaries. Check the original before quoting.
+
+To test search and local note storage, run `python3 -B -m unittest discover -s tests`.
+
+## Versions and sources
+
+[VERSION](VERSION) records the skill version. Each release has a Git tag. The catalogue follows the artist’s website as accessed on 15 December 2026. It covers 19 work pages, four collaborations, four writing pages, two exhibitions and a separate artist profile. A single page may contain several works.
+
+First-person exercises and research questions are editorial drafts. For xindi’s own words, consult the linked original texts or documented interviews. The public edition includes a Markdown transcription of the portfolio and preview images. Other works are linked to public sources. Private manuscripts, the full collection and original PDFs are excluded. Rights to works, translations and images remain with their respective rights holders.

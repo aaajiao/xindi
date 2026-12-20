@@ -6,7 +6,9 @@ The numbered records follow [xindi’s website](https://xindizhou.com/) as read 
 
 The English headings follow the catalogue. Chinese names come from the project pages or the sources noted with each entry. **Editorial label** marks a Chinese description supplied for retrieval. Use the title in the version you cite. The summaries and keywords are editorial. Every *Writing prompt* is an exercise, including those in the first person. For xindi’s own words, go to the [source library](library.md), [interviews](interviews.md) or [published texts](publications.md).
 
-[Version comparisons](portfolio-notes.md) · [Credit checks](audit.md) · [Additional records](supplement.md) · [Research methods](thesis.md) · [English data](catalogue.en.json) · [Shared catalogue data](catalogue.json)
+[WeChat interviews and exhibition records](wechat.en.md) · [Version comparisons](portfolio-notes.md) · [Credit checks](audit.md) · [Additional records](supplement.md) · [Research methods](thesis.md) · [English data](catalogue.en.json) · [Shared catalogue data](catalogue.json)
+
+The tour also names 《睫毛上的晴天》, a ceramic and sound work at the entrance. It is [listed separately](wechat.en.md) to preserve website IDs.
 
 ## Exhibitions
 
@@ -18,9 +20,9 @@ In Project Lai’s exhibition text, the rooms of una become a tape with four the
 
 *Writing prompt*　When someone walks into the room, who rewinds the tape? If I go up a floor, which two tracks will bleed into each other?
 
-**Keywords**　cassette tape, Allergy, Mimi Sounds, Autumn on a Heart, Broken Language, Project Lai, Shanghai
+**Keywords**　cassette tape, Allergy, Mimi Sounds, Autumn on a Heart, Broken Language, Project Lai, Shanghai, blinking, doorbell, shoe covers
 
-[Artist’s page](https://xindizhou.com/xindi-Spring-a-choo) · [Dates and titles](audit.md)
+[Artist’s page](https://xindizhou.com/xindi-Spring-a-choo) · [Dates and titles](audit.md) · [Interview and caption evidence](wechat.en.md)
 
 ### [02 · xindi: Hermit Crab, Cracks, Home](projects/02.md)
 
@@ -56,9 +58,9 @@ Electronic music and speech share two records. The first credits yuhua for voice
 
 *Writing prompt*　How many times do I have to play myself the same words of comfort before I hear somebody else saying them to me?
 
-**Keywords**　vinyl, electronic music, spoken word, consolation, yuhua, Believe, Spring, leave the mother tree, On a Slow Boat to
+**Keywords**　vinyl, electronic music, spoken word, consolation, yuhua, Believe, Spring, leave the mother tree, On a Slow Boat to, name, heart, mishearing
 
-[Artist’s page](https://xindizhou.com/a-mimi-heart) · [P21](portfolio-2026.md#p21) · [Track credits](audit.md)
+[Artist’s page](https://xindizhou.com/a-mimi-heart) · [P21](portfolio-2026.md#p21) · [Track credits](audit.md) · [Interview and caption evidence](wechat.en.md)
 
 ### [05 · Autumn on a Wet Heart](projects/05.md)
 
@@ -68,9 +70,9 @@ Recordings of parrots carry the melody of the pop song Wet Heart. We see the fam
 
 *Writing prompt*　If I take the song out of the call, can I still tell who the bird is calling?
 
-**Keywords**　parrot calls, Yinyin, Wet Heart, family, song, sorrow, distance
+**Keywords**　parrot calls, Yinyin, Wet Heart, family, song, sorrow, distance, reading order, floor translation
 
-[Artist’s page](https://xindizhou.com/Autumn-on-a-Wet-Heart) · [P16](portfolio-2026.md#p16) · [Running times](portfolio-notes.md)
+[Artist’s page](https://xindizhou.com/Autumn-on-a-Wet-Heart) · [P16](portfolio-2026.md#p16) · [Running times](portfolio-notes.md) · [Interview and caption evidence](wechat.en.md)
 
 ### [06 · Yin Yin](projects/06.md)
 
@@ -104,7 +106,7 @@ Long strips, grains and curved lines lie in rows on pale outlines. The photograp
 
 *Writing prompt*　If someone has chewed a word to bits, do I read it by the spacing of the teeth, by colour, or by the crumbs next to it?
 
-**Keywords**　chewing, ceramics, firing, fragments, resin, lines, teeth
+**Keywords**　chewing, ceramics, firing, fragments, resin, lines, teeth, tooth marks, clay, firing
 
 [Artist’s page](https://xindizhou.com/Liquid-left-Everywhere-It-Chewed) · [P04](portfolio-2026.md#p04) · [Chinese title in Chen Yuan’s review](https://www.artforum.com.cn/picks/16234)
 
@@ -116,33 +118,33 @@ xindi fits new words to familiar melodies and sings at intervals. Visitors can e
 
 *Writing prompt*　When it’s my turn to sing, can I just pick the song and wait for somebody else to come in on the chorus?
 
-**Keywords**　karaoke, political depression, grief, mourning, singing, poetry, censorship, invitation, Still Soaking
+**Keywords**　karaoke, political depression, grief, mourning, singing, poetry, censorship, invitation, Still Soaking, Chinese song, English poem
 
 [Artist’s page](https://xindizhou.com/Fill-my-heart-with-song-not-blue-and-let-me-sing-forevermore) · [P23](portfolio-2026.md#p23) · [Chinese title in Chen Yuan’s review](https://www.artforum.com.cn/picks/16234) · [Exhibition text](field-notes.md#still-soaking)
 
 ### [10 · Her tropical diary, leaves leaves](projects/10.md)
 
-**Editorial label** 热带日记与悬浮的叶子 · 2024–2025 · Embroidery, sculpture and sound installation
+她的热带日记，留下了叶子 · 2024–2025 · Embroidery, sculpture and sound installation
 
 “Beautiful” and “free” recur in the diary xindi’s mother kept in Thailand. Embroidered leaves carry words from their conversations. A 05:21 loop in flowerpots combines language practice and field recordings. The portfolio also lists ceramics for this component.
 
 *Writing prompt*　She’s learning to speak in another city. What stitch would I use to translate her freedom? Who decides where the needle stops?
 
-**Keywords**　Thailand, mother, Facebook diary, leaves, flowerpots, Thai, language learning, Spring, leave the mother tree, The tree I swallowed and grew
+**Keywords**　Thailand, mother, Facebook diary, leaves, flowerpots, Thai, language learning, Spring, leave the mother tree, The tree I swallowed and grew, translation, wordplay, leaving, remaining
 
-[Artist’s page](https://xindizhou.com/Her-tropical-diary-leaves-leaves) · [P26](portfolio-2026.md#p26) · [Component list](portfolio-notes.md)
+[Artist’s page](https://xindizhou.com/Her-tropical-diary-leaves-leaves) · [P26](portfolio-2026.md#p26) · [Component list](portfolio-notes.md) · [Interview and caption evidence](wechat.en.md)
 
 ### [11 · On a Slow Boat to...](projects/11.md)
 
 去往……的船 · 2025 · Sound poem · 07:04
 
-Nine friends complete an unfinished sentence in writing and in their own voices. xindi turns the recordings into melodies. The portfolio says “the departures” and the website says “our departure”. The order of revision is unknown.
+xindi invites friends to complete a sentence. Audio is optional. The project credits nine people. xindi arranges the material. The portfolio says “the departures” and the website says “our departure”. The order of revision is unknown.
 
 *Writing prompt*　Who can finish my sentence if I leave the destination blank? When I cut someone’s pause short, have I answered for them?
 
-**Keywords**　nine friends, migration, departure, melody, voice, unfinished sentence, leave, China
+**Keywords**　nine friends, migration, departure, melody, voice, unfinished sentence, leave, China, optional audio, Tokyo subway, suitcase, 乘慢船前往
 
-[Artist’s page](https://xindizhou.com/On-a-Slow-Boat-to) · [P32](portfolio-2026.md#p32) · [Chinese track title on the second record](projects/04.md) · [Track listing](https://xindizhou.com/a-mimi-heart)
+[Artist’s page](https://xindizhou.com/On-a-Slow-Boat-to) · [P32](portfolio-2026.md#p32) · [Chinese track title on the second record](projects/04.md) · [Track listing](https://xindizhou.com/a-mimi-heart) · [Interview and caption evidence](wechat.en.md)
 
 ### [12 · The Writer's Dream, in Chewing](projects/12.md)
 
@@ -268,15 +270,15 @@ The two images show a pink and violet texture and a space with fabric and a proj
 
 ### [22 · no Call, no Vitamin D!](projects/22.md)
 
-**Editorial label** 电话与维生素 D 的即兴声音表演 · 2025 · Sound improvisation · 15:20
+没有打电话，没有维生素D！ · 2025 · Sound improvisation · 15:20
 
 xindi supplies the spoken words for a jam with Yang Cheng and Liu Haonan, imagining Brazil as a lover. The website lists Liu Haonan among the participants and uses Hainan in the music credit. The portfolio lists Liu Haonan.
 
 *Writing prompt*　How do I complain about a phone that won’t ring and a sun that won’t come out on the same beat?
 
-**Keywords**　winter, Berlin, Brazil, summer, lover, telephone, spoken word, Yang Cheng, Liu Haonan, Hainan
+**Keywords**　winter, Berlin, Brazil, summer, lover, telephone, spoken word, Yang Cheng, Liu Haonan, Hainan, washroom, privacy, listening
 
-[Artist’s page](https://xindizhou.com/no-Call-no-Vitamin-D) · [P22](portfolio-2026.md#p22) · [Name variants](audit.md)
+[Artist’s page](https://xindizhou.com/no-Call-no-Vitamin-D) · [P22](portfolio-2026.md#p22) · [Name variants](audit.md) · [Interview and caption evidence](wechat.en.md)
 
 ### [23 · Liquid Left (Game)](projects/23.md)
 
@@ -286,9 +288,9 @@ xindi wrote the original story and the game script. aaajiao produced the visuals
 
 *Writing prompt*　If I refuse to save the leaf, will the game let me go on? Once I’ve tried it, what can I say about the difference between my refusal and dry’s?
 
-**Keywords**　aaajiao, game, didi, story, script, visual production, trailer, connection, leaf, hypertext
+**Keywords**　aaajiao, game, didi, story, script, visual production, trailer, connection, leaf, hypertext, click-through, hypertext, AI, adaptation
 
-[Artist’s page](https://xindizhou.com/Liquid-Left-Game) · [Chinese title and game credits](game.md) · [Story](projects/28.md)
+[Artist’s page](https://xindizhou.com/Liquid-Left-Game) · [Chinese title and game credits](game.md) · [Story](projects/28.md) · [Interview and caption evidence](wechat.en.md)
 
 ### [24 · White Gold, Rubber Fever](projects/24.md)
 
@@ -324,9 +326,9 @@ A photograph of the contents page shows eighteen entries in three sections, incl
 
 *Writing prompt*　Which side do I open the book from? When I reach the other side of a language, do I read the saliva aloud or swallow it?
 
-**Keywords**　saliva, writing, fiction, poetry, book, Chosen Mother Tongue, I Speak in Broken Lines, Green Tongue, Liquid Left, parrot, table of contents
+**Keywords**　saliva, writing, fiction, poetry, book, Chosen Mother Tongue, I Speak in Broken Lines, Green Tongue, Liquid Left, parrot, table of contents, spoken writing, improvisation, editing
 
-[Artist’s page](https://xindizhou.com/The-Way-We-Talk-The-Way-We-Melt-1) · [Book photographs and Chinese title](public.md) · [Contents](publications.md)
+[Artist’s page](https://xindizhou.com/The-Way-We-Talk-The-Way-We-Melt-1) · [Book photographs and Chinese title](public.md) · [Contents](publications.md) · [Interview and caption evidence](wechat.en.md)
 
 ### [27 · Green Tongue](projects/27.md)
 

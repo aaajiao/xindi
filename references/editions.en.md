@@ -30,3 +30,5 @@ In the second sentence of the [2018 installation text](https://xindizhou.com/Liq
 - The [notes for *White Gold, Rubber Fever*](https://files.cargocollective.com/712547/artist-notes-White-gold-rubber-fever.docx) have separate bylines. Only the middle section is signed xindi. Trace how objects, tools and workers enter the image of the stomach there. For performance credits see [24](projects/24.md).
 
 When preparing a publication, label new translations, adaptations for speech and proposed answers separately. Never borrow an existing translator’s byline for a new rendering.
+
+[WeChat source notes](wechat.en.md)　For the diary title see WX-01 pp. 2–3 and WX-03 p. 10. WX-03 p. 5 identifies the linguistic setting of an English poem. English paraphrases of the interviews are editorial.

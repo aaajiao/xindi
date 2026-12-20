@@ -54,6 +54,16 @@ class SearchTests(unittest.TestCase):
         self.assertIn("12:44", find("--doc", "listening", "12:44"))
         self.assertIn("反向阅读", find("--doc", "modes", "制造"))
 
+    def test_captured_sources_and_catalogue_names(self):
+        zh = find("--doc", "wechat", "睫毛上的晴天")
+        self.assertIn("第 3 页", zh)
+        self.assertIn("blink", find("--lang", "en", "--doc", "wechat", "blink").lower())
+        self.assertIn("10.md", find("她的热带日记，留下了叶子", "--limit", "1"))
+        self.assertIn("22.md", find("没有打电话，没有维生素D", "--limit", "1"))
+        for key in ["10", "22"]:
+            self.assertIn("Chinese title", find("--lang", "en", "--id", key))
+        self.assertIn("optional", find("--lang", "en", "--id", "11"))
+
     def test_invalid_queries(self):
         for args in [("--id", "31"), ("--page", "1"), ("--limit", "0"),
                      ("--doc", "liquid-pages", "--page", "24"),
@@ -156,6 +166,18 @@ class LocalLayoutTests(unittest.TestCase):
         self.assertIn("这段文字", result)
         self.assertIn("仅供本地研究 · 引文", find(*args, script=self.cli))
         find("--lang", "en", "--doc", "../test.en", script=self.cli, status=2)
+
+    def test_printed_speaker_is_carried_across_pages(self):
+        manifest = {"trial": {"label": "对话", "rank": 6, "turn_labels": ["讲者", "听众"]}}
+        (self.ref / "local-sources.json").write_text(json.dumps(manifest), encoding="utf-8")
+        data = "# Conversation\n\n## p. 1\n\n讲者：这是\n\n## p. 2\n\n第一声。\n\n听众：第二声。"
+        (self.ref / "texts/trial.md").write_text(data, encoding="utf-8")
+        result = find("--doc", "trial", "声", script=self.cli)
+        self.assertIn("最近的发言标记 讲者", result)
+        self.assertIn("最近的发言标记 听众", result)
+        self.assertEqual(result.count("p. 2"), 2)
+        result = find("--lang", "en", "--doc", "trial", "第二声", script=self.cli)
+        self.assertIn("Latest speaker label 听众", result)
 
     def test_coexisting_notes_texts_and_private_exclusions(self):
         for path in ["private/corrections.md", "references/corrections.md",

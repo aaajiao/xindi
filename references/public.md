@@ -1,5 +1,7 @@
 # 在哪里能听见 xindi 本人
 
+[四篇微信资料](wechat.md) · [English](wechat.en.md)。新增 ASE 问答、从艺对话、陈元展评微信版与 Project Lai 现场稿。查《春天过敏》时先分清谁在说话。
+
 按说话位置选材料。以下按 2026 年 12 月 15 日能公开定位的版本整理，链接及形式会变化。正文用小写 xindi。Xindi Zhou、周心迪、lowercasedxindi、natureborndi 用于检索，同名需结合官网、学校、作品与合作者再确认。
 
 ## 我可以把这段话算给谁

@@ -42,3 +42,5 @@ python3 scripts/notes.py template listening --lang en
 python3 scripts/notes.py add listening --lang en --key track-01 < /path/to/listened-segment.json
 python3 scripts/notes.py show listening --lang en --key track-01
 ```
+
+[WeChat source notes](wechat.en.md)　Use WX-03 pp. 3 and 18–21 to distinguish capturing a sound, amplifying it and hearing it in an occupied room. A published conversation supplies no recording timecodes.

@@ -36,3 +36,5 @@ python3 scripts/notes.py template listening
 python3 scripts/notes.py add listening --key track-01 < /path/to/listened-segment.json
 python3 scripts/notes.py show listening --key track-01
 ```
+
+[微信材料对读](wechat.md)　从艺第 3、18–21 页可用来比较一段声音被录到、被放大和在展厅里被听见的不同条件。采访只有文字，不能补录音时码。

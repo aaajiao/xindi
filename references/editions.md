@@ -30,3 +30,5 @@
 - [White Gold, Rubber Fever](https://files.cargocollective.com/712547/artist-notes-White-gold-rubber-fever.docx)的笔记按署名分段。仅中段署 xindi。以这段研究英文写作时可观察物品、工具和劳动者怎样依次进入胃的意象。引用演出分工另查[项目 24](projects/24.md)。
 
 若需要发表，给新译注明“本次译文”，给口述改编注明“朗读改编”，给拟答注明“拟稿”。一小段新译也不借用已有译者的姓名。
+
+[微信材料对读](wechat.md)　ASE 第 2–3 页和从艺第 10 页可核日记的中文题名。从艺第 5 页给出一首英文诗的语言语境。两篇中文版谈话都没有随附英文访谈原文。

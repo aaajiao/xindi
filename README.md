@@ -2,7 +2,7 @@
 
 **English** · [中文](README.zh-CN.md)
 
-**[v1.3.0](https://github.com/aaajiao/xindi/releases/tag/v1.3.0)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.3.0/xindi-v1.3.0.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.en.md) · [Interviews](references/interviews.md) · [Artist’s website](https://xindizhou.com/)
+**[v1.3.1](https://github.com/aaajiao/xindi/releases/tag/v1.3.1)** · [Download ZIP](https://github.com/aaajiao/xindi/releases/download/v1.3.1/xindi-v1.3.1.zip) · [2026 portfolio](references/portfolio-2026.md) · [Catalogue](references/index.en.md) · [Interviews](references/interviews.md) · [Artist’s website](https://xindizhou.com/)
 
 A Codex skill for writing, translation and research through the work of artist and writer [xindi](https://xindizhou.com/).
 
@@ -46,10 +46,10 @@ The [2026 portfolio](references/portfolio-2026.md) follows the original sequence
 
 ## Install
 
-Download [xindi-v1.3.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.0/xindi-v1.3.0.zip), unzip it and put the entire `xindi` folder in `~/.codex/skills/`. If the destination directory does not yet exist, you can also install with Git.
+Download [xindi-v1.3.1.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.1/xindi-v1.3.1.zip), unzip it and put the entire `xindi` folder in `~/.codex/skills/`. If the destination directory does not yet exist, you can also install with Git.
 
 ```sh
-git clone --branch v1.3.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
+git clone --branch v1.3.1 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
 ```
 
 Open a new Codex session and try a prompt.
@@ -62,7 +62,9 @@ Open a new Codex session and try a prompt.
 
 ## Reading guide
 
-The two editions share 29 projects and one artist profile. Each catalogue entry has descriptions, keywords and a writing prompt in both languages. Ten Chinese descriptions are marked as editorial search labels. The original pages, quotations and credits keep their source languages. Some background notes and the detailed project pages are in Chinese.
+[Two conversations and two exhibition records](references/wechat.en.md) follow a spoken tour, a question about translation, the credits of a sound work and different accounts of the same exhibition. These notes paraphrase the published texts. The public package excludes the captures and transcripts.
+
+The two editions share 29 projects and one artist profile. Each catalogue entry has descriptions, keywords and a writing prompt in both languages. Eight Chinese descriptions are marked as editorial search labels. The original pages, quotations and credits keep their source languages. Some background notes and the detailed project pages are in Chinese.
 
 | Task | Where to start |
 |---|---|
@@ -82,6 +84,7 @@ Portfolio pages and catalogue entries have separate numbering. Portfolio page 20
 ```sh
 python3 scripts/find.py --lang en --doc portfolio-2026 --page 20
 python3 scripts/find.py --lang en --id 20
+python3 scripts/find.py --lang en --doc wechat blink
 python3 scripts/find.py --lang en --doc portfolio-2026 intimacy
 python3 scripts/find.py --lang en --doc editions "ghost cascade"
 python3 scripts/find.py --lang en --doc modes.zh counter-read

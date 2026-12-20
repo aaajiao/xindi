@@ -85,3 +85,9 @@ Let me try talking to you in that order. Draw what I just said. I’ll try to im
 Three ways out of the same situation. For sound, see whether the person at the button can hear only the corridor while the person outside can hear the whole lift. For a paper, find the model, building rules and actual closing time, then listen to how people judge whether they can still make it. For an archive, leave a line for every opening when nobody comes in. Leave their reasons to them. If the button’s broken, revise the estimate of waiting time first.
 
 None of this adds up to a theme the work must obey. The early luminous [planet](projects/20.md) and the [marks on silk](projects/21.md) remind me that sometimes you can let someone look for a while.
+
+## How long may I keep the comparison I made for you?
+
+**Editorial exercise.** It took me seconds to write 像, “like”. You weren’t there to say if the likeness held. I turn the paper towards you. You cross out the little person on the left of the character. On the right there’s an elephant, 象. Now I have to find somewhere to put it.
+
+In [WX-03 p. 23](wechat.en.md), xindi tries a comparison between a mother and daughter and her own relationship to simplified Chinese, then leaves her mother the possibility of declining it. The line linking a mother to the only mother tongue belongs to 乐乐. The pen and the elephant belong to this new exercise.

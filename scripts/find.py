@@ -35,6 +35,7 @@ NOTES = {
     "thesis": ("论文研究方法", "Research methods"),
     "voice": ("编辑读法与新拟练习", "Editorial readings and writing exercises"),
     "worldview": ("第一人称拟稿，非本人引语", "First-person draft · do not quote as xindi"),
+    "wechat": ("微信刊文对读，核对说话人和页码", "WeChat sources · editorial readings, verify speaker and page"),
     "writing": ("编辑读法与新拟练习", "Editorial readings and writing exercises"),
     "book-reading": ("本地文集笔记", "Local collection notes"),
     "cuddle-notes": ("本地版本笔记", "Local edition notes"),
@@ -256,19 +257,31 @@ def text_hits(path, groups, ui):
     """Retain page context across paragraphs, line breaks and section numbers."""
     heading = ""
     found = set()
+    turns = TEXTS[path.stem].get("turn_labels", [])
+    speaker = ""
     for block in re.split(r"\n{2,}", read(path)):
         block = block.strip()
         if block.startswith("#") and not (heading.startswith("p. ") and block.startswith("###")):
             heading = block.splitlines()[0].lstrip("# ")
-        if heading in found:
+        # Keep a visible byline even when a long paragraph is excerpted mid-sentence.
+        # Across page breaks the latest printed label is context, never a new attribution.
+        if turns:
+            for name in turns:
+                if block.startswith((name + "：", name + ":")):
+                    speaker = name
+                    break
+        result_key = (heading, speaker)
+        if result_key in found:
             continue
         block = re.sub(r"(?m)^~~~(?:text)?$", "", block)
         line = " ".join(plain_text(block).split())
         terms = match_terms(groups, norm(line))
         if terms:
-            found.add(heading)
+            found.add(result_key)
             score = TEXTS[path.stem]["rank"]
             label = f"{path.relative_to(ROOT)} · {heading} · {ui.source(path)}"
+            if speaker:
+                label += ui(" · 最近的发言标记 ", " · Latest speaker label ") + speaker
             yield score, f"{label}\n  {excerpt(line, terms[0])}"
 
 

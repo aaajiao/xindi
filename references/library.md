@@ -1,5 +1,7 @@
 # 原始资料入口
 
+[四篇微信资料](wechat.md) · [English](wechat.en.md)。用 `--doc wechat` 查中文，`--lang en --doc wechat` 查英文。原链接标明来源，截图与转写不在公开包内。
+
 [2026 作品集 · P01–52](portfolio-2026.md)　·　[版本核对](portfolio-notes.md)　·　[写作的入口](writing.md)
 
 查询[补充来源](field-notes.md)、[声音版本](listening.md)和[写作实验](practice.md)，分别用 `--doc field-notes`、`--doc listening` 和 `--doc practice`。输入 `--help` 查看本包可用文档。加 `--lang en` 查英文版，双语资料可用 `--doc modes.zh` 或 `--doc modes.en` 选定版本。原作语言不变。关键词先按原词归一检索。无结果时用 24 组编辑整理的中英词与目录题名辅助查找，屏幕会列出扩展词。`--exact` 关闭扩展，仍归一大小写和标点。私人修改记录独立保存在安装目录外，不进入搜索。

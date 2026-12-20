@@ -33,3 +33,7 @@
 English　I’ve been practising the last word of the announcement. The dryer gets as far as “one”. I put my mouth to the little square of light. Minute. My lips come away with a square on them.
 
 第一则把时间分出去，第二则给显示屏补上一个说话的身体。它们不互相校正文句。若用户要对照翻译，应另起一份以指定文本为准的译稿。
+
+## 一句话在两种语言里可以有不同的起点
+
+[从艺第 5、11 页，ASE 第 2–3 页](wechat.md)。先分清歌、诗、字幕各自使用的语言。做新的双语作品时，可以从另一个方向起稿。先决定让谁排词序，再决定字幕应当铺在地上还是进画面。题名里，*leaves* 能指叶子和离开，中文“留下”把痕迹交回到眼前的刺绣。尝试新译时可给一个读得出双关的版本和一个能指回材料的版本。引用原题时保留艺术家已做的选择。

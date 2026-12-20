@@ -49,3 +49,7 @@ New editorial exercises, available for comparison only.
 ## Where to end
 
 Try reading without the last explanation. If another person could come in just there, you may have found the ending. If the text still owes someone a credit or a reader an argument, put it back.
+
+## Is anyone still there?
+
+[WX-03 pp. 3, 9 and 13–14](wechat.en.md). In the middle of describing a very quiet work, xindi checks whether anyone is listening on the call. What could a muted listener do to bring her back? Later she repeats 比如说 three times. Read the words on either side of each occurrence. If removing one makes a tentative thought sound settled in advance, keep it. Avoid adding a tic to fresh writing.

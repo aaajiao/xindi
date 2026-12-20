@@ -33,3 +33,7 @@ Keep facts in common. Give the pieces different formal conditions. One might tur
 English　I’ve been practising the last word of the announcement. The dryer gets as far as “one”. I put my mouth to the little square of light. Minute. My lips come away with a square on them.
 
 One speaker gives time away. The other lends the display a speaking body. Neither is a correction of the other. A request for a parallel translation calls for a separate rendering of the chosen source.
+
+## A sentence can begin in a different language from its tune
+
+[WX-03 pp. 5 and 11, WX-01 pp. 2–3](wechat.en.md). Identify the language of the song, poem and subtitles separately. For new work, decide who gets to order the words before deciding whether the subtitles belong on the floor or in the image. In *leaves leaves*, a departure and a plant share a word. The Chinese 留下 makes room for the trace of the diary on the embroidery. Try one rendering that preserves the pun and another that points back to the material. Keep the artist’s actual title when citing the work.

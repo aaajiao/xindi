@@ -21,3 +21,7 @@
 - [《爬过的每一个地方都留下了液体》 / Liquid Left Everywhere It Crawled](https://xindizhou.com/Liquid-Left-Everywhere-It-Crawled)为 2018 年多媒体装置，作品自述另述一位在触手缠绕中寻找安全空间的女性。
 - [Liquid left everywhere it chewed](https://xindizhou.com/Liquid-left-Everywhere-It-Chewed)为 2024–2026 年间的陶瓷、3D 打印树脂作品，共 11 件。尚无依据将它或 2018 年装置列为游戏版本。
 - [xindi 的作品目录](https://xindizhou.com/)中，Liquid Left (Game) 位于 Collaboration，标签为 Game 与 Fiction。核对时仅此一项带 Game 标签。[aaajiao 在 itch.io 上的另一款游戏 Deep Simulator](https://aaajiao.itch.io/deep-simulator)列出的合作者中未见 xindi，现有资料只支持确认一款双方合作的游戏。
+
+## 一次未完成的点击与后来的游戏
+
+[从艺第 8 页、ASE 第 3–4 页、Project Lai 第 5 页](wechat.md)提供三种证据。先按 xindi 自述区分 2021 年点击句子出现下一句的设想和与 aaajiao 合作的游戏。她谈自己就脚本与 AI 交流，喜欢视觉化时偏离小说原先想象的部分。将这份口述与 2021 年在制项目并读，仍不足以恢复技术版本沿革。上海展场图注明确原小说、游戏脚本属 xindi，视觉制作属 aaajiao。采访没有给出模型、开发日志或逐个画面的制作分工。

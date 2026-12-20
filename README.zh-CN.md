@@ -2,7 +2,7 @@
 
 [English](README.md) · **中文**
 
-**[v1.3.0](https://github.com/aaajiao/xindi/releases/tag/v1.3.0)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.3.0/xindi-v1.3.0.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[艺术家网站](https://xindizhou.com/)
+**[v1.3.1](https://github.com/aaajiao/xindi/releases/tag/v1.3.1)**　·　[下载技能包](https://github.com/aaajiao/xindi/releases/download/v1.3.1/xindi-v1.3.1.zip)　·　[2026 作品集](references/portfolio-2026.md)　·　[作品目录](references/index.md)　·　[公开访谈](references/interviews.md)　·　[艺术家网站](https://xindizhou.com/)
 
 这是一个从艺术家与写作者 [xindi](https://xindizhou.com/) 的作品出发，协助创作、翻译与研究的 Codex Skill。
 
@@ -46,10 +46,10 @@
 
 ## 开始使用
 
-下载 [xindi-v1.3.0.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.0/xindi-v1.3.0.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
+下载 [xindi-v1.3.1.zip](https://github.com/aaajiao/xindi/releases/download/v1.3.1/xindi-v1.3.1.zip)，解压后将整个 `xindi` 文件夹放入 `~/.codex/skills/`。也可以在目标目录不存在时用 Git 安装。
 
 ```sh
-git clone --branch v1.3.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
+git clone --branch v1.3.1 --depth 1 https://github.com/aaajiao/xindi.git ~/.codex/skills/xindi
 ```
 
 安装后在新的 Codex 会话中试写。
@@ -62,7 +62,9 @@ git clone --branch v1.3.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.code
 
 ## 阅读路径
 
-中英文目录共用 29 个项目和一份艺术家简介。每项都有中英文介绍、检索词和创作提问。其中 10 个中文检索名标明为编辑描述。保留原始资料的语言、署名与引文。详尽的作品页及部分背景笔记仍以中文为主。
+[两次对谈与两份展览记录](references/wechat.md)补入 ASE 的五组问答、从艺的多人导览、陈元展评和 Project Lai 现场稿。可从口语改稿、双语题名、声音编排与发言人核对进入。公开包仅提供研究笔记与原链接。
+
+中英文目录共用 29 个项目和一份艺术家简介。每项都有中英文介绍、检索词和创作提问。其中 8 个中文检索名标明为编辑描述。保留原始资料的语言、署名与引文。详尽的作品页及部分背景笔记仍以中文为主。
 
 | 想做什么 | 从哪里开始 |
 |---|---|
@@ -80,6 +82,7 @@ git clone --branch v1.3.0 --depth 1 https://github.com/aaajiao/xindi.git ~/.code
 ```sh
 python3 scripts/find.py --doc portfolio-2026 --page 20
 python3 scripts/find.py --doc portfolio-2026 亲密
+python3 scripts/find.py --doc wechat 睫毛
 python3 scripts/find.py --doc field-notes Puzzle
 python3 scripts/find.py --lang en --doc editions "ghost cascade"
 python3 scripts/find.py --doc modes.en counter-read

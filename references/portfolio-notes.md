@@ -42,3 +42,7 @@
 - [P26–31](portfolio-2026.md#p26)　[官网](https://xindizhou.com/Her-tropical-diary-leaves-leaves)致谢 Eddie Choo Wen Yi 与 Ksenia Lapina。
 - [P33–37](portfolio-2026.md#p33)　[官网](https://xindizhou.com/The-Writer-s-Dream-in-Chewing)图注中有 Jeremy Knowles 与 Ksenia Lapina。
 - [P38](portfolio-2026.md#p38)　[官网](https://xindizhou.com/We-Still-Need-to-Talk)把 7 月 2 日场次的摄影署给 Vedika Singhania，7 月 22 日的场次署给 Ksenia Lapina。
+
+## 与上海现场稿交叉核对
+
+[Project Lai 第 2、4 页](wechat.md)分别将《春天过敏》列为 07:57、《潮湿的，心上秋》列为 06:19，和上表两项播放器时长一致。第 9、10 页日记组作分件标 71 × 367 cm 和 55 × 33 × 50 cm。第 5 页是游戏署名，第 8 页咀嚼系列列 11 件。各页仍按来源引用。

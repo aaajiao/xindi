@@ -21,7 +21,7 @@
 |---|---|
 | 01、02 | [Project Lai 展览页](https://xindizhou.com/xindi-Spring-a-choo)限定为首次在上海举办个展，列 3 月 15 日至 4 月 20 日。[陈元展评](https://www.artforum.com.cn/picks/16234)列至 4 月 30 日，未据此推定延期。CV 第 2 页及 [02](https://xindizhou.com/xindi-Hermit-Crab-Cracks-Home)另有 2021 年重庆个展。02 的八部分可核，中文有“蚂蝗”，英文写 locust，且中文引 Gaard 的句子不见于英版。 |
 | 03、13 | [HKW 英文节目页](https://www.hkw.de/en/programme/l-is-for-the-way-you-look-at-me-ii/we-still-need-to-talk-my-caterpillover)确认 2026 年 7 月 16 日 19:00–19:30，移居艺术家与玩具毛虫是虚构对话的两方。节目页所配图明确标为 06 *Yin Yin* 的局部。03 与 13 题首相近，不足以推定同一场或同一录音。 |
-| 04、11 | 两页的九人名单和顺序相同，依次为 Laura Xingyue Zhou、Yaoer Zeng、Liming、Haonan Liu、Langjie Jian、Xiao Zhang、Xiaoji Song、Jiahao Chen、Hexiao。他们提供文字与声音，xindi 重编。yuhua 的声音贡献列于 04 第一张。研究《超相信》时另查[曲目说明](https://soundcloud.com/lowercasedxindi/believe)对食指诗作的署名，避免把引用的诗归给 xindi。 |
+| 04、11 | 两页的九人名单和顺序相同，依次为 Laura Xingyue Zhou、Yaoer Zeng、Liming、Haonan Liu、Langjie Jian、Xiao Zhang、Xiaoji Song、Jiahao Chen、Hexiao。名单合列文字与声音贡献。[ASE](wechat.md)确认音频可选，xindi 重编。yuhua 的声音贡献列于 04 第一张。研究《超相信》时另查[曲目说明](https://soundcloud.com/lowercasedxindi/believe)对食指诗作的署名，避免把引用的诗归给 xindi。 |
 | 05、06 | 05 从已故鹦鹉 Yinyin 的想象视角组织叙事，录音来源只概称鹦鹉鸣声。不能据此把每个音都认作这一只鸟的叫声。06 标题写 Yin Yin，中文为音音。 |
 | 09、10、14 | 09 作品页点名 xindi 间歇演唱，观众可选歌、参与。01 所述上海双通道为 07:31 与 1 小时循环。10 花盆里是母亲练习泰语和英语的录音与旅途采音，装置列 05:21。14 母亲赴泰国，xindi 在柏林学德语。两地的母女关系据作品说明，不应补写会话或各自的语言水平。 |
 | 18、21 | [原·美术馆问答第 04 位](https://www.trueart.com/news/449862.html)确认 2020 年《猪吞蛇》为延平滑梯，2021 年《猪头蛇》借重庆馆内旋转楼梯，两项虽同用英文履历题名，中文应分列。[2017 年展览页](https://www.artrabbit.com/events/mirror-and-corpse)列 Xindi Zhou、Zishi Han 等，*Blunt Restriction Site* 不能归为 xindi 的录像。21 页自列 06:49，编号 (2) 要保留。 |
@@ -36,3 +36,7 @@
 逐条对照[卡片](index.md)、官网原始文字与[作品索引](catalogue.json)中的编号。核查题名、页面日期、正文、可见文字、图数和关联项。30 条记录编号对应，无越界或指向自己的关联。研究阶段对 290 个登记图像文件逐一校验 SHA-256，全部匹配，289 个不同哈希。26-04 在复核后换入同一张照片的官网高清版，并重新生成校验值。01-10 与 05-01 内容相同，22、23 仅有目录缩略图。视觉抽查涵盖 06–08、16、18、20、21、26 的作品图、目录和特写，未逐帧看 GIF 或视频。
 
 另读 [采访与声音](interviews.md)、[游戏资料](game.md)、[出版资料](publications.md)、[小说页索引](liquid-pages.md)、[版本核查](liquid-sources.md)、小说中文检索本、履历、三人分署名笔记及《绿舌头》首尾。用 Poppler 核实页数并抽查《剩余液体》中文第 6、12、16、20、22 页，英文第 2、21、24 页和《像花卷一样拥抱》英文原页。小说中第 20 页有关湿的答复属于妈妈物，英译第 21 页用 the wet，游戏英文另用 the wetness。官网的游戏章节说明只作说明文字使用。初次核查只取得 26 书影。后续已核 136 页内文和[作品集](portfolio-notes.md)。仍未逐段核听所有声音或核查所有外链。
+
+## 补核四份微信刊文
+
+[四篇微信资料](wechat.md) · [English](wechat.en.md)。上海个展的两个结束日期按材料并列。慢船的九人署名与乐乐的十一人口述分开。母语段落要回看谁在说话。ARTFORUM 微信页和同作者网页不重复计证。

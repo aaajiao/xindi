@@ -1,10 +1,16 @@
 # xindi 的采访、对谈与声音资料
 
-核对至 2026 年 12 月 15 日。中文、英文及德文公开来源中，能逐句核对的本人访谈见第 1 节。活动预告只能证明项目安排。音频核对到公开曲目页、作者、日期、时长和随附说明，未逐段听写。不要把策展文、节目文案或作品中的第一人称角色当作艺术家的访谈答复。
+原有材料核对至 2026 年 12 月 15 日。第 1 节现增补两份 2026 年中文刊发的问答与对谈。活动预告只能证明项目安排。音频核对到公开曲目页、作者、日期、时长和随附说明，未逐段听写。不要把策展文、节目文案或作品中的第一人称角色当作艺术家的访谈答复。
 
 **识别署名。** [艺术家主页](https://xindizhou.com/What-is-xindi)采用小写 **xindi**。上海西岸美术馆[线上工坊介绍](https://m.thepaper.cn/newsDetail_forward_7424242)列出“xindi（周心迪）”及英国皇家艺术学院当代艺术实践专业，与[艺术家 CV 第 2–3 页](https://files.cargocollective.com/712547/xindi---cv-2026.pdf)相符。下列 Refuge Worldwide 节目以 Xindi Zhou 列名。中文姓名、全名可用于查找资料，正文沿用艺术家署名。排除 Xindi Sun、Xindi Yan、李昕頔、童心笛等同名搜索结果。
 
 ## 1. 公开问答 · 有完整文字答复的采访
+
+[四篇微信资料](wechat.md) · [English](wechat.en.md)
+
+**2026 年 9 月 15 日，ASE Art Library。** 陈雯熠与 xindi 的五组问答。查《乘慢船前往……》的可选音频与离开代价用第 1–2 页，双关标题用第 2–3 页，牙印、小说及游戏用第 3–4 页，失语与负形用第 4 页。第 5 页的简介另归机构。
+
+**2026 年 4 月 23 日，郭爱《116_xindi_叽叽喳喳》，从艺。** 四人谈话，封面另标 4 月 2 日。第 5 页中文歌与英文诗，第 7 页换字取名，第 8 页 AI 与游戏，第 9、13–14 页口语写作与编辑，第 20–21 页现场声场，第 23 页母语比喻。查原话先看说话人，跨页向前读。小写 ai 是郭爱。
 
 **2021 年，中文，原·美术馆《[O’Kids 艺术家采访丨当他们谈起作品的背后](https://www.trueart.com/news/449862.html)》，定位到“/04 xindi”。** 本人署名的三次答复均可读。页面时间栏未正常显示，不以图片上传时间补发稿日期。
 
@@ -29,7 +35,7 @@
 另见[个人音轨与整期节目的计时](listening.md)、[两项声音设计与影片署名](field-notes.md#sound-design)及[选歌邀请的第一人称作品文字](field-notes.md#still-soaking)。节目、合作者与叙述者各自署名。
 
 - **2024-07-09，[Listening into hope | Spatial Strategies](https://refugeworldwide.com/radio/listening-into-hope-spatial-strategies-09-jul-2024)**。Refuge Worldwide 的实验性多人谈话节目，参与者列有 Xindi Zhou。[电台整期录音](https://soundcloud.com/refugeworldwide/listening-into-hope-spatial)时长 2:58:20，7 月 10 日上传。xindi 的[个人版本 We Still Need To Talk](https://soundcloud.com/lowercasedxindi/we-still-need-to-talk-refuge-worldwide-version)时长 12:44，8 月 27 日上传。[作品页](https://xindizhou.com/We-Still-Need-to-Talk)把现场作品标为 14 分钟，描述她用诗歌、歌唱和声音处理仇恨、沟通与希望。作品页与电台均记 2024 年 7 月 9 日，CV 第 3 页列 2025 年，以前两项为准。不能把个人版当作整期访谈，也未确定其在整期节目中的时间点。
-- **2025-06-29，SAVVYZΛΛR 的 [Shorelines: Listening to a Voyage of Echoes](https://www.savvy-contemporary.com/en/events/2025/shorelines/)（另有[德文站页面](https://www.savvy-contemporary.com/de/events/2025/shorelines/)）。** 柏林、波茨坦调频及线上广播。曲目表第二项是 xindi 的 [On A Slow Boat to…](https://soundcloud.com/lowercasedxindi/on-a-slow-boat-to)，7:04，2 月 27 日上传。[艺术家自述](https://xindizhou.com/On-a-Slow-Boat-to)说明她请近年来离开中国的朋友补完一个未完句，再把他们的声音编成旋律。九人提供文字和声音，不能把每个“我”都归给 xindi。
+- **2025-06-29，SAVVYZΛΛR 的 [Shorelines: Listening to a Voyage of Echoes](https://www.savvy-contemporary.com/en/events/2025/shorelines/)（另有[德文站页面](https://www.savvy-contemporary.com/de/events/2025/shorelines/)）。** 柏林、波茨坦调频及线上广播。曲目表第二项是 xindi 的 [On A Slow Boat to…](https://soundcloud.com/lowercasedxindi/on-a-slow-boat-to)，7:04，2 月 27 日上传。[艺术家自述](https://xindizhou.com/On-a-Slow-Boat-to)说明她请近年来离开中国的朋友补完一个未完句，再把他们的声音编成旋律。官网致谢九人。[ASE 第一答](wechat.md)说明提交音频可选。不能推定每人亲自录读，也不能把每个“我”都归给 xindi。
 - **2025-08-11，Archipel Radio takeover。** [xindi 发布的 fill my heart with song, not blue, and let me sing forevermore](https://soundcloud.com/lowercasedxindi/fill-my-heart-with-song-not-blue-and-let-me-sing-forevermore)时长 20:23，8 月 20 日上传。日期与节目关系来自她的曲目说明，未找到独立节目单。不将此段时长套用到[同题影像](https://xindizhou.com/Fill-my-heart-with-song-not-blue-and-let-me-sing-forevermore)。
 
 ## 4. 艺术家发布的声音作品及第一人称文本

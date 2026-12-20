@@ -20,6 +20,8 @@
 
 [P26](portfolio-2026.md#p26)和[P39](portfolio-2026.md#p39)用第三人称谈到母亲、语言与相隔两地的生活。若讨论照料与亲密，再读[《绿舌头》](projects/27.md)中文第 5–6 页和英文第 8–9 页，从握过母亲的手到扣住蕨叶边缘，这一层属于小说叙述者。引用英译注明 ghost cascade。
 
+[2018 年装置的英文说明](https://xindizhou.com/Liquid-Left-Everywhere-It-Crawled)首段第二句提到 *the monstrous maternal*。第一人称在这里谈科幻小说如何塑造母性形象，不能据此推断个人的母职经历。
+
 ## 不能直接互换的材料
 
 - [《寄居蟹，裂缝，家》](https://xindizhou.com/xindi-Hermit-Crab-Cracks-Home)中生物书的一处，中文是“蚂蝗”，英文是 *locust*。对照刊文时把差异留在原位。重译中文时可译为 *leech* 并标作新译。参见[核查](audit.md)。

@@ -20,6 +20,8 @@ The first paragraph on [portfolio P42](portfolio-2026.md#p42) speaks in the firs
 
 [P26](portfolio-2026.md#p26) and [P39](portfolio-2026.md#p39) describe a mother, two locations and language learning in the third person. For care and intimacy in [*Green Tongue*](projects/27.md), compare Chinese pages 5–6 with English pages 8–9. The passage from holding a mother’s hand to holding a fern’s serrated edge belongs to a fictional narrator. Credit ghost cascade when quoting the translation.
 
+In the second sentence of the [2018 installation text](https://xindizhou.com/Liquid-Left-Everywhere-It-Crawled), xindi discusses *the monstrous maternal* in science fiction. The first-person passage concerns representations of motherhood. It provides no basis for a biographical claim about parenthood.
+
 ## Sources that resist substitution
 
 - At the biology textbook in [*Hermit Crab, Cracks, Home*](https://xindizhou.com/xindi-Hermit-Crab-Cracks-Home), the Chinese reads 蚂蝗 and the English reads *locust*. Leave the variant visible when comparing the published texts. In a new translation from Chinese, *leech* is an editorial rendering. See the [source check](audit.md).

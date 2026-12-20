@@ -166,7 +166,7 @@ Poetry, singing and storytelling change with the venue. One of the four events l
 
 **Keywords**　hatred, gaze, song, storytelling, radio, Refuge Worldwide, Listening into hope
 
-[Artist’s page](https://xindizhou.com/We-Still-Need-to-Talk) · [P38](portfolio-2026.md#p38) · [Broadcast versions](listening.md)
+[Artist’s page](https://xindizhou.com/We-Still-Need-to-Talk) · [P38](portfolio-2026.md#p38) · [Broadcast versions](listening.en.md)
 
 ### [14 · Spring Allergy](projects/14.md)
 
@@ -236,7 +236,7 @@ In the artist’s first-person account, a woman tangled in tentacles looks for a
 
 *Writing prompt*　How close do I have to get before the thorn that protects me starts to prick me?
 
-**Keywords**　tentacles, braids, plants, prickles, desire, safety, repulsion
+**Keywords**　tentacles, braids, plants, prickles, desire, safety, repulsion, the monstrous maternal, science fiction
 
 [Artist’s page](https://xindizhou.com/Liquid-Left-Everywhere-It-Crawled)
 
@@ -350,7 +350,7 @@ Communication generates liquid. The character dry refuses water. Two drops calle
 
 **Keywords**　didi, dry, ah-ah, mothing, tear bone, wetness, mucus, feminist science fiction, ecology, residency, installation, ghost cascade
 
-[Artist’s page](https://xindizhou.com/Liquid-Left) · [P48](portfolio-2026.md#p48) · [Chinese and English page guide](liquid-pages.md) · [Versions](liquid-sources.md) · [Game](game.md)
+[Artist’s page](https://xindizhou.com/Liquid-Left) · [P48](portfolio-2026.md#p48) · [Chinese and English page guide](liquid-pages.en.md) · [Versions](liquid-sources.md) · [Game](game.md)
 
 ### [29 · Cuddle, like steamed rolls](projects/29.md)
 
